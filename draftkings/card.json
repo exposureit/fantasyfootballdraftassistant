@@ -39,14 +39,24 @@
      "side": "Under",
      "point": 46.5,
      "price": -112,
-     "why": "combined_edge +0.023 (Rule A). Pin 45 (Under -103, fair 49.1%); DK gives 1.5 points over Pin. Own 55.0%."
+     "why": "combined_edge +0.023 (Rule A). Pin 45 (Under -103, fair 49.1%); DK gives 1.5 points over Pin. Own 55.0%.",
+     "close": {
+      "point": 40.5,
+      "price": -111,
+      "pin_fair_prob": 0.5161,
+      "at": "2026-11-29T20:20Z"
+     },
+     "point_clv": 6.0,
+     "price_clv": -0.0022,
+     "clv": 0.2378,
+     "pin_clv": -0.0122
     }
    ],
    "why": "Own 55.0% vs 52.8% breakeven. Only side on the Week 12 board at Rule A. Why now: Sam Darnold (quad, cracked ribs) is questionable and Macdonald wants to see Wednesday's practice before confirming the start; Seattle's line is hurting (Nelson doubtful, Cross and Lucas questionable; search, UNVERIFIED). A Darnold scratch or limited week pushes the total toward Pin's 45 and below, so the 1.5 points disappear by Sunday. Division rematch, 49ers won the Mexico City game 35-10 with an Under.",
    "kill_switch": "Before placing: 46 at -115 or better is fine. 45.5 or lower, or 46.5 worse than -120: skip, the $10 goes back to Sunday's pool. Darnold out or Purdy out: keep (a backup QB helps the Under). Weather is not a factor at Levi's. If already placed, keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.2378
   },
   {
    "id": "w12-thu-1",
@@ -167,14 +177,24 @@
      "side": "Los Angeles Chargers",
      "point": 3.0,
      "price": -102,
-     "why": "combined_edge +0.003 (Rule B). Pin +3.5 fair 52.8%, own 52.0% at +3."
+     "why": "combined_edge +0.003 (Rule B). Pin +3.5 fair 52.8%, own 52.0% at +3.",
+     "close": {
+      "point": 3.0,
+      "price": -102,
+      "pin_fair_prob": 0.5399,
+      "at": "2026-11-29T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": 0.0349
     }
    ],
    "why": "Own 52.0% vs 50.5% breakeven. Herbert out (concussion), DJ Uiagalelei starts; Maye also out for New England (search, UNVERIFIED). Market moved 4.5 points (Chargers -1.5 to +3) and DK sits on the key number at near even money while Pinnacle hangs +3.5. Total 36.5: in a backup-vs-backup game 3 is worth more than usual. Regressed: DJU is a real downgrade.",
    "kill_switch": "Play +3 at -112 or better. At +2.5, or +3 worse than -112: skip, $15 goes to Titans +13.5 (-110 or better) single. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0
   },
   {
    "id": "w12-sun-2",
@@ -370,7 +390,17 @@
      "side": "Arizona Cardinals",
      "point": null,
      "price": 267,
-     "why": "combined_edge +0.002 (Rule B). Pin fair 27.5%, own 29.0%. Commanders 71% tickets, 100% money; home dog in a dome."
+     "why": "combined_edge +0.002 (Rule B). Pin fair 27.5%, own 29.0%. Commanders 71% tickets, 100% money; home dog in a dome.",
+     "close": {
+      "point": null,
+      "price": 251,
+      "pin_fair_prob": 0.2869,
+      "at": "2026-11-29T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0124,
+     "clv": 0.0124,
+     "pin_clv": 0.0144
     },
     {
      "label": "Jets -6",
@@ -400,7 +430,7 @@
    "kill_switch": "Cardinals shorter than +250, or Jets -6.5 or worse: replace that leg with Titans +13.5 (if unused). If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0196
   }
  ],
  "watch": [
@@ -572,8 +602,8 @@
     "net": 71.27
    }
   ],
-  "clv_week": -0.0001,
-  "clv_season": 0.0058,
+  "clv_week": 0.0428,
+  "clv_season": 0.0072,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -582,5 +612,5 @@
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 in progress: Thursday 2-0, +27.74 (Bills 13, Chiefs 10: Bills ML -154 WON +6.49 before boost; Steelers 27, Broncos 5: SGP Steelers ML + Under 36.5 WON +21.25 at the +425 minimum, actual DK price may be higher). Sunday and Monday pending."
  },
- "clv_updated_at": "2026-11-29T16:55Z"
+ "clv_updated_at": "2026-11-29T20:20Z"
 }
