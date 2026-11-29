@@ -201,14 +201,24 @@
      "side": "New Orleans Saints",
      "point": 9.5,
      "price": -106,
-     "why": "combined_edge +0.002 (Rule B). Pin +10.5 fair 55.7%, own 53.5% at +9.5."
+     "why": "combined_edge +0.002 (Rule B). Pin +10.5 fair 55.7%, own 53.5% at +9.5.",
+     "close": {
+      "point": 9.5,
+      "price": -106,
+      "pin_fair_prob": 0.5218,
+      "at": "2026-11-29T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": 0.0072
     }
    ],
    "why": "Own 53.5% vs 51.5% breakeven. Steady rain forecast at Paycor all game (DK Network, Sunday Board; UNVERIFIED) shrinks possessions and margins, and the total already fell 50.5 to 48.5. Public is 90 percent on Cincinnati (SportsBettingDime, FantasySP). Big home favorites cover under 50 percent historically. Pinnacle is at 10.5. Higgins questionable (hamstring), expected to play.",
    "kill_switch": "Play +9.5 at -112 or better. At +9 or lower: skip, $15 goes to Titans +13.5 (-110 or better). If both singles trip: Titans +13.5 $19 and Jets-Dolphins Under 39.5 (-110 or better) $11. Burrow inactive: keep. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0
   },
   {
    "id": "w12-sun-p1",
@@ -235,7 +245,17 @@
      "side": "Atlanta Falcons",
      "point": 6.5,
      "price": -104,
-     "why": "combined_edge -0.008 (Rule B). Pin +7 fair 52.2%, own 52.5%. Vikings 96% tickets; Addison, Darrisaw, I. Rodgers out."
+     "why": "combined_edge -0.008 (Rule B). Pin +7 fair 52.2%, own 52.5%. Vikings 96% tickets; Addison, Darrisaw, I. Rodgers out.",
+     "close": {
+      "point": 6.5,
+      "price": -102,
+      "pin_fair_prob": 0.5262,
+      "at": "2026-11-29T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0049,
+     "clv": -0.0049,
+     "pin_clv": 0.0164
     },
     {
      "label": "Colts +4.5",
@@ -248,14 +268,24 @@
      "side": "Indianapolis Colts",
      "point": 4.5,
      "price": -105,
-     "why": "combined_edge -0.013 (Rule B). Pin +5 fair 52.0%, own 53.0%. Road favorite with 84-90% of tickets; Dart out for the season."
+     "why": "combined_edge -0.013 (Rule B). Pin +5 fair 52.0%, own 53.0%. Road favorite with 84-90% of tickets; Dart out for the season.",
+     "close": {
+      "point": 4.5,
+      "price": -103,
+      "pin_fair_prob": 0.5218,
+      "at": "2026-11-29T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0048,
+     "clv": -0.0048,
+     "pin_clv": 0.0096
     }
    ],
    "why": "Two crowd fades of the loudest public favorites on the board. Both lines moved toward the dog despite the tickets (Giants -6.5 to -4.5), which is the money we want to be with.",
    "kill_switch": "Falcons +6 or worse, or Colts +4 or worse: replace that leg with Titans +13.5 (if not already used), else play the other leg as a $10 single. Richardson inactive: drop the Colts leg. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.0049
   },
   {
    "id": "w12-sun-p2",
@@ -282,7 +312,17 @@
      "side": "Baltimore Ravens",
      "point": 6.5,
      "price": -110,
-     "why": "combined_edge -0.017 (Rule B). Pin fair 50.7%, own 53.5%. Texans 77% tickets; Danielle Hunter and Boutte out."
+     "why": "combined_edge -0.017 (Rule B). Pin fair 50.7%, own 53.5%. Texans 77% tickets; Danielle Hunter and Boutte out.",
+     "close": {
+      "point": 6.5,
+      "price": -107,
+      "pin_fair_prob": 0.5093,
+      "at": "2026-11-29T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0069,
+     "clv": -0.0069,
+     "pin_clv": -0.0145
     },
     {
      "label": "Under 38.5 (LV-CLE)",
@@ -343,7 +383,17 @@
      "side": "New York Jets",
      "point": -6.0,
      "price": -108,
-     "why": "combined_edge -0.008 (Rule B). Pin fair 51.2%, own 52.5%. Money 72-82% on the Jets on a minority of tickets; McCord third start, Willis on IR."
+     "why": "combined_edge -0.008 (Rule B). Pin fair 51.2%, own 52.5%. Money 72-82% on the Jets on a minority of tickets; McCord third start, Willis on IR.",
+     "close": {
+      "point": -6.5,
+      "price": -111,
+      "pin_fair_prob": 0.524,
+      "at": "2026-11-29T16:55Z"
+     },
+     "point_clv": 0.5,
+     "price_clv": 0.0068,
+     "clv": 0.0268,
+     "pin_clv": 0.0048
     }
    ],
    "why": "Longest ticket, so it carries the No Sweat token. Jets -6 is the sharp side (money vs tickets), the Cardinals are the dog the public is leaving behind.",
@@ -522,8 +572,8 @@
     "net": 71.27
    }
   ],
-  "clv_week": 0.0046,
-  "clv_season": 0.0059,
+  "clv_week": -0.0001,
+  "clv_season": 0.0058,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -532,5 +582,5 @@
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 in progress: Thursday 2-0, +27.74 (Bills 13, Chiefs 10: Bills ML -154 WON +6.49 before boost; Steelers 27, Broncos 5: SGP Steelers ML + Under 36.5 WON +21.25 at the +425 minimum, actual DK price may be higher). Sunday and Monday pending."
  },
- "clv_updated_at": "2026-11-27T00:13Z"
+ "clv_updated_at": "2026-11-29T16:55Z"
 }
