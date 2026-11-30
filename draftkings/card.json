@@ -355,14 +355,24 @@
      "side": "Under",
      "point": 38.5,
      "price": -110,
-     "why": "combined_edge -0.027 (Rule B). Pin 39 fair Under 51.7%, own 54.0%. Rain 99%, wind to 21 with gusts 30; rookie Mendoza sacked 11 times in two starts."
+     "why": "combined_edge -0.027 (Rule B). Pin 39 fair Under 51.7%, own 54.0%. Rain 99%, wind to 21 with gusts 30; rookie Mendoza sacked 11 times in two starts.",
+     "close": {
+      "point": 37.5,
+      "price": -118,
+      "pin_fair_prob": 0.5,
+      "at": "2026-11-30T00:12Z"
+     },
+     "point_clv": 1.0,
+     "price_clv": 0.0175,
+     "clv": 0.0575,
+     "pin_clv": -0.0238
     }
    ],
    "why": "Brissett and the Henry run game shorten a dome game against a Texans team missing its best pass rusher; 6.5 keeps us inside 7. SNF weather in Cleveland is the worst of the night window; Under money 87% of handle on 29% of tickets.",
    "kill_switch": "Ravens +6 or worse, or Brissett inactive: replace with Titans +13.5 (if unused). Total 37.5 or lower: play Ravens +6.5 as a $10 single. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0253
   },
   {
    "id": "w12-sun-p3",
@@ -602,8 +612,8 @@
     "net": 71.27
    }
   ],
-  "clv_week": 0.0428,
-  "clv_season": 0.0072,
+  "clv_week": 0.0403,
+  "clv_season": 0.0075,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -612,5 +622,5 @@
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 in progress: Thursday 2-0, +27.74 (Bills 13, Chiefs 10: Bills ML -154 WON +6.49 before boost; Steelers 27, Broncos 5: SGP Steelers ML + Under 36.5 WON +21.25 at the +425 minimum, actual DK price may be higher). Sunday and Monday pending."
  },
- "clv_updated_at": "2026-11-29T20:20Z"
+ "clv_updated_at": "2026-11-30T00:12Z"
 }
