@@ -152,14 +152,24 @@
      "side": "Cleveland Browns",
      "point": 7.0,
      "price": -101,
-     "why": "combined_edge -0.005 (Rule B). Pin fair 51.7% at +7.5 (about 49.8% at +7), own 52.5%."
+     "why": "combined_edge -0.005 (Rule B). Pin fair 51.7% at +7.5 (about 49.8% at +7), own 52.5%.",
+     "close": {
+      "point": 7.0,
+      "price": -110,
+      "pin_fair_prob": 0.544,
+      "at": "2026-12-06T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0213,
+     "clv": 0.0213,
+     "pin_clv": 0.0415
     }
    ],
    "why": "Own 52.5% vs 50.2% breakeven. Total crashed 43.5 to 39.5 (rain, wind gusts near 20 mph in Cleveland, search UNVERIFIED): a 7-point dog in a sub-40 game covers more often. Burrow and Higgins both listed questionable (ankle). Regressed: Shedeur Sanders is a rookie QB in his first stretch as starter and Pin sits at +7.5, so this is a full-number buy, not a steal.",
    "kill_switch": "Play at +7 -110 or better. +6.5 at DK: skip, $15 goes to Steelers +2.5 straight at -112 or better. Shedeur Sanders inactive: skip, same swap. Burrow inactive: keep. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null,
+   "clv": 0.0213,
    "promo": "Profit Boost"
   },
   {
@@ -187,14 +197,24 @@
      "side": "Tennessee Titans",
      "point": 3.5,
      "price": -103,
-     "why": "combined_edge -0.005 (Rule B). Pin fair 50.2%, own 53.5%."
+     "why": "combined_edge -0.005 (Rule B). Pin fair 50.2%, own 53.5%.",
+     "close": {
+      "point": 3.5,
+      "price": -107,
+      "pin_fair_prob": 0.5023,
+      "at": "2026-12-06T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0095,
+     "clv": 0.0095,
+     "pin_clv": -0.0051
     }
    ],
    "why": "Fade the crowd: Commanders are a road favorite with 75 percent plus of tickets at BetMGM (Covers, Dec 4, UNVERIFIED), and the number still went -5.5 to -3.5 against them. Washington G Sam Cosmi DNP (knee). Windy (gusts to 25 to 31 mph reported for Nashville) shortens the game and keeps it inside a field goal. Hook on 3 is the value.",
    "kill_switch": "Play at +3.5 -112 or better. +3 at DK: skip, $15 goes to Steelers +2.5 straight at -112 or better. Titans starting QB inactive: skip, same swap. Jayden Daniels inactive: keep (line moves our way). If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0095
   },
   {
    "id": "w13-sun-s3",
@@ -255,7 +275,17 @@
      "side": "Atlanta Falcons",
      "point": 6.5,
      "price": -107,
-     "why": "combined_edge -0.019 (Rule B). Pin 49.8%, own 53%. Lions 91% of DK bets, 89% of handle."
+     "why": "combined_edge -0.019 (Rule B). Pin 49.8%, own 53%. Lions 91% of DK bets, 89% of handle.",
+     "close": {
+      "point": 6.5,
+      "price": -104,
+      "pin_fair_prob": 0.5046,
+      "at": "2026-12-06T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0071,
+     "clv": -0.0071,
+     "pin_clv": -0.0123
     },
     {
      "label": "2. Saints +6",
@@ -268,14 +298,24 @@
      "side": "New Orleans Saints",
      "point": 6.0,
      "price": -106,
-     "why": "combined_edge -0.010 (Rule B). Pin 50.5%, own 53%. Packers 75%+ tickets, 84% money (BetMGM); Rattler starts, priced since Thursday."
+     "why": "combined_edge -0.010 (Rule B). Pin 50.5%, own 53%. Packers 75%+ tickets, 84% money (BetMGM); Rattler starts, priced since Thursday.",
+     "close": {
+      "point": 6.5,
+      "price": -109,
+      "pin_fair_prob": 0.5023,
+      "at": "2026-12-06T16:55Z"
+     },
+     "point_clv": -0.5,
+     "price_clv": 0.007,
+     "clv": -0.013,
+     "pin_clv": -0.0123
     }
    ],
    "why": "Two loudest road favorites on the slate faded with the hook. Pin joint fair 25.1%, own 28.1%. Regressed: Pinnacle moved toward the Lions, and Shough is out.",
    "kill_switch": "Falcons leg needs +6.5 -115 or better; +6 or shorter: swap that leg to Steelers +2.5. Saints leg needs +6 -112 or better; +5.5: swap to Steelers +2.5. Jordan Love inactive: swap the Saints leg to Steelers +2.5. Only one leg may swap to Steelers across all tickets; a second swap goes to Lions-Falcons Under 54.5 -110 or better. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.01
   },
   {
    "id": "w13-sun-p2",
@@ -302,7 +342,17 @@
      "side": "Jacksonville Jaguars",
      "point": 3.0,
      "price": -101,
-     "why": "combined_edge -0.007 (Rule B). Pin 49.5%, own 52%. 8-3 vs 9-2, wind in Chicago, total down 5 since Tuesday."
+     "why": "combined_edge -0.007 (Rule B). Pin 49.5%, own 52%. 8-3 vs 9-2, wind in Chicago, total down 5 since Tuesday.",
+     "close": {
+      "point": 3.0,
+      "price": -101,
+      "pin_fair_prob": 0.5,
+      "at": "2026-12-06T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": -0.0025
     },
     {
      "label": "2. Patriots +8.5",
@@ -569,7 +619,7 @@
     "net": -15.0
    }
   ],
-  "clv_season": 0.0075,
+  "clv_season": 0.0074,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -577,8 +627,8 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0034,
+  "clv_week": 0.0055,
   "week13_note": "Week 13 in progress: Thursday 0-2, -15.00 (Chiefs 17, Rams 10). $5 No Sweat bonus bet returned."
  },
- "clv_updated_at": "2026-12-04T00:12Z"
+ "clv_updated_at": "2026-12-06T16:55Z"
 }

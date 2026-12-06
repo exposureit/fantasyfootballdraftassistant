@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-06 15:13 UTC",
+ "fetched_utc": "2026-12-06 16:55 UTC",
  "book": "draftkings",
  "games": [
   {
@@ -12,17 +12,17 @@
     "spreads": {
      "Detroit Lions": {
       "point": -6.5,
-      "price": -113
+      "price": -115
      },
      "Atlanta Falcons": {
       "point": 6.5,
-      "price": -107
+      "price": -104
      }
     },
     "totals": {
      "Over": {
       "point": 54.5,
-      "price": -112
+      "price": -111
      },
      "Under": {
       "point": 54.5,
@@ -32,11 +32,11 @@
     "h2h": {
      "Detroit Lions": {
       "point": null,
-      "price": -304
+      "price": -318
      },
      "Atlanta Falcons": {
       "point": null,
-      "price": 247
+      "price": 258
      }
     }
    },
@@ -44,37 +44,37 @@
     "spreads": {
      "Detroit Lions": {
       "point": -6.5,
-      "price": -106,
-      "fair_prob": 0.5023
+      "price": -103,
+      "fair_prob": 0.4954
      },
      "Atlanta Falcons": {
       "point": 6.5,
-      "price": -104,
-      "fair_prob": 0.4977
+      "price": -107,
+      "fair_prob": 0.5046
      }
     },
     "totals": {
      "Over": {
       "point": 54.0,
-      "price": -114,
-      "fair_prob": 0.5183
+      "price": -113,
+      "fair_prob": 0.5148
      },
      "Under": {
       "point": 54.0,
-      "price": 102,
-      "fair_prob": 0.4817
+      "price": 100,
+      "fair_prob": 0.4852
      }
     },
     "h2h": {
      "Detroit Lions": {
       "point": null,
-      "price": -288,
-      "fair_prob": 0.7215
+      "price": -283,
+      "fair_prob": 0.7182
      },
      "Atlanta Falcons": {
       "point": null,
-      "price": 249,
-      "fair_prob": 0.2785
+      "price": 245,
+      "fair_prob": 0.2818
      }
     }
    },
@@ -83,40 +83,40 @@
      "market": "spreads",
      "side": "Detroit Lions",
      "dk_point": -6.5,
-     "dk_price": -113,
-     "dk_implied": 0.5305,
+     "dk_price": -115,
+     "dk_implied": 0.5349,
      "pin_point": -6.5,
-     "pin_fair_price": -101,
-     "pin_fair_prob": 0.5023,
-     "prob_edge": -0.0282,
+     "pin_fair_price": 102,
+     "pin_fair_prob": 0.4954,
+     "prob_edge": -0.0395,
      "point_gap": 0.0,
-     "combined_edge": -0.0282
+     "combined_edge": -0.0395
     },
     {
      "market": "spreads",
      "side": "Atlanta Falcons",
      "dk_point": 6.5,
-     "dk_price": -107,
-     "dk_implied": 0.5169,
+     "dk_price": -104,
+     "dk_implied": 0.5098,
      "pin_point": 6.5,
-     "pin_fair_price": 101,
-     "pin_fair_prob": 0.4977,
-     "prob_edge": -0.0192,
+     "pin_fair_price": -102,
+     "pin_fair_prob": 0.5046,
+     "prob_edge": -0.0052,
      "point_gap": 0.0,
-     "combined_edge": -0.0192
+     "combined_edge": -0.0052
     },
     {
      "market": "totals",
      "side": "Over",
      "dk_point": 54.5,
-     "dk_price": -112,
-     "dk_implied": 0.5283,
+     "dk_price": -111,
+     "dk_implied": 0.5261,
      "pin_point": 54.0,
-     "pin_fair_price": -108,
-     "pin_fair_prob": 0.5183,
-     "prob_edge": -0.01,
+     "pin_fair_price": -106,
+     "pin_fair_prob": 0.5148,
+     "prob_edge": -0.0113,
      "point_gap": -0.5,
-     "combined_edge": -0.03
+     "combined_edge": -0.0313
     },
     {
      "market": "totals",
@@ -125,37 +125,37 @@
      "dk_price": -108,
      "dk_implied": 0.5192,
      "pin_point": 54.0,
-     "pin_fair_price": 108,
-     "pin_fair_prob": 0.4817,
-     "prob_edge": -0.0375,
+     "pin_fair_price": 106,
+     "pin_fair_prob": 0.4852,
+     "prob_edge": -0.034,
      "point_gap": 0.5,
-     "combined_edge": -0.0175
+     "combined_edge": -0.014
     },
     {
      "market": "h2h",
      "side": "Detroit Lions",
      "dk_point": null,
-     "dk_price": -304,
-     "dk_implied": 0.7525,
+     "dk_price": -318,
+     "dk_implied": 0.7608,
      "pin_point": null,
-     "pin_fair_price": -259,
-     "pin_fair_prob": 0.7215,
-     "prob_edge": -0.031,
+     "pin_fair_price": -255,
+     "pin_fair_prob": 0.7182,
+     "prob_edge": -0.0426,
      "point_gap": null,
-     "combined_edge": -0.031
+     "combined_edge": -0.0426
     },
     {
      "market": "h2h",
      "side": "Atlanta Falcons",
      "dk_point": null,
-     "dk_price": 247,
-     "dk_implied": 0.2882,
+     "dk_price": 258,
+     "dk_implied": 0.2793,
      "pin_point": null,
-     "pin_fair_price": 259,
-     "pin_fair_prob": 0.2785,
-     "prob_edge": -0.0097,
+     "pin_fair_price": 255,
+     "pin_fair_prob": 0.2818,
+     "prob_edge": 0.0025,
      "point_gap": null,
-     "combined_edge": -0.0097
+     "combined_edge": 0.0025
     }
    ]
   },
@@ -179,21 +179,21 @@
     "totals": {
      "Over": {
       "point": 42.5,
-      "price": -111
+      "price": -117
      },
      "Under": {
       "point": 42.5,
-      "price": -108
+      "price": -102
      }
     },
     "h2h": {
      "Jacksonville Jaguars": {
       "point": null,
-      "price": 144
+      "price": 145
      },
      "Chicago Bears": {
       "point": null,
-      "price": -171
+      "price": -173
      }
     }
    },
@@ -201,37 +201,37 @@
     "spreads": {
      "Jacksonville Jaguars": {
       "point": 3.0,
-      "price": -103,
-      "fair_prob": 0.4954
+      "price": -105,
+      "fair_prob": 0.5
      },
      "Chicago Bears": {
       "point": -3.0,
-      "price": -107,
-      "fair_prob": 0.5046
+      "price": -105,
+      "fair_prob": 0.5
      }
     },
     "totals": {
      "Over": {
       "point": 43.0,
-      "price": 103,
-      "fair_prob": 0.4784
+      "price": -101,
+      "fair_prob": 0.4885
      },
      "Under": {
       "point": 43.0,
-      "price": -116,
-      "fair_prob": 0.5216
+      "price": -111,
+      "fair_prob": 0.5115
      }
     },
     "h2h": {
      "Jacksonville Jaguars": {
       "point": null,
-      "price": 149,
-      "fair_prob": 0.3916
+      "price": 145,
+      "fair_prob": 0.3982
      },
      "Chicago Bears": {
       "point": null,
-      "price": -166,
-      "fair_prob": 0.6084
+      "price": -161,
+      "fair_prob": 0.6018
      }
     }
    },
@@ -243,11 +243,11 @@
      "dk_price": -101,
      "dk_implied": 0.5025,
      "pin_point": 3.0,
-     "pin_fair_price": 102,
-     "pin_fair_prob": 0.4954,
-     "prob_edge": -0.0071,
+     "pin_fair_price": -100,
+     "pin_fair_prob": 0.5,
+     "prob_edge": -0.0025,
      "point_gap": 0.0,
-     "combined_edge": -0.0071
+     "combined_edge": -0.0025
     },
     {
      "market": "spreads",
@@ -256,63 +256,63 @@
      "dk_price": -119,
      "dk_implied": 0.5434,
      "pin_point": -3.0,
-     "pin_fair_price": -102,
-     "pin_fair_prob": 0.5046,
-     "prob_edge": -0.0388,
+     "pin_fair_price": -100,
+     "pin_fair_prob": 0.5,
+     "prob_edge": -0.0434,
      "point_gap": 0.0,
-     "combined_edge": -0.0388
+     "combined_edge": -0.0434
     },
     {
      "market": "totals",
      "side": "Over",
      "dk_point": 42.5,
-     "dk_price": -111,
-     "dk_implied": 0.5261,
+     "dk_price": -117,
+     "dk_implied": 0.5392,
      "pin_point": 43.0,
-     "pin_fair_price": 109,
-     "pin_fair_prob": 0.4784,
-     "prob_edge": -0.0477,
+     "pin_fair_price": 105,
+     "pin_fair_prob": 0.4885,
+     "prob_edge": -0.0507,
      "point_gap": 0.5,
-     "combined_edge": -0.0277
+     "combined_edge": -0.0307
     },
     {
      "market": "totals",
      "side": "Under",
      "dk_point": 42.5,
-     "dk_price": -108,
-     "dk_implied": 0.5192,
+     "dk_price": -102,
+     "dk_implied": 0.505,
      "pin_point": 43.0,
-     "pin_fair_price": -109,
-     "pin_fair_prob": 0.5216,
-     "prob_edge": 0.0024,
+     "pin_fair_price": -105,
+     "pin_fair_prob": 0.5115,
+     "prob_edge": 0.0065,
      "point_gap": -0.5,
-     "combined_edge": -0.0176
+     "combined_edge": -0.0135
     },
     {
      "market": "h2h",
      "side": "Jacksonville Jaguars",
      "dk_point": null,
-     "dk_price": 144,
-     "dk_implied": 0.4098,
+     "dk_price": 145,
+     "dk_implied": 0.4082,
      "pin_point": null,
-     "pin_fair_price": 155,
-     "pin_fair_prob": 0.3916,
-     "prob_edge": -0.0182,
+     "pin_fair_price": 151,
+     "pin_fair_prob": 0.3982,
+     "prob_edge": -0.01,
      "point_gap": null,
-     "combined_edge": -0.0182
+     "combined_edge": -0.01
     },
     {
      "market": "h2h",
      "side": "Chicago Bears",
      "dk_point": null,
-     "dk_price": -171,
-     "dk_implied": 0.631,
+     "dk_price": -173,
+     "dk_implied": 0.6337,
      "pin_point": null,
-     "pin_fair_price": -155,
-     "pin_fair_prob": 0.6084,
-     "prob_edge": -0.0226,
+     "pin_fair_price": -151,
+     "pin_fair_prob": 0.6018,
+     "prob_edge": -0.0319,
      "point_gap": null,
-     "combined_edge": -0.0226
+     "combined_edge": -0.0319
     }
    ]
   },
@@ -326,31 +326,31 @@
     "spreads": {
      "Cincinnati Bengals": {
       "point": -7.0,
-      "price": -118
+      "price": -109
      },
      "Cleveland Browns": {
       "point": 7.0,
-      "price": -101
+      "price": -110
      }
     },
     "totals": {
      "Over": {
       "point": 39.5,
-      "price": -116
+      "price": -103
      },
      "Under": {
       "point": 39.5,
-      "price": -103
+      "price": -116
      }
     },
     "h2h": {
      "Cincinnati Bengals": {
       "point": null,
-      "price": -375
+      "price": -341
      },
      "Cleveland Browns": {
       "point": null,
-      "price": 299
+      "price": 275
      }
     }
    },
@@ -358,37 +358,37 @@
     "spreads": {
      "Cincinnati Bengals": {
       "point": -7.5,
-      "price": 102,
-      "fair_prob": 0.4827
+      "price": 114,
+      "fair_prob": 0.456
      },
      "Cleveland Browns": {
       "point": 7.5,
-      "price": -113,
-      "fair_prob": 0.5173
+      "price": -126,
+      "fair_prob": 0.544
      }
     },
     "totals": {
      "Over": {
-      "point": 40.5,
-      "price": 104,
-      "fair_prob": 0.4762
+      "point": 39.5,
+      "price": 100,
+      "fair_prob": 0.4862
      },
      "Under": {
-      "point": 40.5,
-      "price": -117,
-      "fair_prob": 0.5238
+      "point": 39.5,
+      "price": -112,
+      "fair_prob": 0.5138
      }
     },
     "h2h": {
      "Cincinnati Bengals": {
       "point": null,
-      "price": -356,
-      "fair_prob": 0.7579
+      "price": -324,
+      "fair_prob": 0.7418
      },
      "Cleveland Browns": {
       "point": null,
-      "price": 301,
-      "fair_prob": 0.2421
+      "price": 276,
+      "fair_prob": 0.2582
      }
     }
    },
@@ -397,76 +397,76 @@
      "market": "spreads",
      "side": "Cincinnati Bengals",
      "dk_point": -7.0,
-     "dk_price": -118,
-     "dk_implied": 0.5413,
+     "dk_price": -109,
+     "dk_implied": 0.5215,
      "pin_point": -7.5,
-     "pin_fair_price": 107,
-     "pin_fair_prob": 0.4827,
-     "prob_edge": -0.0586,
+     "pin_fair_price": 119,
+     "pin_fair_prob": 0.456,
+     "prob_edge": -0.0655,
      "point_gap": 0.5,
-     "combined_edge": -0.0386
+     "combined_edge": -0.0455
     },
     {
      "market": "spreads",
      "side": "Cleveland Browns",
      "dk_point": 7.0,
-     "dk_price": -101,
-     "dk_implied": 0.5025,
+     "dk_price": -110,
+     "dk_implied": 0.5238,
      "pin_point": 7.5,
-     "pin_fair_price": -107,
-     "pin_fair_prob": 0.5173,
-     "prob_edge": 0.0148,
+     "pin_fair_price": -119,
+     "pin_fair_prob": 0.544,
+     "prob_edge": 0.0202,
      "point_gap": -0.5,
-     "combined_edge": -0.0052
+     "combined_edge": 0.0002
     },
     {
      "market": "totals",
      "side": "Over",
      "dk_point": 39.5,
-     "dk_price": -116,
-     "dk_implied": 0.537,
-     "pin_point": 40.5,
-     "pin_fair_price": 110,
-     "pin_fair_prob": 0.4762,
-     "prob_edge": -0.0608,
-     "point_gap": 1.0,
-     "combined_edge": -0.0208
+     "dk_price": -103,
+     "dk_implied": 0.5074,
+     "pin_point": 39.5,
+     "pin_fair_price": 106,
+     "pin_fair_prob": 0.4862,
+     "prob_edge": -0.0212,
+     "point_gap": 0.0,
+     "combined_edge": -0.0212
     },
     {
      "market": "totals",
      "side": "Under",
      "dk_point": 39.5,
-     "dk_price": -103,
-     "dk_implied": 0.5074,
-     "pin_point": 40.5,
-     "pin_fair_price": -110,
-     "pin_fair_prob": 0.5238,
-     "prob_edge": 0.0164,
-     "point_gap": -1.0,
-     "combined_edge": -0.0236
+     "dk_price": -116,
+     "dk_implied": 0.537,
+     "pin_point": 39.5,
+     "pin_fair_price": -106,
+     "pin_fair_prob": 0.5138,
+     "prob_edge": -0.0232,
+     "point_gap": 0.0,
+     "combined_edge": -0.0232
     },
     {
      "market": "h2h",
      "side": "Cincinnati Bengals",
      "dk_point": null,
-     "dk_price": -375,
-     "dk_implied": 0.7895,
+     "dk_price": -341,
+     "dk_implied": 0.7732,
      "pin_point": null,
-     "pin_fair_price": -313,
-     "pin_fair_prob": 0.7579,
-     "prob_edge": -0.0316,
+     "pin_fair_price": -287,
+     "pin_fair_prob": 0.7418,
+     "prob_edge": -0.0314,
      "point_gap": null,
-     "combined_edge": -0.0316
+     "combined_edge": -0.0314
     },
     {
      "market": "h2h",
      "side": "Cleveland Browns",
      "dk_point": null,
-     "dk_price": 299,
-     "dk_implied": 0.2506,
+     "dk_price": 275,
+     "dk_implied": 0.2667,
      "pin_point": null,
-     "pin_fair_price": 313,
-     "pin_fair_prob": 0.2421,
+     "pin_fair_price": 287,
+     "pin_fair_prob": 0.2582,
      "prob_edge": -0.0085,
      "point_gap": null,
      "combined_edge": -0.0085
@@ -482,32 +482,32 @@
    "dk": {
     "spreads": {
      "Green Bay Packers": {
-      "point": -6.0,
-      "price": -113
+      "point": -6.5,
+      "price": -110
      },
      "New Orleans Saints": {
-      "point": 6.0,
-      "price": -106
+      "point": 6.5,
+      "price": -109
      }
     },
     "totals": {
      "Over": {
       "point": 44.5,
-      "price": -116
+      "price": -117
      },
      "Under": {
       "point": 44.5,
-      "price": -103
+      "price": -102
      }
     },
     "h2h": {
      "Green Bay Packers": {
       "point": null,
-      "price": -304
+      "price": -300
      },
      "New Orleans Saints": {
       "point": null,
-      "price": 248
+      "price": 244
      }
     }
    },
@@ -515,37 +515,37 @@
     "spreads": {
      "Green Bay Packers": {
       "point": -6.0,
-      "price": -103,
-      "fair_prob": 0.4954
+      "price": -104,
+      "fair_prob": 0.4977
      },
      "New Orleans Saints": {
       "point": 6.0,
-      "price": -107,
-      "fair_prob": 0.5046
+      "price": -106,
+      "fair_prob": 0.5023
      }
     },
     "totals": {
      "Over": {
       "point": 44.5,
-      "price": -118,
-      "fair_prob": 0.526
+      "price": -111,
+      "fair_prob": 0.5102
      },
      "Under": {
       "point": 44.5,
-      "price": 105,
-      "fair_prob": 0.474
+      "price": -102,
+      "fair_prob": 0.4898
      }
     },
     "h2h": {
      "Green Bay Packers": {
       "point": null,
-      "price": -272,
-      "fair_prob": 0.7113
+      "price": -274,
+      "fair_prob": 0.7123
      },
      "New Orleans Saints": {
       "point": null,
-      "price": 237,
-      "fair_prob": 0.2887
+      "price": 238,
+      "fair_prob": 0.2877
      }
     }
    },
@@ -553,80 +553,80 @@
     {
      "market": "spreads",
      "side": "Green Bay Packers",
-     "dk_point": -6.0,
-     "dk_price": -113,
-     "dk_implied": 0.5305,
+     "dk_point": -6.5,
+     "dk_price": -110,
+     "dk_implied": 0.5238,
      "pin_point": -6.0,
-     "pin_fair_price": 102,
-     "pin_fair_prob": 0.4954,
-     "prob_edge": -0.0351,
-     "point_gap": 0.0,
-     "combined_edge": -0.0351
+     "pin_fair_price": 101,
+     "pin_fair_prob": 0.4977,
+     "prob_edge": -0.0261,
+     "point_gap": -0.5,
+     "combined_edge": -0.0461
     },
     {
      "market": "spreads",
      "side": "New Orleans Saints",
-     "dk_point": 6.0,
-     "dk_price": -106,
-     "dk_implied": 0.5146,
+     "dk_point": 6.5,
+     "dk_price": -109,
+     "dk_implied": 0.5215,
      "pin_point": 6.0,
-     "pin_fair_price": -102,
-     "pin_fair_prob": 0.5046,
-     "prob_edge": -0.01,
-     "point_gap": 0.0,
-     "combined_edge": -0.01
+     "pin_fair_price": -101,
+     "pin_fair_prob": 0.5023,
+     "prob_edge": -0.0192,
+     "point_gap": 0.5,
+     "combined_edge": 0.0008
     },
     {
      "market": "totals",
      "side": "Over",
      "dk_point": 44.5,
-     "dk_price": -116,
-     "dk_implied": 0.537,
+     "dk_price": -117,
+     "dk_implied": 0.5392,
      "pin_point": 44.5,
-     "pin_fair_price": -111,
-     "pin_fair_prob": 0.526,
-     "prob_edge": -0.011,
+     "pin_fair_price": -104,
+     "pin_fair_prob": 0.5102,
+     "prob_edge": -0.029,
      "point_gap": 0.0,
-     "combined_edge": -0.011
+     "combined_edge": -0.029
     },
     {
      "market": "totals",
      "side": "Under",
      "dk_point": 44.5,
-     "dk_price": -103,
-     "dk_implied": 0.5074,
+     "dk_price": -102,
+     "dk_implied": 0.505,
      "pin_point": 44.5,
-     "pin_fair_price": 111,
-     "pin_fair_prob": 0.474,
-     "prob_edge": -0.0334,
+     "pin_fair_price": 104,
+     "pin_fair_prob": 0.4898,
+     "prob_edge": -0.0152,
      "point_gap": 0.0,
-     "combined_edge": -0.0334
+     "combined_edge": -0.0152
     },
     {
      "market": "h2h",
      "side": "Green Bay Packers",
      "dk_point": null,
-     "dk_price": -304,
-     "dk_implied": 0.7525,
+     "dk_price": -300,
+     "dk_implied": 0.75,
      "pin_point": null,
-     "pin_fair_price": -246,
-     "pin_fair_prob": 0.7113,
-     "prob_edge": -0.0412,
+     "pin_fair_price": -248,
+     "pin_fair_prob": 0.7123,
+     "prob_edge": -0.0377,
      "point_gap": null,
-     "combined_edge": -0.0412
+     "combined_edge": -0.0377
     },
     {
      "market": "h2h",
      "side": "New Orleans Saints",
      "dk_point": null,
-     "dk_price": 248,
-     "dk_implied": 0.2874,
+     "dk_price": 244,
+     "dk_implied": 0.2907,
      "pin_point": null,
-     "pin_fair_price": 246,
-     "pin_fair_prob": 0.2887,
-     "prob_edge": 0.0013,
+     "pin_fair_price": 248,
+     "pin_fair_prob": 0.2877,
+     "prob_edge": -0.003,
      "point_gap": null,
-     "combined_edge": 0.0013
+     "combined_edge": -0.003
     }
    ]
   },
@@ -640,11 +640,11 @@
     "spreads": {
      "Los Angeles Chargers": {
       "point": 6.0,
-      "price": -113
+      "price": -110
      },
      "Tampa Bay Buccaneers": {
       "point": -6.0,
-      "price": -106
+      "price": -110
      }
     },
     "totals": {
@@ -672,37 +672,37 @@
     "spreads": {
      "Los Angeles Chargers": {
       "point": 6.0,
-      "price": -109,
-      "fair_prob": 0.5093
+      "price": -103,
+      "fair_prob": 0.4954
      },
      "Tampa Bay Buccaneers": {
       "point": -6.0,
-      "price": -101,
-      "fair_prob": 0.4907
+      "price": -107,
+      "fair_prob": 0.5046
      }
     },
     "totals": {
      "Over": {
       "point": 41.5,
-      "price": -110,
-      "fair_prob": 0.5092
+      "price": -109,
+      "fair_prob": 0.5069
      },
      "Under": {
       "point": 41.5,
-      "price": -102,
-      "fair_prob": 0.4908
+      "price": -103,
+      "fair_prob": 0.4931
      }
     },
     "h2h": {
      "Los Angeles Chargers": {
       "point": null,
-      "price": 233,
-      "fair_prob": 0.292
+      "price": 241,
+      "fair_prob": 0.2849
      },
      "Tampa Bay Buccaneers": {
       "point": null,
-      "price": -268,
-      "fair_prob": 0.708
+      "price": -279,
+      "fair_prob": 0.7151
      }
     }
    },
@@ -711,27 +711,27 @@
      "market": "spreads",
      "side": "Los Angeles Chargers",
      "dk_point": 6.0,
-     "dk_price": -113,
-     "dk_implied": 0.5305,
+     "dk_price": -110,
+     "dk_implied": 0.5238,
      "pin_point": 6.0,
-     "pin_fair_price": -104,
-     "pin_fair_prob": 0.5093,
-     "prob_edge": -0.0212,
+     "pin_fair_price": 102,
+     "pin_fair_prob": 0.4954,
+     "prob_edge": -0.0284,
      "point_gap": 0.0,
-     "combined_edge": -0.0212
+     "combined_edge": -0.0284
     },
     {
      "market": "spreads",
      "side": "Tampa Bay Buccaneers",
      "dk_point": -6.0,
-     "dk_price": -106,
-     "dk_implied": 0.5146,
+     "dk_price": -110,
+     "dk_implied": 0.5238,
      "pin_point": -6.0,
-     "pin_fair_price": 104,
-     "pin_fair_prob": 0.4907,
-     "prob_edge": -0.0239,
+     "pin_fair_price": -102,
+     "pin_fair_prob": 0.5046,
+     "prob_edge": -0.0192,
      "point_gap": 0.0,
-     "combined_edge": -0.0239
+     "combined_edge": -0.0192
     },
     {
      "market": "totals",
@@ -740,11 +740,11 @@
      "dk_price": -112,
      "dk_implied": 0.5283,
      "pin_point": 41.5,
-     "pin_fair_price": -104,
-     "pin_fair_prob": 0.5092,
-     "prob_edge": -0.0191,
+     "pin_fair_price": -103,
+     "pin_fair_prob": 0.5069,
+     "prob_edge": -0.0214,
      "point_gap": 0.0,
-     "combined_edge": -0.0191
+     "combined_edge": -0.0214
     },
     {
      "market": "totals",
@@ -753,11 +753,11 @@
      "dk_price": -107,
      "dk_implied": 0.5169,
      "pin_point": 41.5,
-     "pin_fair_price": 104,
-     "pin_fair_prob": 0.4908,
-     "prob_edge": -0.0261,
+     "pin_fair_price": 103,
+     "pin_fair_prob": 0.4931,
+     "prob_edge": -0.0238,
      "point_gap": 0.0,
-     "combined_edge": -0.0261
+     "combined_edge": -0.0238
     },
     {
      "market": "h2h",
@@ -766,11 +766,11 @@
      "dk_price": 233,
      "dk_implied": 0.3003,
      "pin_point": null,
-     "pin_fair_price": 242,
-     "pin_fair_prob": 0.292,
-     "prob_edge": -0.0083,
+     "pin_fair_price": 251,
+     "pin_fair_prob": 0.2849,
+     "prob_edge": -0.0154,
      "point_gap": null,
-     "combined_edge": -0.0083
+     "combined_edge": -0.0154
     },
     {
      "market": "h2h",
@@ -779,11 +779,11 @@
      "dk_price": -285,
      "dk_implied": 0.7403,
      "pin_point": null,
-     "pin_fair_price": -242,
-     "pin_fair_prob": 0.708,
-     "prob_edge": -0.0323,
+     "pin_fair_price": -251,
+     "pin_fair_prob": 0.7151,
+     "prob_edge": -0.0252,
      "point_gap": null,
-     "combined_edge": -0.0323
+     "combined_edge": -0.0252
     }
    ]
   },
@@ -797,31 +797,31 @@
     "spreads": {
      "San Francisco 49ers": {
       "point": -7.5,
-      "price": -105
+      "price": -104
      },
      "New York Giants": {
       "point": 7.5,
-      "price": -114
+      "price": -115
      }
     },
     "totals": {
      "Over": {
       "point": 47.5,
-      "price": -107
+      "price": -112
      },
      "Under": {
       "point": 47.5,
-      "price": -112
+      "price": -107
      }
     },
     "h2h": {
      "San Francisco 49ers": {
       "point": null,
-      "price": -363
+      "price": -359
      },
      "New York Giants": {
       "point": null,
-      "price": 290
+      "price": 287
      }
     }
    },
@@ -829,37 +829,37 @@
     "spreads": {
      "San Francisco 49ers": {
       "point": -7.5,
-      "price": 101,
-      "fair_prob": 0.485
+      "price": 102,
+      "fair_prob": 0.4838
      },
      "New York Giants": {
       "point": 7.5,
       "price": -112,
-      "fair_prob": 0.515
+      "fair_prob": 0.5162
      }
     },
     "totals": {
      "Over": {
       "point": 47.5,
-      "price": -104,
-      "fair_prob": 0.4954
+      "price": -109,
+      "fair_prob": 0.5069
      },
      "Under": {
       "point": 47.5,
-      "price": -108,
-      "fair_prob": 0.5046
+      "price": -103,
+      "fair_prob": 0.4931
      }
     },
     "h2h": {
      "San Francisco 49ers": {
       "point": null,
       "price": -332,
-      "fair_prob": 0.7459
+      "fair_prob": 0.7464
      },
      "New York Giants": {
       "point": null,
-      "price": 282,
-      "fair_prob": 0.2541
+      "price": 283,
+      "fair_prob": 0.2536
      }
     }
    },
@@ -868,79 +868,79 @@
      "market": "spreads",
      "side": "San Francisco 49ers",
      "dk_point": -7.5,
-     "dk_price": -105,
-     "dk_implied": 0.5122,
+     "dk_price": -104,
+     "dk_implied": 0.5098,
      "pin_point": -7.5,
-     "pin_fair_price": 106,
-     "pin_fair_prob": 0.485,
-     "prob_edge": -0.0272,
+     "pin_fair_price": 107,
+     "pin_fair_prob": 0.4838,
+     "prob_edge": -0.026,
      "point_gap": 0.0,
-     "combined_edge": -0.0272
+     "combined_edge": -0.026
     },
     {
      "market": "spreads",
      "side": "New York Giants",
      "dk_point": 7.5,
-     "dk_price": -114,
-     "dk_implied": 0.5327,
+     "dk_price": -115,
+     "dk_implied": 0.5349,
      "pin_point": 7.5,
-     "pin_fair_price": -106,
-     "pin_fair_prob": 0.515,
-     "prob_edge": -0.0177,
+     "pin_fair_price": -107,
+     "pin_fair_prob": 0.5162,
+     "prob_edge": -0.0187,
      "point_gap": 0.0,
-     "combined_edge": -0.0177
+     "combined_edge": -0.0187
     },
     {
      "market": "totals",
      "side": "Over",
      "dk_point": 47.5,
-     "dk_price": -107,
-     "dk_implied": 0.5169,
+     "dk_price": -112,
+     "dk_implied": 0.5283,
      "pin_point": 47.5,
-     "pin_fair_price": 102,
-     "pin_fair_prob": 0.4954,
-     "prob_edge": -0.0215,
+     "pin_fair_price": -103,
+     "pin_fair_prob": 0.5069,
+     "prob_edge": -0.0214,
      "point_gap": 0.0,
-     "combined_edge": -0.0215
+     "combined_edge": -0.0214
     },
     {
      "market": "totals",
      "side": "Under",
      "dk_point": 47.5,
-     "dk_price": -112,
-     "dk_implied": 0.5283,
+     "dk_price": -107,
+     "dk_implied": 0.5169,
      "pin_point": 47.5,
-     "pin_fair_price": -102,
-     "pin_fair_prob": 0.5046,
-     "prob_edge": -0.0237,
+     "pin_fair_price": 103,
+     "pin_fair_prob": 0.4931,
+     "prob_edge": -0.0238,
      "point_gap": 0.0,
-     "combined_edge": -0.0237
+     "combined_edge": -0.0238
     },
     {
      "market": "h2h",
      "side": "San Francisco 49ers",
      "dk_point": null,
-     "dk_price": -363,
-     "dk_implied": 0.784,
+     "dk_price": -359,
+     "dk_implied": 0.7821,
      "pin_point": null,
      "pin_fair_price": -294,
-     "pin_fair_prob": 0.7459,
-     "prob_edge": -0.0381,
+     "pin_fair_prob": 0.7464,
+     "prob_edge": -0.0357,
      "point_gap": null,
-     "combined_edge": -0.0381
+     "combined_edge": -0.0357
     },
     {
      "market": "h2h",
      "side": "New York Giants",
      "dk_point": null,
-     "dk_price": 290,
-     "dk_implied": 0.2564,
+     "dk_price": 287,
+     "dk_implied": 0.2584,
      "pin_point": null,
      "pin_fair_price": 294,
-     "pin_fair_prob": 0.2541,
-     "prob_edge": -0.0023,
+     "pin_fair_prob": 0.2536,
+     "prob_edge": -0.0048,
      "point_gap": null,
-     "combined_edge": -0.0023
+     "combined_edge": -0.0048
     }
    ]
   },
@@ -954,31 +954,31 @@
     "spreads": {
      "Washington Commanders": {
       "point": -3.5,
-      "price": -117
+      "price": -112
      },
      "Tennessee Titans": {
       "point": 3.5,
-      "price": -103
+      "price": -107
      }
     },
     "totals": {
      "Over": {
-      "point": 41.5,
-      "price": -113
+      "point": 42.5,
+      "price": -105
      },
      "Under": {
-      "point": 41.5,
-      "price": -106
+      "point": 42.5,
+      "price": -114
      }
     },
     "h2h": {
      "Washington Commanders": {
       "point": null,
-      "price": -204
+      "price": -202
      },
      "Tennessee Titans": {
       "point": null,
-      "price": 170
+      "price": 169
      }
     }
    },
@@ -998,13 +998,13 @@
     "totals": {
      "Over": {
       "point": 41.5,
-      "price": -103,
-      "fair_prob": 0.4931
+      "price": -110,
+      "fair_prob": 0.508
      },
      "Under": {
       "point": 41.5,
-      "price": -109,
-      "fair_prob": 0.5069
+      "price": -103,
+      "fair_prob": 0.492
      }
     },
     "h2h": {
@@ -1025,79 +1025,79 @@
      "market": "spreads",
      "side": "Washington Commanders",
      "dk_point": -3.5,
-     "dk_price": -117,
-     "dk_implied": 0.5392,
+     "dk_price": -112,
+     "dk_implied": 0.5283,
      "pin_point": -3.5,
      "pin_fair_price": 101,
      "pin_fair_prob": 0.4977,
-     "prob_edge": -0.0415,
+     "prob_edge": -0.0306,
      "point_gap": 0.0,
-     "combined_edge": -0.0415
+     "combined_edge": -0.0306
     },
     {
      "market": "spreads",
      "side": "Tennessee Titans",
      "dk_point": 3.5,
-     "dk_price": -103,
-     "dk_implied": 0.5074,
+     "dk_price": -107,
+     "dk_implied": 0.5169,
      "pin_point": 3.5,
      "pin_fair_price": -101,
      "pin_fair_prob": 0.5023,
-     "prob_edge": -0.0051,
+     "prob_edge": -0.0146,
      "point_gap": 0.0,
-     "combined_edge": -0.0051
+     "combined_edge": -0.0146
     },
     {
      "market": "totals",
      "side": "Over",
-     "dk_point": 41.5,
-     "dk_price": -113,
-     "dk_implied": 0.5305,
+     "dk_point": 42.5,
+     "dk_price": -105,
+     "dk_implied": 0.5122,
      "pin_point": 41.5,
-     "pin_fair_price": 103,
-     "pin_fair_prob": 0.4931,
-     "prob_edge": -0.0374,
-     "point_gap": 0.0,
-     "combined_edge": -0.0374
+     "pin_fair_price": -103,
+     "pin_fair_prob": 0.508,
+     "prob_edge": -0.0042,
+     "point_gap": -1.0,
+     "combined_edge": -0.0442
     },
     {
      "market": "totals",
      "side": "Under",
-     "dk_point": 41.5,
-     "dk_price": -106,
-     "dk_implied": 0.5146,
+     "dk_point": 42.5,
+     "dk_price": -114,
+     "dk_implied": 0.5327,
      "pin_point": 41.5,
-     "pin_fair_price": -103,
-     "pin_fair_prob": 0.5069,
-     "prob_edge": -0.0077,
-     "point_gap": 0.0,
-     "combined_edge": -0.0077
+     "pin_fair_price": 103,
+     "pin_fair_prob": 0.492,
+     "prob_edge": -0.0407,
+     "point_gap": 1.0,
+     "combined_edge": -0.0007
     },
     {
      "market": "h2h",
      "side": "Washington Commanders",
      "dk_point": null,
-     "dk_price": -204,
-     "dk_implied": 0.6711,
+     "dk_price": -202,
+     "dk_implied": 0.6689,
      "pin_point": null,
      "pin_fair_price": -177,
      "pin_fair_prob": 0.6393,
-     "prob_edge": -0.0318,
+     "prob_edge": -0.0296,
      "point_gap": null,
-     "combined_edge": -0.0318
+     "combined_edge": -0.0296
     },
     {
      "market": "h2h",
      "side": "Tennessee Titans",
      "dk_point": null,
-     "dk_price": 170,
-     "dk_implied": 0.3704,
+     "dk_price": 169,
+     "dk_implied": 0.3717,
      "pin_point": null,
      "pin_fair_price": 177,
      "pin_fair_prob": 0.3607,
-     "prob_edge": -0.0097,
+     "prob_edge": -0.011,
      "point_gap": null,
-     "combined_edge": -0.0097
+     "combined_edge": -0.011
     }
    ]
   },
@@ -1111,7 +1111,7 @@
     "spreads": {
      "Philadelphia Eagles": {
       "point": -3.5,
-      "price": -118
+      "price": -119
      },
      "Arizona Cardinals": {
       "point": 3.5,
@@ -1131,7 +1131,7 @@
     "h2h": {
      "Philadelphia Eagles": {
       "point": null,
-      "price": -208
+      "price": -207
      },
      "Arizona Cardinals": {
       "point": null,
@@ -1143,37 +1143,37 @@
     "spreads": {
      "Philadelphia Eagles": {
       "point": -4.0,
-      "price": -104,
-      "fair_prob": 0.4977
+      "price": -103,
+      "fair_prob": 0.4954
      },
      "Arizona Cardinals": {
       "point": 4.0,
-      "price": -106,
-      "fair_prob": 0.5023
+      "price": -107,
+      "fair_prob": 0.5046
      }
     },
     "totals": {
      "Over": {
       "point": 38.0,
-      "price": -111,
-      "fair_prob": 0.5115
+      "price": -110,
+      "fair_prob": 0.508
      },
      "Under": {
       "point": 38.0,
-      "price": -101,
-      "fair_prob": 0.4885
+      "price": -103,
+      "fair_prob": 0.492
      }
     },
     "h2h": {
      "Philadelphia Eagles": {
       "point": null,
-      "price": -205,
-      "fair_prob": 0.6546
+      "price": -202,
+      "fair_prob": 0.6519
      },
      "Arizona Cardinals": {
       "point": null,
-      "price": 182,
-      "fair_prob": 0.3454
+      "price": 180,
+      "fair_prob": 0.3481
      }
     }
    },
@@ -1182,14 +1182,14 @@
      "market": "spreads",
      "side": "Philadelphia Eagles",
      "dk_point": -3.5,
-     "dk_price": -118,
-     "dk_implied": 0.5413,
+     "dk_price": -119,
+     "dk_implied": 0.5434,
      "pin_point": -4.0,
-     "pin_fair_price": 101,
-     "pin_fair_prob": 0.4977,
-     "prob_edge": -0.0436,
+     "pin_fair_price": 102,
+     "pin_fair_prob": 0.4954,
+     "prob_edge": -0.048,
      "point_gap": 0.5,
-     "combined_edge": -0.0236
+     "combined_edge": -0.028
     },
     {
      "market": "spreads",
@@ -1198,11 +1198,11 @@
      "dk_price": -101,
      "dk_implied": 0.5025,
      "pin_point": 4.0,
-     "pin_fair_price": -101,
-     "pin_fair_prob": 0.5023,
-     "prob_edge": -0.0002,
+     "pin_fair_price": -102,
+     "pin_fair_prob": 0.5046,
+     "prob_edge": 0.0021,
      "point_gap": -0.5,
-     "combined_edge": -0.0202
+     "combined_edge": -0.0179
     },
     {
      "market": "totals",
@@ -1211,11 +1211,11 @@
      "dk_price": -106,
      "dk_implied": 0.5146,
      "pin_point": 38.0,
-     "pin_fair_price": -105,
-     "pin_fair_prob": 0.5115,
-     "prob_edge": -0.0031,
+     "pin_fair_price": -103,
+     "pin_fair_prob": 0.508,
+     "prob_edge": -0.0066,
      "point_gap": -0.5,
-     "combined_edge": -0.0231
+     "combined_edge": -0.0266
     },
     {
      "market": "totals",
@@ -1224,24 +1224,24 @@
      "dk_price": -113,
      "dk_implied": 0.5305,
      "pin_point": 38.0,
-     "pin_fair_price": 105,
-     "pin_fair_prob": 0.4885,
-     "prob_edge": -0.042,
+     "pin_fair_price": 103,
+     "pin_fair_prob": 0.492,
+     "prob_edge": -0.0385,
      "point_gap": 0.5,
-     "combined_edge": -0.022
+     "combined_edge": -0.0185
     },
     {
      "market": "h2h",
      "side": "Philadelphia Eagles",
      "dk_point": null,
-     "dk_price": -208,
-     "dk_implied": 0.6753,
+     "dk_price": -207,
+     "dk_implied": 0.6743,
      "pin_point": null,
-     "pin_fair_price": -190,
-     "pin_fair_prob": 0.6546,
-     "prob_edge": -0.0207,
+     "pin_fair_price": -187,
+     "pin_fair_prob": 0.6519,
+     "prob_edge": -0.0224,
      "point_gap": null,
-     "combined_edge": -0.0207
+     "combined_edge": -0.0224
     },
     {
      "market": "h2h",
@@ -1250,11 +1250,11 @@
      "dk_price": 173,
      "dk_implied": 0.3663,
      "pin_point": null,
-     "pin_fair_price": 190,
-     "pin_fair_prob": 0.3454,
-     "prob_edge": -0.0209,
+     "pin_fair_price": 187,
+     "pin_fair_prob": 0.3481,
+     "prob_edge": -0.0182,
      "point_gap": null,
-     "combined_edge": -0.0209
+     "combined_edge": -0.0182
     }
    ]
   },
@@ -1267,22 +1267,22 @@
    "dk": {
     "spreads": {
      "Miami Dolphins": {
-      "point": 17.5,
-      "price": -119
+      "point": 16.5,
+      "price": 101
      },
      "Denver Broncos": {
-      "point": -17.5,
-      "price": 100
+      "point": -16.5,
+      "price": -121
      }
     },
     "totals": {
      "Over": {
-      "point": 37.5,
-      "price": -102
+      "point": 36.5,
+      "price": -120
      },
      "Under": {
-      "point": 37.5,
-      "price": -118
+      "point": 36.5,
+      "price": 100
      }
     },
     "h2h": {
@@ -1300,37 +1300,37 @@
     "spreads": {
      "Miami Dolphins": {
       "point": 17.5,
-      "price": -113,
-      "fair_prob": 0.5173
+      "price": -117,
+      "fair_prob": 0.5262
      },
      "Denver Broncos": {
       "point": -17.5,
-      "price": 102,
-      "fair_prob": 0.4827
+      "price": 106,
+      "fair_prob": 0.4738
      }
     },
     "totals": {
      "Over": {
       "point": 37.0,
-      "price": -107,
-      "fair_prob": 0.5023
+      "price": -105,
+      "fair_prob": 0.4977
      },
      "Under": {
       "point": 37.0,
-      "price": -105,
-      "fair_prob": 0.4977
+      "price": -107,
+      "fair_prob": 0.5023
      }
     },
     "h2h": {
      "Miami Dolphins": {
       "point": null,
-      "price": 927,
-      "fair_prob": 0.0945
+      "price": 914,
+      "fair_prob": 0.0957
      },
      "Denver Broncos": {
       "point": null,
-      "price": -1382,
-      "fair_prob": 0.9055
+      "price": -1357,
+      "fair_prob": 0.9043
      }
     }
    },
@@ -1338,54 +1338,54 @@
     {
      "market": "spreads",
      "side": "Miami Dolphins",
-     "dk_point": 17.5,
-     "dk_price": -119,
-     "dk_implied": 0.5434,
+     "dk_point": 16.5,
+     "dk_price": 101,
+     "dk_implied": 0.4975,
      "pin_point": 17.5,
-     "pin_fair_price": -107,
-     "pin_fair_prob": 0.5173,
-     "prob_edge": -0.0261,
-     "point_gap": 0.0,
-     "combined_edge": -0.0261
+     "pin_fair_price": -111,
+     "pin_fair_prob": 0.5262,
+     "prob_edge": 0.0287,
+     "point_gap": -1.0,
+     "combined_edge": -0.0113
     },
     {
      "market": "spreads",
      "side": "Denver Broncos",
-     "dk_point": -17.5,
-     "dk_price": 100,
-     "dk_implied": 0.5,
+     "dk_point": -16.5,
+     "dk_price": -121,
+     "dk_implied": 0.5475,
      "pin_point": -17.5,
-     "pin_fair_price": 107,
-     "pin_fair_prob": 0.4827,
-     "prob_edge": -0.0173,
-     "point_gap": 0.0,
-     "combined_edge": -0.0173
+     "pin_fair_price": 111,
+     "pin_fair_prob": 0.4738,
+     "prob_edge": -0.0737,
+     "point_gap": 1.0,
+     "combined_edge": -0.0337
     },
     {
      "market": "totals",
      "side": "Over",
-     "dk_point": 37.5,
-     "dk_price": -102,
-     "dk_implied": 0.505,
+     "dk_point": 36.5,
+     "dk_price": -120,
+     "dk_implied": 0.5455,
      "pin_point": 37.0,
-     "pin_fair_price": -101,
-     "pin_fair_prob": 0.5023,
-     "prob_edge": -0.0027,
-     "point_gap": -0.5,
-     "combined_edge": -0.0227
+     "pin_fair_price": 101,
+     "pin_fair_prob": 0.4977,
+     "prob_edge": -0.0478,
+     "point_gap": 0.5,
+     "combined_edge": -0.0278
     },
     {
      "market": "totals",
      "side": "Under",
-     "dk_point": 37.5,
-     "dk_price": -118,
-     "dk_implied": 0.5413,
+     "dk_point": 36.5,
+     "dk_price": 100,
+     "dk_implied": 0.5,
      "pin_point": 37.0,
-     "pin_fair_price": 101,
-     "pin_fair_prob": 0.4977,
-     "prob_edge": -0.0436,
-     "point_gap": 0.5,
-     "combined_edge": -0.0236
+     "pin_fair_price": -101,
+     "pin_fair_prob": 0.5023,
+     "prob_edge": 0.0023,
+     "point_gap": -0.5,
+     "combined_edge": -0.0177
     },
     {
      "market": "h2h",
@@ -1394,11 +1394,11 @@
      "dk_price": 1040,
      "dk_implied": 0.0877,
      "pin_point": null,
-     "pin_fair_price": 958,
-     "pin_fair_prob": 0.0945,
-     "prob_edge": 0.0068,
+     "pin_fair_price": 945,
+     "pin_fair_prob": 0.0957,
+     "prob_edge": 0.008,
      "point_gap": null,
-     "combined_edge": 0.0068
+     "combined_edge": 0.008
     },
     {
      "market": "h2h",
@@ -1407,11 +1407,11 @@
      "dk_price": -2100,
      "dk_implied": 0.9545,
      "pin_point": null,
-     "pin_fair_price": -958,
-     "pin_fair_prob": 0.9055,
-     "prob_edge": -0.049,
+     "pin_fair_price": -945,
+     "pin_fair_prob": 0.9043,
+     "prob_edge": -0.0502,
      "point_gap": null,
-     "combined_edge": -0.049
+     "combined_edge": -0.0502
     }
    ]
   },
@@ -1445,11 +1445,11 @@
     "h2h": {
      "Buffalo Bills": {
       "point": null,
-      "price": -455
+      "price": -456
      },
      "New England Patriots": {
       "point": null,
-      "price": 354
+      "price": 355
      }
     }
    },
@@ -1548,27 +1548,27 @@
      "market": "h2h",
      "side": "Buffalo Bills",
      "dk_point": null,
-     "dk_price": -455,
-     "dk_implied": 0.8198,
+     "dk_price": -456,
+     "dk_implied": 0.8201,
      "pin_point": null,
      "pin_fair_price": -345,
      "pin_fair_prob": 0.7755,
-     "prob_edge": -0.0443,
+     "prob_edge": -0.0446,
      "point_gap": null,
-     "combined_edge": -0.0443
+     "combined_edge": -0.0446
     },
     {
      "market": "h2h",
      "side": "New England Patriots",
      "dk_point": null,
-     "dk_price": 354,
-     "dk_implied": 0.2203,
+     "dk_price": 355,
+     "dk_implied": 0.2198,
      "pin_point": null,
      "pin_fair_price": 345,
      "pin_fair_prob": 0.2245,
-     "prob_edge": 0.0042,
+     "prob_edge": 0.0047,
      "point_gap": null,
-     "combined_edge": 0.0042
+     "combined_edge": 0.0047
     }
    ]
   },
@@ -1602,11 +1602,11 @@
     "h2h": {
      "Carolina Panthers": {
       "point": null,
-      "price": 267
+      "price": 263
      },
      "Minnesota Vikings": {
       "point": null,
-      "price": -331
+      "price": -326
      }
     }
    },
@@ -1705,27 +1705,27 @@
      "market": "h2h",
      "side": "Carolina Panthers",
      "dk_point": null,
-     "dk_price": 267,
-     "dk_implied": 0.2725,
+     "dk_price": 263,
+     "dk_implied": 0.2755,
      "pin_point": null,
      "pin_fair_price": 263,
      "pin_fair_prob": 0.2752,
-     "prob_edge": 0.0027,
+     "prob_edge": -0.0003,
      "point_gap": null,
-     "combined_edge": 0.0027
+     "combined_edge": -0.0003
     },
     {
      "market": "h2h",
      "side": "Minnesota Vikings",
      "dk_point": null,
-     "dk_price": -331,
-     "dk_implied": 0.768,
+     "dk_price": -326,
+     "dk_implied": 0.7653,
      "pin_point": null,
      "pin_fair_price": -263,
      "pin_fair_prob": 0.7248,
-     "prob_edge": -0.0432,
+     "prob_edge": -0.0405,
      "point_gap": null,
-     "combined_edge": -0.0432
+     "combined_edge": -0.0405
     }
    ]
   },
@@ -1759,7 +1759,7 @@
     "h2h": {
      "Houston Texans": {
       "point": null,
-      "price": -130
+      "price": -129
      },
      "Pittsburgh Steelers": {
       "point": null,
@@ -1772,24 +1772,24 @@
      "Houston Texans": {
       "point": -2.5,
       "price": 101,
-      "fair_prob": 0.4861
+      "fair_prob": 0.485
      },
      "Pittsburgh Steelers": {
       "point": 2.5,
-      "price": -111,
-      "fair_prob": 0.5139
+      "price": -112,
+      "fair_prob": 0.515
      }
     },
     "totals": {
      "Over": {
       "point": 36.5,
-      "price": -101,
-      "fair_prob": 0.4885
+      "price": -102,
+      "fair_prob": 0.4898
      },
      "Under": {
       "point": 36.5,
       "price": -111,
-      "fair_prob": 0.5115
+      "fair_prob": 0.5102
      }
     },
     "h2h": {
@@ -1814,10 +1814,10 @@
      "dk_implied": 0.5192,
      "pin_point": -2.5,
      "pin_fair_price": 106,
-     "pin_fair_prob": 0.4861,
-     "prob_edge": -0.0331,
+     "pin_fair_prob": 0.485,
+     "prob_edge": -0.0342,
      "point_gap": 0.0,
-     "combined_edge": -0.0331
+     "combined_edge": -0.0342
     },
     {
      "market": "spreads",
@@ -1827,10 +1827,10 @@
      "dk_implied": 0.5261,
      "pin_point": 2.5,
      "pin_fair_price": -106,
-     "pin_fair_prob": 0.5139,
-     "prob_edge": -0.0122,
+     "pin_fair_prob": 0.515,
+     "prob_edge": -0.0111,
      "point_gap": 0.0,
-     "combined_edge": -0.0122
+     "combined_edge": -0.0111
     },
     {
      "market": "totals",
@@ -1839,11 +1839,11 @@
      "dk_price": -109,
      "dk_implied": 0.5215,
      "pin_point": 36.5,
-     "pin_fair_price": 105,
-     "pin_fair_prob": 0.4885,
-     "prob_edge": -0.033,
+     "pin_fair_price": 104,
+     "pin_fair_prob": 0.4898,
+     "prob_edge": -0.0317,
      "point_gap": 0.0,
-     "combined_edge": -0.033
+     "combined_edge": -0.0317
     },
     {
      "market": "totals",
@@ -1852,24 +1852,24 @@
      "dk_price": -110,
      "dk_implied": 0.5238,
      "pin_point": 36.5,
-     "pin_fair_price": -105,
-     "pin_fair_prob": 0.5115,
-     "prob_edge": -0.0123,
+     "pin_fair_price": -104,
+     "pin_fair_prob": 0.5102,
+     "prob_edge": -0.0136,
      "point_gap": 0.0,
-     "combined_edge": -0.0123
+     "combined_edge": -0.0136
     },
     {
      "market": "h2h",
      "side": "Houston Texans",
      "dk_point": null,
-     "dk_price": -130,
-     "dk_implied": 0.5652,
+     "dk_price": -129,
+     "dk_implied": 0.5633,
      "pin_point": null,
      "pin_fair_price": -120,
      "pin_fair_prob": 0.546,
-     "prob_edge": -0.0192,
+     "prob_edge": -0.0173,
      "point_gap": null,
-     "combined_edge": -0.0192
+     "combined_edge": -0.0173
     },
     {
      "market": "h2h",
@@ -2200,7 +2200,7 @@
      },
      "Carolina Panthers": {
       "point": null,
-      "price": -294
+      "price": -295
      }
     }
    },
@@ -2237,11 +2237,11 @@
     "h2h": {
      "Chicago Bears": {
       "point": null,
-      "price": -1300
+      "price": -1320
      },
      "Miami Dolphins": {
       "point": null,
-      "price": 790
+      "price": 800
      }
     }
    },
@@ -2258,11 +2258,11 @@
     "spreads": {
      "Kansas City Chiefs": {
       "point": -1.5,
-      "price": 103
+      "price": 102
      },
      "Cincinnati Bengals": {
       "point": 1.5,
-      "price": -123
+      "price": -122
      }
     },
     "totals": {
@@ -2344,7 +2344,7 @@
      },
      "Detroit Lions": {
       "point": -12.5,
-      "price": -109
+      "price": -110
      }
     },
     "totals": {
@@ -2360,11 +2360,11 @@
     "h2h": {
      "Tennessee Titans": {
       "point": null,
-      "price": 568
+      "price": 577
      },
      "Detroit Lions": {
       "point": null,
-      "price": -820
+      "price": -830
      }
     }
    },
@@ -2385,7 +2385,7 @@
      },
      "Washington Commanders": {
       "point": 2.5,
-      "price": -110
+      "price": -109
      }
     },
     "totals": {
@@ -2401,11 +2401,11 @@
     "h2h": {
      "Houston Texans": {
       "point": null,
-      "price": -137
+      "price": -138
      },
      "Washington Commanders": {
       "point": null,
-      "price": 116
+      "price": 117
      }
     }
    },
@@ -2487,7 +2487,7 @@
      },
      "Las Vegas Raiders": {
       "point": null,
-      "price": -166
+      "price": -165
      }
     }
    },
@@ -2514,7 +2514,7 @@
     "totals": {
      "Over": {
       "point": 41.5,
-      "price": -114
+      "price": -115
      },
      "Under": {
       "point": 41.5,
@@ -2524,11 +2524,11 @@
     "h2h": {
      "New York Giants": {
       "point": null,
-      "price": 266
+      "price": 263
      },
      "Seattle Seahawks": {
       "point": null,
-      "price": -330
+      "price": -326
      }
     }
    },
@@ -2565,11 +2565,11 @@
     "h2h": {
      "Buffalo Bills": {
       "point": null,
-      "price": -152
+      "price": -150
      },
      "Green Bay Packers": {
       "point": null,
-      "price": 128
+      "price": 127
      }
     }
    },
