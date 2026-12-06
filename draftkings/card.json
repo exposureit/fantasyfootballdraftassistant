@@ -241,14 +241,24 @@
      "side": "Carolina Panthers",
      "point": 7.0,
      "price": -108,
-     "why": "combined_edge +0.000 (Rule B). Pin fair 52.0%, own 54.0%."
+     "why": "combined_edge +0.000 (Rule B). Pin fair 52.0%, own 54.0%.",
+     "close": {
+      "point": 6.5,
+      "price": -105,
+      "pin_fair_prob": 0.5262,
+      "at": "2026-12-06T20:20Z"
+     },
+     "point_clv": 0.5,
+     "price_clv": -0.007,
+     "clv": 0.013,
+     "pin_clv": 0.007
     }
    ],
    "why": "Best spread on the board vs Pinnacle (+0.000, DK matches Pin at +7 at a cheaper price). Full 7 is the key number; Vikings QB room unsettled (search, UNVERIFIED). Regressed for Carolina starting tackles Freeling and Walker questionable.",
    "kill_switch": "Play at +7 -115 or better. +6.5: skip, $10 goes to Steelers +2.5 straight at -112 or better. Bryce Young inactive, or both Freeling and Walker out: skip, same swap. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.013
   },
   {
    "id": "w13-sun-p1",
@@ -365,14 +375,24 @@
      "side": "New England Patriots",
      "point": 8.5,
      "price": -110,
-     "why": "combined_edge -0.013 (Rule B). Pin 51.0%, own 53.5%. More money than tickets on the Patriots (Covers); Bills -9.5 to -8.5."
+     "why": "combined_edge -0.013 (Rule B). Pin 51.0%, own 53.5%. More money than tickets on the Patriots (Covers); Bills -9.5 to -8.5.",
+     "close": {
+      "point": 8.5,
+      "price": -115,
+      "pin_fair_prob": 0.5173,
+      "at": "2026-12-06T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0111,
+     "clv": 0.0111,
+     "pin_clv": -0.0065
     }
    ],
    "why": "Two dogs at key-number spots in low-total, windy games. Pin joint fair 25.3%, own 27.8%.",
    "kill_switch": "Jaguars leg needs +3 -112 or better; +2.5: swap leg to Steelers +2.5. Trevor Lawrence inactive: same swap. Patriots leg needs +8.5 -115 or better; +8 or less: swap to Steelers +2.5. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null,
+   "clv": 0.0056,
    "promo": "No Sweat"
   },
   {
@@ -413,7 +433,17 @@
      "side": "Under",
      "point": 44.5,
      "price": -106,
-     "why": "combined_edge -0.012 (Rule B). Pin 50.2%, own 53%. Pairs with Panthers +7 (dog plus under, the one correlated pair in this game)."
+     "why": "combined_edge -0.012 (Rule B). Pin 50.2%, own 53%. Pairs with Panthers +7 (dog plus under, the one correlated pair in this game).",
+     "close": {
+      "point": 44.5,
+      "price": -106,
+      "pin_fair_prob": 0.4839,
+      "at": "2026-12-06T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": -0.0307
     }
    ],
    "why": "Backup-QB weather under plus a dog-under pairing with S3. Pin joint fair 25.7%, own 28.1%. Regressed: SNF total already fell 39.5 to 36.5.",
@@ -627,8 +657,8 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0055,
+  "clv_week": 0.0066,
   "week13_note": "Week 13 in progress: Thursday 0-2, -15.00 (Chiefs 17, Rams 10). $5 No Sweat bonus bet returned."
  },
- "clv_updated_at": "2026-12-06T16:55Z"
+ "clv_updated_at": "2026-12-06T20:20Z"
 }
