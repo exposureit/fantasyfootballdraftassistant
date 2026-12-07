@@ -1,11 +1,11 @@
 {
  "week": 13,
- "title": "Week 13 Sunday card",
+ "title": "Week 13 Monday card",
  "year": "2026",
- "built_at": "2026-12-06T15:40Z",
- "lines_verified_at": "2026-12-06T15:10:00Z",
+ "built_at": "2026-12-07T21:30Z",
+ "lines_verified_at": "2026-12-07T21:08:00Z",
  "verification": "verified",
- "verification_note": "Lines are DraftKings exact numbers via The Odds API at 15:10 UTC (10:10 AM ET), Pinnacle as reference. Nothing on Sunday reaches Rule A (+0.015); every leg is Rule B with an own estimate inside 6 points of Pinnacle. Injuries, weather, splits from search (UNVERIFIED). Inactives post 11:30 AM ET, still pending. Tokens assumed available; confirm in the Promos tab. Monday $15 pending its own update.",
+ "verification_note": "Lines are DraftKings exact numbers via The Odds API at 21:08 UTC (4:08 PM ET), Pinnacle as reference. Nothing reaches Rule A; both Monday legs are Rule B with own estimates inside 6 points of Pinnacle. Injuries, weather and splits are from search (UNVERIFIED). Inactives post 6:45 PM ET. Sunday graded 2-4, -10.59; losing Sunday, so Monday stays $15.",
  "budget": {
   "total": 100,
   "thursday": 15,
@@ -167,10 +167,11 @@
    ],
    "why": "Own 52.5% vs 50.2% breakeven. Total crashed 43.5 to 39.5 (rain, wind gusts near 20 mph in Cleveland, search UNVERIFIED): a 7-point dog in a sub-40 game covers more often. Burrow and Higgins both listed questionable (ankle). Regressed: Shedeur Sanders is a rookie QB in his first stretch as starter and Pin sits at +7.5, so this is a full-number buy, not a steal.",
    "kill_switch": "Play at +7 -110 or better. +6.5 at DK: skip, $15 goes to Steelers +2.5 straight at -112 or better. Shedeur Sanders inactive: skip, same swap. Burrow inactive: keep. If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "win",
+   "net": 14.85,
    "clv": 0.0213,
-   "promo": "Profit Boost"
+   "promo": "Profit Boost",
+   "result_note": "Browns 27, Bengals 10. Net shown before Profit Boost."
   },
   {
    "id": "w13-sun-s2",
@@ -212,9 +213,10 @@
    ],
    "why": "Fade the crowd: Commanders are a road favorite with 75 percent plus of tickets at BetMGM (Covers, Dec 4, UNVERIFIED), and the number still went -5.5 to -3.5 against them. Washington G Sam Cosmi DNP (knee). Windy (gusts to 25 to 31 mph reported for Nashville) shortens the game and keeps it inside a field goal. Hook on 3 is the value.",
    "kill_switch": "Play at +3.5 -112 or better. +3 at DK: skip, $15 goes to Steelers +2.5 straight at -112 or better. Titans starting QB inactive: skip, same swap. Jayden Daniels inactive: keep (line moves our way). If already placed: keep.",
-   "result": null,
-   "net": null,
-   "clv": 0.0095
+   "result": "win",
+   "net": 14.56,
+   "clv": 0.0095,
+   "result_note": "Titans 27, Commanders 20."
   },
   {
    "id": "w13-sun-s3",
@@ -256,9 +258,10 @@
    ],
    "why": "Best spread on the board vs Pinnacle (+0.000, DK matches Pin at +7 at a cheaper price). Full 7 is the key number; Vikings QB room unsettled (search, UNVERIFIED). Regressed for Carolina starting tackles Freeling and Walker questionable.",
    "kill_switch": "Play at +7 -115 or better. +6.5: skip, $10 goes to Steelers +2.5 straight at -112 or better. Bryce Young inactive, or both Freeling and Walker out: skip, same swap. If already placed: keep.",
-   "result": null,
-   "net": null,
-   "clv": 0.013
+   "result": "loss",
+   "net": -10.0,
+   "clv": 0.013,
+   "result_note": "Vikings 30, Panthers 17."
   },
   {
    "id": "w13-sun-p1",
@@ -323,9 +326,10 @@
    ],
    "why": "Two loudest road favorites on the slate faded with the hook. Pin joint fair 25.1%, own 28.1%. Regressed: Pinnacle moved toward the Lions, and Shough is out.",
    "kill_switch": "Falcons leg needs +6.5 -115 or better; +6 or shorter: swap that leg to Steelers +2.5. Saints leg needs +6 -112 or better; +5.5: swap to Steelers +2.5. Jordan Love inactive: swap the Saints leg to Steelers +2.5. Only one leg may swap to Steelers across all tickets; a second swap goes to Lions-Falcons Under 54.5 -110 or better. If already placed: keep.",
-   "result": null,
-   "net": null,
-   "clv": -0.01
+   "result": "loss",
+   "net": -10.0,
+   "clv": -0.01,
+   "result_note": "Lions 20-12 (Falcons leg lost); Packers 33-20."
   },
   {
    "id": "w13-sun-p2",
@@ -390,10 +394,11 @@
    ],
    "why": "Two dogs at key-number spots in low-total, windy games. Pin joint fair 25.3%, own 27.8%.",
    "kill_switch": "Jaguars leg needs +3 -112 or better; +2.5: swap leg to Steelers +2.5. Trevor Lawrence inactive: same swap. Patriots leg needs +8.5 -115 or better; +8 or less: swap to Steelers +2.5. If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "loss",
+   "net": -10.0,
    "clv": 0.0056,
-   "promo": "No Sweat"
+   "promo": "No Sweat",
+   "result_note": "Bears 27-9 (Jaguars leg lost); Patriots 26-24 covered. $10 No Sweat bonus bet returned."
   },
   {
    "id": "w13-sun-p3",
@@ -458,17 +463,86 @@
    ],
    "why": "Backup-QB weather under plus a dog-under pairing with S3. Pin joint fair 25.7%, own 28.1%. Regressed: SNF total already fell 39.5 to 36.5.",
    "kill_switch": "HOU-PIT Under needs 36.5 -115 or better; 35.5 or lower: swap leg to Steelers +2.5. CAR-MIN Under needs 44.5 -112 or better; 43.5: swap leg to Steelers +2.5. If already placed: keep.",
+   "result": "loss",
+   "net": -10.0,
+   "clv": -0.0023,
+   "result_note": "Steelers 13, Texans 10 (Under hit); Vikings 30, Panthers 17 (47, Over)."
+  },
+  {
+   "id": "w13-mon-1",
+   "type": "single",
+   "day": "monday",
+   "placed": true,
+   "name": "Under 51.5 -107",
+   "game": "Cowboys at Seahawks",
+   "kickoff": "Mon 12/07 08:15 PM",
+   "stake": 10,
+   "price": "-107",
+   "payout": 19.35,
+   "estimate": "52.5%",
+   "breakeven": "51.7%",
+   "legs": [
+    {
+     "label": "Under 51.5",
+     "pick": "Cowboys-Seahawks Under 51.5",
+     "game": "Dallas Cowboys at Seattle Seahawks",
+     "away": "Dallas Cowboys",
+     "home": "Seattle Seahawks",
+     "commence_time": "2026-12-08T01:15:00Z",
+     "market": "totals",
+     "side": "Under",
+     "point": 51.5,
+     "price": -107,
+     "why": "combined_edge -0.008 (Rule B). Pin fair 50.9%, own 52.5%, 1.6 pts from Pin."
+    }
+   ],
+   "why": "Own 52.5% vs 51.7% breakeven. Pinnacle leans Under (-110) while DK shades toward prime-time Over money (Over -112). Seattle without RT Lucas, RG Bradford, RB Price; Dallas without TE Ferguson, WRs Turpin and Mingo, G Bass (search, UNVERIFIED). Regressed: dry, upper-40s forecast.",
+   "kill_switch": "Play at 51.5 -115 or better (52 at -120 or better). 50.5 or lower: skip, $10 to Cowboys ML at +215 or better. QB inactive either side: keep. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": -0.0023
+   "clv": null
+  },
+  {
+   "id": "w13-mon-2",
+   "type": "single",
+   "day": "monday",
+   "placed": true,
+   "promo": "Profit Boost",
+   "name": "Cowboys ML +231",
+   "game": "Cowboys at Seahawks",
+   "kickoff": "Mon 12/07 08:15 PM",
+   "stake": 5,
+   "price": "+231",
+   "payout": 16.55,
+   "estimate": "31.0%",
+   "breakeven": "30.2%",
+   "legs": [
+    {
+     "label": "Cowboys ML",
+     "pick": "Dallas Cowboys ML",
+     "game": "Dallas Cowboys at Seattle Seahawks",
+     "away": "Dallas Cowboys",
+     "home": "Seattle Seahawks",
+     "commence_time": "2026-12-08T01:15:00Z",
+     "market": "h2h",
+     "side": "Dallas Cowboys",
+     "point": null,
+     "price": 231,
+     "why": "combined_edge -0.009 (Rule B). Pin fair 29.4%, own 31.0%, 1.6 pts from Pin."
+    }
+   ],
+   "why": "Own 31.0% vs 30.2% breakeven. Both books moved toward Dallas all week (DK -7 to -6 since Sunday, Pin ML -294 to -266) while public sits on Seattle. Dog plus Under correlated on purpose, as two straights to avoid SGP repricing. Thin, so $5.",
+   "kill_switch": "Play at +215 or better. Shorter than +215, or Prescott inactive: skip, $5 to the Under at -115 or better. If both tickets trip: $15 Seahawks -6 at -115 or better only if Prescott is out, else nothing extra. If already placed: keep.",
+   "result": null,
+   "net": null,
+   "clv": null
   }
  ],
  "watch": [
-  "Inactives 11:30 AM ET: Shedeur Sanders, Titans QB, Trevor Lawrence (any out kills that leg/ticket). 4:25 PM games: Bryce Young, Panthers tackles Freeling and Walker at 2:55 PM ET.",
-  "Browns +7 at -110 or better; +6.5 kills S1. Titans +3.5 at -112 or better; +3 kills S2. Panthers +7 at -115 or better; +6.5 kills S3.",
-  "Swap target for any killed ticket or leg: Steelers +2.5 at -112 or better (DK -111 now, combined_edge -0.012). +3 appears: take it. Second swap: Lions-Falcons Under 54.5 at -110 or better.",
-  "SNF Under 36.5: take only 36.5 or higher at -115 or better; if 35.5 or lower, swap the leg to Steelers +2.5.",
-  "No odds boost found for Week 13 game markets; none added. Monday $15 (Cowboys at Seahawks) reserved for the Monday update."
+  "Inactives 6:45 PM ET: Prescott inactive kills the Cowboys ML (move $5 to the Under). Darnold inactive: keep both.",
+  "Under 51.5 at -115 or better; 50.5 or lower kills it ($10 to Cowboys ML at +215 or better).",
+  "Cowboys ML at +215 or better; shorter kills it ($5 to the Under).",
+  "No odds boost found for MNF game markets; none added. No Sweat token held (no parlay tonight)."
  ],
  "board": [
   {
@@ -594,17 +668,17 @@
   {
    "kickoff": "Mon 12/07 08:15 PM",
    "game": "Dallas Cowboys at Seattle Seahawks",
-   "spread": "Cowboys +7 (-112) / Seahawks -7 (-107)",
+   "spread": "Cowboys +6 (-107) / Seahawks -6 (-112)",
    "total": "51.5 (O -112 / U -107)",
-   "ml": "Cowboys +270 / Seahawks -335",
-   "pinnacle": "Pin Seahawks -7 / 51.5",
-   "my_number": "pending",
-   "read": "MNF. $15 reserved for the Monday update."
+   "ml": "Cowboys +231 / Seahawks -282",
+   "pinnacle": "Pin Seahawks -6.5 / 51.5",
+   "my_number": "Seahawks -5.5 / 50.5",
+   "read": "M1 Under 51.5 $10; M2 Cowboys ML $5 (Profit Boost). Both books moving to Dallas."
   }
  ],
  "season": {
-  "record": "57-62-1",
-  "net": 264.33,
+  "record": "59-66-1",
+  "net": 253.74,
   "weeks": [
    {
     "week": 1,
@@ -656,7 +730,7 @@
    },
    {
     "week": 13,
-    "net": -15.0
+    "net": -25.59
    }
   ],
   "clv_season": 0.0073,
@@ -668,7 +742,7 @@
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
   "clv_week": 0.0055,
-  "week13_note": "Week 13 in progress: Thursday 0-2, -15.00 (Chiefs 17, Rams 10). $5 No Sweat bonus bet returned."
+  "week13_note": "Week 13 in progress: 2-6, -25.59 (Thu -15.00, Sun -10.59). Sunday: Browns +7 and Titans +3.5 won; S3 and all three parlays lost. Monday $15 on Cowboys at Seahawks."
  },
  "clv_updated_at": "2026-12-07T00:12Z"
 }
