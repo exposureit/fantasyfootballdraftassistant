@@ -493,14 +493,24 @@
      "side": "Under",
      "point": 51.5,
      "price": -107,
-     "why": "combined_edge -0.008 (Rule B). Pin fair 50.9%, own 52.5%, 1.6 pts from Pin."
+     "why": "combined_edge -0.008 (Rule B). Pin fair 50.9%, own 52.5%, 1.6 pts from Pin.",
+     "close": {
+      "point": 51.5,
+      "price": -117,
+      "pin_fair_prob": 0.5193,
+      "at": "2026-12-08T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0223,
+     "clv": 0.0223,
+     "pin_clv": 0.0024
     }
    ],
    "why": "Own 52.5% vs 51.7% breakeven. Pinnacle leans Under (-110) while DK shades toward prime-time Over money (Over -112). Seattle without RT Lucas, RG Bradford, RB Price; Dallas without TE Ferguson, WRs Turpin and Mingo, G Bass (search, UNVERIFIED). Regressed: dry, upper-40s forecast.",
    "kill_switch": "Play at 51.5 -115 or better (52 at -120 or better). 50.5 or lower: skip, $10 to Cowboys ML at +215 or better. QB inactive either side: keep. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0223
   },
   {
    "id": "w13-mon-2",
@@ -528,14 +538,24 @@
      "side": "Dallas Cowboys",
      "point": null,
      "price": 231,
-     "why": "combined_edge -0.009 (Rule B). Pin fair 29.4%, own 31.0%, 1.6 pts from Pin."
+     "why": "combined_edge -0.009 (Rule B). Pin fair 29.4%, own 31.0%, 1.6 pts from Pin.",
+     "close": {
+      "point": null,
+      "price": 219,
+      "pin_fair_prob": 0.293,
+      "at": "2026-12-08T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0114,
+     "clv": 0.0114,
+     "pin_clv": -0.0091
     }
    ],
    "why": "Own 31.0% vs 30.2% breakeven. Both books moved toward Dallas all week (DK -7 to -6 since Sunday, Pin ML -294 to -266) while public sits on Seattle. Dog plus Under correlated on purpose, as two straights to avoid SGP repricing. Thin, so $5.",
    "kill_switch": "Play at +215 or better. Shorter than +215, or Prescott inactive: skip, $5 to the Under at -115 or better. If both tickets trip: $15 Seahawks -6 at -115 or better only if Prescott is out, else nothing extra. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0114
   }
  ],
  "watch": [
@@ -733,7 +753,7 @@
     "net": -25.59
    }
   ],
-  "clv_season": 0.0073,
+  "clv_season": 0.0074,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -741,8 +761,8 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0055,
+  "clv_week": 0.0078,
   "week13_note": "Week 13 in progress: 2-6, -25.59 (Thu -15.00, Sun -10.59). Sunday: Browns +7 and Titans +3.5 won; S3 and all three parlays lost. Monday $15 on Cowboys at Seahawks."
  },
- "clv_updated_at": "2026-12-07T00:12Z"
+ "clv_updated_at": "2026-12-08T00:12Z"
 }
