@@ -1,175 +1,260 @@
 {
  "week": 14,
- "title": "Week 14 Tuesday early card",
+ "title": "Week 14 Thursday card",
  "year": "2026",
- "built_at": "2026-12-08T21:40Z",
- "lines_verified_at": "2026-12-08T21:00:00Z",
+ "built_at": "2026-12-10T21:10Z",
+ "lines_verified_at": "2026-12-10T21:03:00Z",
  "verification": "verified",
- "verification_note": "Opening lines are DraftKings exact numbers via The Odds API at 21:00 UTC Tue 12/08 (433 requests left), Pinnacle as reference; snapshot saved as lines/open-week-14.json. No side reaches Rule A (best: 49ers -5.5 +0.005), so no early tickets: Thursday $15, Sunday $70, Monday $15 all open. Injuries and public-money notes are from search (UNVERIFIED). Byes: Cardinals, Cowboys.",
+ "verification_note": "DraftKings exact numbers via The Odds API at 21:03 UTC Thu 12/10 (430 requests left), Pinnacle as reference. Tonight nothing reaches Rule A; both tickets are Rule B. SGP combined price is UNVERIFIED until built in the app (minimum +240). Injuries, weather and splits are from search (UNVERIFIED). Sunday $70 and Monday $15 open.",
  "budget": {
   "total": 100,
   "thursday": 15,
   "sunday": 70,
   "monday": 15
  },
- "tickets": [],
+ "tickets": [
+  {
+   "id": "w14-thu-1",
+   "type": "single",
+   "day": "thursday",
+   "placed": true,
+   "promo": "Profit Boost",
+   "name": "Patriots ML +203",
+   "game": "Vikings at Patriots",
+   "kickoff": "Thu 12/10 08:15 PM",
+   "stake": 10,
+   "price": "+203",
+   "payout": 30.3,
+   "estimate": "35.0%",
+   "breakeven": "33.0%",
+   "legs": [
+    {
+     "label": "Patriots ML",
+     "pick": "New England Patriots ML",
+     "game": "Minnesota Vikings at New England Patriots",
+     "away": "Minnesota Vikings",
+     "home": "New England Patriots",
+     "commence_time": "2026-12-11T01:15:00Z",
+     "market": "h2h",
+     "side": "New England Patriots",
+     "point": null,
+     "price": 203,
+     "why": "combined_edge -0.002 (Rule B). Pin fair 32.8%, own 35.0%, 2.2 pts from Pin."
+    }
+   ],
+   "why": "Own 35.0% vs 33.0% breakeven, Pin fair 32.8%, combined_edge -0.002 (Rule B). Home dog on a short week; Vikings without Van Ginkel and CB Rodgers, Cashman questionable; DeVito 19/25, 265, 0 TO at Buffalo (search, UNVERIFIED). DK drifted +187 to +203 while Pinnacle shortened +203 to +197. My number Vikings -3.5.",
+   "kill_switch": "Play at +190 or longer. Shorter than +190, or DeVito inactive: skip, $10 to Under 40.5 straight at -115 or better (T2 then falls back to $5 Patriots +4.5 straight at -110 or better). Cashman active or Stevenson out: keep. If already placed: keep.",
+   "result": null,
+   "net": null,
+   "clv": null
+  },
+  {
+   "id": "w14-thu-2",
+   "type": "sgp",
+   "day": "thursday",
+   "placed": true,
+   "promo": "No Sweat",
+   "name": "SGP Patriots +4.5 + Under 40.5",
+   "game": "Vikings at Patriots",
+   "kickoff": "Thu 12/10 08:15 PM",
+   "stake": 5,
+   "price": "+240 min",
+   "payout": 17.0,
+   "estimate": "31.0%",
+   "breakeven": "29.4%",
+   "legs": [
+    {
+     "label": "Patriots +4.5",
+     "pick": "New England Patriots +4.5",
+     "game": "Minnesota Vikings at New England Patriots",
+     "away": "Minnesota Vikings",
+     "home": "New England Patriots",
+     "commence_time": "2026-12-11T01:15:00Z",
+     "market": "spreads",
+     "side": "New England Patriots",
+     "point": 4.5,
+     "price": -106,
+     "why": "combined_edge -0.022 (Rule B). Pin fair 49.3% at +4.5, own 53.0%, 3.7 pts from Pin."
+    },
+    {
+     "label": "Under 40.5",
+     "pick": "Under 40.5",
+     "game": "Minnesota Vikings at New England Patriots",
+     "away": "Minnesota Vikings",
+     "home": "New England Patriots",
+     "commence_time": "2026-12-11T01:15:00Z",
+     "market": "totals",
+     "side": "Under",
+     "point": 40.5,
+     "price": -114,
+     "why": "combined_edge -0.019 (Rule B). Pin fair Under 47.4% at 39.5 (about 51.4% at 40.5), own 54.0%."
+    }
+   ],
+   "why": "Dog plus under on purpose: backup QB, cold night, short week shorten the game and the Patriots cover +4.5 most easily in a low score. DK moved the total up to 40.5 while Pinnacle held 39.5 (regressed: Pinnacle's price leans Over). Legs VERIFIED, SGP price UNVERIFIED until built in the app.",
+   "kill_switch": "Minimum SGP price +240; below that, place $5 Under 40.5 straight at -115 or better (hold No Sweat for Sunday). DK total 39.5 or lower, or Patriots +3.5 or less: skip, add $5 to Patriots ML if +190 or longer, otherwise $5 Under at 40.5 straight. If already placed: keep.",
+   "result": null,
+   "net": null,
+   "clv": null
+  }
+ ],
  "watch": [
-  "49ers -5.5 at -110 or better, or -5 at -118 or better (DK -5.5 -115 now, +0.005; Pin -6.5 fair 50%). Why: Stafford shoulder question on the other side. Up to $10 from Sunday. Kill: Purdy or SF starting QB out.",
-  "Commanders +3 at -104 or better, or +2.5 at +105 or better (DK +2.5 -101 now, +0.004; Pin +3 fair 52.6%). Why: Texans road favorite, Daniels status. Up to $10 from Sunday. Kill: Daniels ruled out.",
-  "Giants +7.5 at -102 or better (DK +7 -107 now, -0.017; Pin +7 fair 50%). Why: Seattle public side after the 36-10 MNF rout. Up to $10 from Sunday.",
-  "Saints-Panthers Under 46.5 at -110 or better would be Rule A (+0.016); DK 45.5 +100 now.",
-  "News that would create a Sunday edge: Stafford Wednesday practice (limited or DNP moves SF toward -7), Maye ruled out officially for Thursday (already priced; DeVito expected), Daniels status, Burrow ankle, Saints QB (Shough shoulder), Lambeau and Cleveland forecasts (no 2026 forecasts found yet)."
+  "Chiefs-Bengals Over 47.5 +100 is +0.023 (Rule A, Pinnacle 48.5). Sunday lead; keep while DK holds 47.5 at -105 or better.",
+  "Titans ML +420 is +0.018 (Rule A, Pin fair 21.0%). Long-shot candidate for Sunday only.",
+  "Falcons +3 at +105 or better, or +3.5 (DK +3 +101 now, +0.013; Pin +3.5 fair 53.0%). Rule A at the trigger.",
+  "49ers -5.5 at -110 or better (DK -114 now, -0.013; Pin -6). Kill: SF starting QB out.",
+  "Commanders +3 at -104 or better (DK -109 now). Giants +7.5 at -102 or better (DK -108 now). Saints-Panthers Under 46.5.",
+  "Tonight at 6:45 PM ET inactives: DeVito active (T1 kill if not), Cashman, Stevenson."
  ],
  "board": [
   {
    "kickoff": "Thu 12/10 08:15 PM",
    "game": "Minnesota Vikings at New England Patriots",
-   "spread": "Vikings -4.5 (-119) / Patriots +4.5 (-101)",
-   "total": "39.5 (O -107 / U -112)",
-   "ml": "Vikings -225 / Patriots +187",
-   "pinnacle": "Pin Vikings -5 / 39.5, ML fair Patriots 31.9%",
-   "my_number": "Vikings -4.5 / 39.5",
-   "read": "TNF. Maye (fibula) DNP Monday, DeVito expected to start (2-0 as starter). Pin +5, DK +4.5: no edge either side. Pass early; Thursday card."
+   "spread": "Vikings -4.5 (-114) / Patriots +4.5 (-106)",
+   "total": "40.5 (O -105 / U -114)",
+   "ml": "Vikings -245 / Patriots +203",
+   "pinnacle": "Pin Vikings -4.5 / 39.5, ML fair Patriots 32.8%",
+   "my_number": "Vikings -3.5 / 39.5",
+   "read": "TNF CARD: Patriots ML $10 (Profit Boost), SGP Patriots +4.5 + Under 40.5 $5 (No Sweat). Both Rule B."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "Atlanta Falcons at Cleveland Browns",
-   "spread": "Falcons +4.5 (-111) / Browns -4.5 (-108)",
-   "total": "35.5 (O -118 / U -102)",
-   "ml": "Falcons +188 / Browns -227",
-   "pinnacle": "Pin Browns -4.5 / 36.5, ML fair Browns 66.7%",
-   "my_number": "Browns -4 / 36",
-   "read": "Lowest total on the board (DK 35.5, Pin 36.5). Shedeur Sanders off a 27-10 win. Over -118 is the DK shade; pass until weather."
+   "spread": "Falcons +3 (+101) / Browns -3 (-121)",
+   "total": "35.5 (O -113 / U -106)",
+   "ml": "Falcons +150 / Browns -178",
+   "pinnacle": "Pin Browns -3.5 / 36.5, ML fair Falcons 39.3%",
+   "my_number": "Browns -3.5 / 36",
+   "read": "Prelim. Moved from -4.5 to -3 since Tue (find out why). Falcons +3 +101 +0.013; +105 or +3.5 is Rule A."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "Tampa Bay Buccaneers at Baltimore Ravens",
    "spread": "Buccaneers +2.5 (-111) / Ravens -2.5 (-108)",
    "total": "43.5 (O -107 / U -112)",
-   "ml": "Buccaneers +115 / Ravens -136",
-   "pinnacle": "Pin Ravens -2.5 / 43.5, ML fair Ravens 55.8%",
+   "ml": "Buccaneers +116 / Ravens -138",
+   "pinnacle": "Pin ML fair Ravens 56.7%",
    "my_number": "Ravens -2.5 / 43.5",
-   "read": "Matches Pin. No current Lamar or Mayfield designation found (search noise from 2025). Pass."
+   "read": "Prelim. Flat since Tue, matches market. Pass."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "New Orleans Saints at Carolina Panthers",
-   "spread": "Saints +5.5 (-108) / Panthers -5.5 (-111)",
-   "total": "45.5 (O -120 / U +100)",
-   "ml": "Saints +206 / Panthers -250",
-   "pinnacle": "Pin Panthers -5.5 / 45.5, ML fair Panthers 68.7%",
+   "spread": "Saints +5.5 (-111) / Panthers -5.5 (-108)",
+   "total": "45.5 (O -107 / U -112)",
+   "ml": "Saints +209 / Panthers -253",
+   "pinnacle": "Pin Panthers -5.5 / 45.5, ML fair Panthers 69.1%",
    "my_number": "Panthers -5 / 45",
-   "read": "Under 45.5 +100 is 0.000; Under 46.5 -110 would be Rule A. Saints QB (Shough shoulder, Rattler started W13) unsettled. Watch the total."
+   "read": "Prelim. Over -120 to -107 since Tue. Watch Under 46.5. Saints QB open."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "Chicago Bears at Miami Dolphins",
-   "spread": "Bears -16.5 (-117) / Dolphins +16.5 (-103)",
-   "total": "43.5 (O -102 / U -118)",
-   "ml": "Bears -2500 / Dolphins +1180",
-   "pinnacle": "Pin Bears -17.5 / 43.5, ML fair Dolphins 8.2%",
-   "my_number": "Bears -16 / 43.5",
-   "read": "DK -16.5 vs Pin -17.5. Dolphins ML +1180 +0.004 is a lottery ticket, no."
+   "spread": "Bears -15.5 (-110) / Dolphins +15.5 (-109)",
+   "total": "40.5 (O -113 / U -106)",
+   "ml": "Bears -1260 / Dolphins +770",
+   "pinnacle": "Pin Bears -16.5 / 41, ML fair Bears 91.1%",
+   "my_number": "Bears -16 / 41",
+   "read": "Prelim. Total 43.5 to 40.5 since Tue (weather or Miami QB; check). Pass."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "Kansas City Chiefs at Cincinnati Bengals",
-   "spread": "Chiefs -2.5 (-119) / Bengals +2.5 (-101)",
-   "total": "47.5 (O -112 / U -107)",
-   "ml": "Chiefs -142 / Bengals +120",
-   "pinnacle": "Pin Chiefs -2.5 / 47.5, ML fair Bengals 42.4%",
-   "my_number": "Chiefs -2 / 47.5",
-   "read": "Chiefs public side after beating the Rams. Burrow ankle status not found for this week. Pass early."
+   "spread": "Chiefs -2.5 (-120) / Bengals +2.5 (+100)",
+   "total": "47.5 (O +100 / U -120)",
+   "ml": "Chiefs -144 / Bengals +122",
+   "pinnacle": "Pin Chiefs -2.5 / 48.5, ML fair Chiefs 58.0%",
+   "my_number": "Chiefs -2 / 48.5",
+   "read": "Prelim. LEAD: Over 47.5 +100 is +0.023, Rule A (Pin moved to 48.5)."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "Denver Broncos at New York Jets",
-   "spread": "Broncos -3.0 (-102) / Jets +3.0 (-117)",
+   "spread": "Broncos -3 (-105) / Jets +3 (-114)",
    "total": "42.5 (O -116 / U -103)",
-   "ml": "Broncos -150 / Jets +127",
-   "pinnacle": "Pin Broncos -2.5 / 43, ML fair Jets 43.4%",
+   "ml": "Broncos -157 / Jets +132",
+   "pinnacle": "Pin Broncos -2.5 / 43, ML fair Broncos 60.6%",
    "my_number": "Broncos -2.5 / 43",
-   "read": "DK -3 vs Pin -2.5: Jets +3 -117 is -0.018 (the juice eats the key number). Jets ML +127 -0.007. Pass."
+   "read": "Prelim. Flat. Broncos -3 -105 -0.004. Pass."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "Tennessee Titans at Detroit Lions",
-   "spread": "Titans +7.5 (-104) / Lions -7.5 (-115)",
-   "total": "54.5 (O -120 / U +100)",
-   "ml": "Titans +320 / Lions -405",
-   "pinnacle": "Pin Lions -8.5 / 54.5, ML fair Lions 76.8%",
-   "my_number": "Lions -8 / 54",
-   "read": "DK -7.5 vs Pin -8.5; Titans +7.5 -0.018. Titans off a 27-20 win. Pass."
+   "spread": "Titans +9.5 (-108) / Lions -9.5 (-111)",
+   "total": "53.5 (O -109 / U -110)",
+   "ml": "Titans +420 / Lions -558",
+   "pinnacle": "Pin Lions -10.5 / 53, ML fair Titans 21.0%",
+   "my_number": "Lions -10 / 53",
+   "read": "Prelim. Lions -7.5 to -9.5 since Tue. Titans ML +420 +0.018 Rule A: long-shot candidate only."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "Houston Texans at Washington Commanders",
-   "spread": "Texans -2.5 (-118) / Commanders +2.5 (-101)",
+   "spread": "Texans -3 (-110) / Commanders +3 (-109)",
    "total": "44.5 (O -113 / U -106)",
-   "ml": "Texans -148 / Commanders +125",
-   "pinnacle": "Pin Texans -3 / 45, ML fair Commanders 42.2%",
-   "my_number": "Texans -2 / 44.5",
-   "read": "Commanders +2.5 -101 is +0.004, best spread on the board after SF. Daniels status unconfirmed. Watch: +3 at -104 or +2.5 at +105."
+   "ml": "Texans -157 / Commanders +133",
+   "pinnacle": "Pin Texans -3 / 44.5, ML fair Texans 60.3%",
+   "my_number": "Texans -2.5 / 44.5",
+   "read": "Prelim. Now +3 (was +2.5) but -109; watch -104. Daniels status."
   },
   {
    "kickoff": "Sun 12/13 01:00 PM",
    "game": "Indianapolis Colts at Philadelphia Eagles",
-   "spread": "Colts +3.0 (-112) / Eagles -3.0 (-107)",
-   "total": "41.5 (O -109 / U -110)",
-   "ml": "Colts +132 / Eagles -156",
-   "pinnacle": "Pin Eagles -3 / 41, ML fair Eagles 59.0%",
-   "my_number": "Eagles -3 / 41",
-   "read": "Pin 3 with Eagles shaded; Colts +3 -112 -0.017. Eagles QB (Hurts IR in W12) to recheck. Pass."
+   "spread": "Colts +3 (-112) / Eagles -3 (-107)",
+   "total": "42.5 (O -106 / U -113)",
+   "ml": "Colts +137 / Eagles -162",
+   "pinnacle": "Pin Eagles -2.5 / 42, ML fair Eagles 59.4%",
+   "my_number": "Eagles -3 / 42",
+   "read": "Prelim. Total 41.5 to 42.5. Eagles -3 -107 +0.001. Pass for now."
   },
   {
    "kickoff": "Sun 12/13 04:05 PM",
    "game": "Los Angeles Chargers at Las Vegas Raiders",
-   "spread": "Chargers +3.0 (-117) / Raiders -3.0 (-102)",
-   "total": "43.5 (O -110 / U -110)",
-   "ml": "Chargers +128 / Raiders -152",
-   "pinnacle": "Pin Raiders -3 / 44, ML fair Raiders 59.7%",
+   "spread": "Chargers +3 (-110) / Raiders -3 (-109)",
+   "total": "43.5 (O +100 / U -120)",
+   "ml": "Chargers +145 / Raiders -172",
+   "pinnacle": "Pin Raiders -3 / 44, ML fair Raiders 60.6%",
    "my_number": "Raiders -2.5 / 44",
-   "read": "Over 43.5 -110 -0.006 (Pin 44). Herbert concussion history. Pass."
+   "read": "Prelim. Over 43.5 +100 +0.007; +103 or better would be Rule A."
   },
   {
    "kickoff": "Sun 12/13 04:25 PM",
    "game": "Los Angeles Rams at San Francisco 49ers",
-   "spread": "Rams +5.5 (-104) / 49ers -5.5 (-115)",
+   "spread": "Rams +5.5 (-106) / 49ers -5.5 (-114)",
    "total": "46.5 (O -115 / U -104)",
-   "ml": "Rams +212 / 49ers -257",
-   "pinnacle": "Pin 49ers -6.5 / 47.5, ML fair 49ers 70.0%",
-   "my_number": "49ers -6 / 47",
-   "read": "Top edge on the board: SF -5.5 -115 +0.005 (Pin -6.5). Stafford shoulder (McVay: full steam ahead, no imaging). Watch: SF -5.5 at -110 or -5 at -118."
+   "ml": "Rams +215 / 49ers -261",
+   "pinnacle": "Pin 49ers -6 / 46.5, ML fair 49ers 68.8%",
+   "my_number": "49ers -6 / 46.5",
+   "read": "Prelim. Flat. 49ers -5.5 -114 -0.013; watch -110. Stafford shoulder."
   },
   {
    "kickoff": "Sun 12/13 04:25 PM",
    "game": "New York Giants at Seattle Seahawks",
-   "spread": "Giants +7.0 (-107) / Seahawks -7.0 (-112)",
-   "total": "40.5 (O -110 / U -110)",
-   "ml": "Giants +265 / Seahawks -328",
-   "pinnacle": "Pin Seahawks -7 / 40.5, ML fair Seahawks 74.7%",
-   "my_number": "Seahawks -7 / 40.5",
-   "read": "Seattle off a 36-10 MNF rout: public side all week. Giants +7 -107 -0.017. Watch: +7.5 at -102 or better."
+   "spread": "Giants +7.5 (-108) / Seahawks -7.5 (-111)",
+   "total": "40.5 (O -105 / U -115)",
+   "ml": "Giants +305 / Seahawks -384",
+   "pinnacle": "Pin Seahawks -7.5 / 40.5, ML fair Seahawks 76.5%",
+   "my_number": "Seahawks -7.5 / 40.5",
+   "read": "Prelim. Seahawks -7 to -7.5. Giants +7.5 at -102 is the trigger (now -108)."
   },
   {
    "kickoff": "Sun 12/13 08:20 PM",
    "game": "Buffalo Bills at Green Bay Packers",
    "spread": "Bills -2.5 (-114) / Packers +2.5 (-105)",
    "total": "49.5 (O -114 / U -106)",
-   "ml": "Bills -144 / Packers +122",
-   "pinnacle": "Pin Bills -2.5 / 49.5, ML fair Packers 43.4%",
+   "ml": "Bills -143 / Packers +121",
+   "pinnacle": "Pin Bills -2.5 / 49.5, ML fair Packers 41.7%",
    "my_number": "Bills -2.5 / 49",
-   "read": "SNF. Under 49.5 -0.012, Packers ML -0.017. December Lambeau weather is the swing; no forecast yet. Pass early."
+   "read": "Prelim. Flat. Under 49.5 -0.004. Lambeau forecast decides."
   },
   {
    "kickoff": "Mon 12/14 08:15 PM",
    "game": "Pittsburgh Steelers at Jacksonville Jaguars",
    "spread": "Steelers +6.5 (-107) / Jaguars -6.5 (-112)",
-   "total": "39.5 (O -117 / U -102)",
-   "ml": "Steelers +229 / Jaguars -279",
-   "pinnacle": "Pin Jaguars -6.5 / 40.5, ML fair Jaguars 70.9%",
-   "my_number": "Jaguars -6 / 40",
-   "read": "MNF. DK total 39.5 vs Pin 40.5 (opened 41.5). Steelers +6.5 -0.010, Rudolph at QB. Pass early; Monday card."
+   "total": "38.5 (O -109 / U -110)",
+   "ml": "Steelers +250 / Jaguars -307",
+   "pinnacle": "Pin Jaguars -6.5 / 38, ML fair Steelers 28.2%",
+   "my_number": "Jaguars -6 / 38",
+   "read": "Prelim. MNF. Total 39.5 to 38.5. Steelers ML +250 -0.004. Monday decides."
   }
  ],
  "season": {
