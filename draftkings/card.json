@@ -39,14 +39,24 @@
      "side": "New England Patriots",
      "point": null,
      "price": 203,
-     "why": "combined_edge -0.002 (Rule B). Pin fair 32.8%, own 35.0%, 2.2 pts from Pin."
+     "why": "combined_edge -0.002 (Rule B). Pin fair 32.8%, own 35.0%, 2.2 pts from Pin.",
+     "close": {
+      "point": null,
+      "price": 206,
+      "pin_fair_prob": 0.3234,
+      "at": "2026-12-11T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0032,
+     "clv": -0.0032,
+     "pin_clv": -0.0066
     }
    ],
    "why": "Own 35.0% vs 33.0% breakeven, Pin fair 32.8%, combined_edge -0.002 (Rule B). Home dog on a short week; Vikings without Van Ginkel and CB Rodgers, Cashman questionable; DeVito 19/25, 265, 0 TO at Buffalo (search, UNVERIFIED). DK drifted +187 to +203 while Pinnacle shortened +203 to +197. My number Vikings -3.5. INACTIVES 6:50 PM ET: DK +207 (inside +190), DeVito starting, Maye out as expected. Keep, plus $5 from T2 kill switch at +207 ($15 total). If T2 already placed: stay at $10.",
    "kill_switch": "Play at +190 or longer. Shorter than +190, or DeVito inactive: skip, $10 to Under 40.5 straight at -115 or better (T2 then falls back to $5 Patriots +4.5 straight at -110 or better). Cashman active or Stevenson out: keep. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.0032
   },
   {
    "id": "w14-thu-2",
@@ -74,7 +84,17 @@
      "side": "New England Patriots",
      "point": 4.5,
      "price": -106,
-     "why": "combined_edge -0.022 (Rule B). Pin fair 49.3% at +4.5, own 53.0%, 3.7 pts from Pin."
+     "why": "combined_edge -0.022 (Rule B). Pin fair 49.3% at +4.5, own 53.0%, 3.7 pts from Pin.",
+     "close": {
+      "point": 4.5,
+      "price": 100,
+      "pin_fair_prob": 0.4873,
+      "at": "2026-12-11T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0146,
+     "clv": -0.0146,
+     "pin_clv": -0.0273
     },
     {
      "label": "Under 40.5",
@@ -87,14 +107,24 @@
      "side": "Under",
      "point": 40.5,
      "price": -114,
-     "why": "combined_edge -0.019 (Rule B). Pin fair Under 47.4% at 39.5 (about 51.4% at 40.5), own 54.0%."
+     "why": "combined_edge -0.019 (Rule B). Pin fair Under 47.4% at 39.5 (about 51.4% at 40.5), own 54.0%.",
+     "close": {
+      "point": 39.5,
+      "price": -105,
+      "pin_fair_prob": 0.5023,
+      "at": "2026-12-11T00:12Z"
+     },
+     "point_clv": 1.0,
+     "price_clv": -0.0205,
+     "clv": 0.0195,
+     "pin_clv": -0.0304
     }
    ],
    "why": "Dog plus under on purpose: backup QB, cold night, short week shorten the game and the Patriots cover +4.5 most easily in a low score. DK moved the total up to 40.5 while Pinnacle held 39.5 (regressed: Pinnacle's price leans Over). Legs VERIFIED, SGP price UNVERIFIED until built in the app. INACTIVES 6:50 PM ET: kill switch tripped, DK total moved 40.5 to 39.5 (U -105). Skip; $5 moves to Patriots ML +207 (T1). If already placed: keep, do not add the $5.",
    "kill_switch": "Minimum SGP price +240; below that, place $5 Under 40.5 straight at -115 or better (hold No Sweat for Sunday). DK total 39.5 or lower, or Patriots +3.5 or less: skip, add $5 to Patriots ML if +190 or longer, otherwise $5 Under at 40.5 straight. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0024
   }
  ],
  "watch": [
@@ -314,7 +344,7 @@
     "net": -21.24
    }
   ],
-  "clv_season": 0.0074,
+  "clv_season": 0.0073,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -322,8 +352,8 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": null,
+  "clv_week": -0.0004,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078."
  },
- "clv_updated_at": "2026-12-08T00:12Z"
+ "clv_updated_at": "2026-12-11T00:12Z"
 }
