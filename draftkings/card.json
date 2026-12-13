@@ -151,13 +151,24 @@
      "side": "Cincinnati Bengals",
      "point": 2.5,
      "price": -103,
-     "why": "combined_edge -0.003 (Rule B). Pin fair 50.5%, own 53.0%, 2.5 pts from Pin."
+     "why": "combined_edge -0.003 (Rule B). Pin fair 50.5%, own 53.0%, 2.5 pts from Pin.",
+     "close": {
+      "point": 2.5,
+      "price": -107,
+      "pin_fair_prob": 0.5,
+      "at": "2026-12-13T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0095,
+     "clv": 0.0095,
+     "pin_clv": -0.0074
     }
    ],
    "why": "Home dog vs the public road favorite. DK shades the Chiefs side (-117 vs Pin fair 49.5%) and leaves the Bengals at fair. Burrow (ankle, ribs) limited Wed, expected to play (search, UNVERIFIED). My number Chiefs -1.5.",
    "kill_switch": "Play at +2.5 -110 or better, or +3 at -125 or better. Burrow inactive or DK down to +1.5: skip; $6 to S2 (to $21, the 30% game cap) and $9 to S3 Titans ML (to $19). If already placed: keep, no swap.",
    "result": null,
-   "net": null
+   "net": null,
+   "clv": 0.0095
   },
   {
    "id": "w14-sun-2",
@@ -184,13 +195,24 @@
      "side": "Under",
      "point": 45.5,
      "price": -110,
-     "why": "combined_edge -0.010 (Rule B). Pin fair 51.4%, own 54.5%, 3.1 pts from Pin."
+     "why": "combined_edge -0.010 (Rule B). Pin fair 51.4%, own 54.5%, 3.1 pts from Pin.",
+     "close": {
+      "point": 45.5,
+      "price": -119,
+      "pin_fair_prob": 0.5115,
+      "at": "2026-12-13T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0196,
+     "clv": 0.0196,
+     "pin_clv": -0.0123
     }
    ],
    "why": "Spencer Rattler (1-13 as a starter, 114 passing yards last week) starts for the 3-9 Saints with Shough out (shoulder). Divisional December game, Panthers win with defense and the run. Pin Under price moved from -108 to -112 since Tuesday. My total 43.5.",
    "kill_switch": "Play at 45.5 -115 or better, or 46+ at -120 or better. DK 44.5 or lower: skip; $6 to S1 (to $21) and $9 to S3 Titans ML (to $19). If already placed: keep, no swap.",
    "result": null,
-   "net": null
+   "net": null,
+   "clv": 0.0196
   },
   {
    "id": "w14-sun-3",
@@ -218,13 +240,24 @@
      "side": "Tennessee Titans",
      "point": null,
      "price": 392,
-     "why": "combined_edge +0.001 (Rule B). Pin fair 20.5%, own 22.0%, 1.5 pts from Pin."
+     "why": "combined_edge +0.001 (Rule B). Pin fair 20.5%, own 22.0%, 1.5 pts from Pin.",
+     "close": {
+      "point": null,
+      "price": 388,
+      "pin_fair_prob": 0.2062,
+      "at": "2026-12-13T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0017,
+     "clv": 0.0017,
+     "pin_clv": 0.0029
     }
    ],
    "why": "DK at Pinnacle fair after the spread ran 7.5 to 9.5. Gibbs questionable (UNVERIFIED); a Gibbs scratch is the upside. The Profit Boost turns EV +0.9% into +20.9% (promo.py, 25% token at Pin fair 20.5%). My number Lions -9.",
    "kill_switch": "Play at +360 or longer. Shorter than +360: skip, $10 to Titans +9.5 at -110 or better. If the token caps the price below +392, place without it and hold the token. If already placed: keep.",
    "result": null,
-   "net": null
+   "net": null,
+   "clv": 0.0017
   },
   {
    "id": "w14-sun-4",
@@ -251,7 +284,17 @@
      "side": "Under",
      "point": 45.5,
      "price": -111,
-     "why": "combined_edge -0.006 (Rule B). Pin 45 fair 50.0% (about 51.5% at 45.5), own 54.0%."
+     "why": "combined_edge -0.006 (Rule B). Pin 45 fair 50.0% (about 51.5% at 45.5), own 54.0%.",
+     "close": {
+      "point": 45.5,
+      "price": -111,
+      "pin_fair_prob": 0.4954,
+      "at": "2026-12-13T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": -0.0307
     },
     {
      "label": "LAC-LV Over 43.5",
@@ -298,7 +341,17 @@
      "side": "New York Jets",
      "point": 3.0,
      "price": -108,
-     "why": "combined_edge -0.015 (Rule B). Pin fair 50.5%, own 53.0%."
+     "why": "combined_edge -0.015 (Rule B). Pin fair 50.5%, own 53.0%.",
+     "close": {
+      "point": 3.0,
+      "price": -104,
+      "pin_fair_prob": 0.5046,
+      "at": "2026-12-13T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0094,
+     "clv": -0.0094,
+     "pin_clv": -0.0146
     },
     {
      "label": "49ers -5.5",
@@ -344,7 +397,17 @@
      "side": "Philadelphia Eagles",
      "point": null,
      "price": -149,
-     "why": "combined_edge -0.003 (Rule B). Pin fair 59.6%, own 61.0%."
+     "why": "combined_edge -0.003 (Rule B). Pin fair 59.6%, own 61.0%.",
+     "close": {
+      "point": null,
+      "price": -159,
+      "pin_fair_prob": 0.5955,
+      "at": "2026-12-13T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0155,
+     "clv": 0.0155,
+     "pin_clv": -0.0029
     },
     {
      "label": "Packers +2.5",
@@ -581,9 +644,9 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": -0.0004,
+  "clv_week": 0.006,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 in progress: Thursday -15.00 (Patriots ML $15 lost, Vikings 10-9; SGP skipped at $0, would have won). Season net includes Thursday."
  },
- "clv_updated_at": "2026-12-11T00:12Z"
+ "clv_updated_at": "2026-12-13T16:55Z"
 }
