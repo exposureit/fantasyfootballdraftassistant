@@ -307,13 +307,24 @@
      "side": "Over",
      "point": 43.5,
      "price": -104,
-     "why": "combined_edge -0.005 (Rule B). Pin fair 50.5%, own 52.5%."
+     "why": "combined_edge -0.005 (Rule B). Pin fair 50.5%, own 52.5%.",
+     "close": {
+      "point": 43.5,
+      "price": -103,
+      "pin_fair_prob": 0.4977,
+      "at": "2026-12-13T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0024,
+     "clv": -0.0024,
+     "pin_clv": -0.0121
     }
    ],
    "why": "1. Under 45.5: DK sits half a point above Pinnacle 45; Houston defense travels, Commanders without Omenihu, McCaffrey and Williams. 2. Over 43.5: dome, no weather, DK moved the Over price -110 to -104 while Pin held; best-priced total on the board.",
    "kill_switch": "Under needs 45.5 at -115 or better (44.5: swap leg to Commanders +3 at -105 or better). Over needs 43.5 at -110 or better (44.5: swap to Chargers ML at +135 or longer). If already placed: keep.",
    "result": null,
-   "net": null
+   "net": null,
+   "clv": -0.0012
   },
   {
    "id": "w14-sun-5",
@@ -364,13 +375,24 @@
      "side": "San Francisco 49ers",
      "point": -5.5,
      "price": -102,
-     "why": "combined_edge -0.017 (Rule B). Pin fair 48.8%, own 52.0%."
+     "why": "combined_edge -0.017 (Rule B). Pin fair 48.8%, own 52.0%.",
+     "close": {
+      "point": -4.5,
+      "price": -113,
+      "pin_fair_prob": 0.4907,
+      "at": "2026-12-13T20:20Z"
+     },
+     "point_clv": -1.0,
+     "price_clv": 0.0256,
+     "clv": -0.0144,
+     "pin_clv": -0.0143
     }
    ],
    "why": "1. Jets +3: road favorite on the key number, Broncos money pushed the ML -150 to -174; +3 at -108 catches the push at 3. 2. 49ers -5.5 -102: DK juice fell -115 to -102; Stafford played through a shoulder hit with no imaging, my number SF -6.5.",
    "kill_switch": "Jets +3 at -115 or better (+2.5: swap leg to Jets ML at +140 or longer). 49ers -5.5 at -110 or better (-6.5 or a QB change: swap leg to Bears-Dolphins Over 39.5 at -112 or better). If already placed: keep.",
    "result": null,
-   "net": null
+   "net": null,
+   "clv": -0.0119
   },
   {
    "id": "w14-sun-6",
@@ -636,7 +658,7 @@
     "net": -21.24
    }
   ],
-  "clv_season": 0.0073,
+  "clv_season": 0.0071,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -644,9 +666,9 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.006,
+  "clv_week": 0.0024,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 in progress: Thursday -15.00 (Patriots ML $15 lost, Vikings 10-9; SGP skipped at $0, would have won). Season net includes Thursday."
  },
- "clv_updated_at": "2026-12-13T16:55Z"
+ "clv_updated_at": "2026-12-13T20:20Z"
 }
