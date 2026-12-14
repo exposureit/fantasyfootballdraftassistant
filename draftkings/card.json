@@ -442,13 +442,24 @@
      "side": "Green Bay Packers",
      "point": 2.5,
      "price": -102,
-     "why": "combined_edge -0.019 (Rule B). Pin fair 48.6%, own 51.5%."
+     "why": "combined_edge -0.019 (Rule B). Pin fair 48.6%, own 51.5%.",
+     "close": {
+      "point": 2.5,
+      "price": -102,
+      "pin_fair_prob": 0.4815,
+      "at": "2026-12-14T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": -0.0235
     }
    ],
    "why": "1. Eagles ML: DK priced at Pinnacle fair, home team, shortest hold on the board. 2. Packers +2.5: home dog at Lambeau in rain and 14 mph wind (DK Network forecast Dec 11, UNVERIFIED) against a road favorite; weather compresses scoring and helps the points.",
    "kill_switch": "Eagles ML at -160 or better; Eagles starting QB ruled out: swap leg to Under 41.5 at -112 or better. Packers +2.5 at -110 or better (+1.5: swap to Packers ML +115 or longer). If already placed: keep.",
    "result": null,
-   "net": null
+   "net": null,
+   "clv": 0.0077
   }
  ],
  "watch": [
@@ -666,9 +677,9 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0024,
+  "clv_week": 0.0031,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 in progress: Thursday -15.00 (Patriots ML $15 lost, Vikings 10-9; SGP skipped at $0, would have won). Season net includes Thursday."
  },
- "clv_updated_at": "2026-12-13T20:20Z"
+ "clv_updated_at": "2026-12-14T00:12Z"
 }
