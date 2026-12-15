@@ -1,6 +1,6 @@
 {
  "week": 14,
- "title": "Week 14 Monday card",
+ "title": "Week 14 final",
  "year": "2026",
  "built_at": "2026-12-14T21:30Z",
  "lines_verified_at": "2026-12-14T21:08:00Z",
@@ -500,10 +500,10 @@
      "pin_clv": -0.0019
     }
    ],
-   "why": "Fade the loudest crowd: 85-89% of tickets on the Jaguars ML. My number Jaguars -5 / 37: Rudolph plus a top-5 defense against a slumping Lawrence (1 TD, 5 INT) in rain, and 6 points is a big share of a 37.5 total. Profit Boost token EV +9.3% (25%). VERIFIED line. INACTIVES 6:50 PM ET: kill switch tripped, DK moved to Steelers +5.5 (-106). Fallback Under 37.5 (and Steelers ML) would duplicate M2's legs, so no swap: CUT to $0, $10 moves to M2. Rudolph active (no QB change reported). If already placed at +6: keep $10 and leave M2 at $5.",
+   "why": "Fade the loudest crowd: 85-89% of tickets on the Jaguars ML. My number Jaguars -5 / 37: Rudolph plus a top-5 defense against a slumping Lawrence (1 TD, 5 INT) in rain, and 6 points is a big share of a 37.5 total. Profit Boost token EV +9.3% (25%). VERIFIED line. INACTIVES 6:50 PM ET: kill switch tripped, DK moved to Steelers +5.5 (-106). Fallback Under 37.5 (and Steelers ML) would duplicate M2's legs, so no swap: CUT to $0, $10 moves to M2. Rudolph active (no QB change reported). If already placed at +6: keep $10 and leave M2 at $5. FINAL: not placed ($0), Jaguars 27, Steelers 9.",
    "kill_switch": "Play +6 at -115 or better, or +6.5 at -120 or better. If DK is +5.5 or shorter, or Rudolph is inactive: skip and put $10 on Under 37.5 at -115 or better (or Steelers ML +200 or longer if the total is 36.5 or lower). If already placed: keep $10.",
    "result": null,
-   "net": null,
+   "net": 0.0,
    "clv": 0.013
   },
   {
@@ -568,10 +568,10 @@
      "pin_clv": -0.01
     }
    ],
-   "why": "Dog plus Under correlated on purpose: a Pittsburgh upset is most likely a rainy 20-17 game. One correlated pair for the game. Legs VERIFIED; SGP price is set by DK in the app (UNVERIFIED until built). No Sweat EV about +55%. INACTIVES 6:50 PM ET: +$10 from M1 (cut at +5.5), stake now $15 if DK's SGP is +450 or better. Below +450 the straight-ML fallback fails too (ML +211, shorter than +215): skip both, Monday spends $0. If M2 already placed at $5: add a second $10 SGP at the same legs only at +450 or better.",
+   "why": "Dog plus Under correlated on purpose: a Pittsburgh upset is most likely a rainy 20-17 game. One correlated pair for the game. Legs VERIFIED; SGP price is set by DK in the app (UNVERIFIED until built). No Sweat EV about +55%. INACTIVES 6:50 PM ET: +$10 from M1 (cut at +5.5), stake now $15 if DK's SGP is +450 or better. Below +450 the straight-ML fallback fails too (ML +211, shorter than +215): skip both, Monday spends $0. If M2 already placed at $5: add a second $10 SGP at the same legs only at +450 or better. FINAL: Jaguars 27, Steelers 9 (36 points). Under 37.5 hit, Steelers ML lost. LOSS -15.00 (graded at $15 per the 6:50 PM card; if Luke left it at $5, the loss was $5).",
    "kill_switch": "Minimum SGP +450. Below that: $5 straight Steelers ML at +215 or better. Under at 36.5 or lower: same fallback. ML also shorter than +215: $5 moves to M1 (Steelers +6, $15). Rudolph inactive: $5 Under 37.5 straight at -115 or better. If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "loss",
+   "net": -15.0,
    "clv": 0.0106
   }
  ],
@@ -596,8 +596,8 @@
   }
  ],
  "season": {
-  "record": "63-71-1",
-  "net": 278.08,
+  "record": "63-72-1",
+  "net": 263.08,
   "weeks": [
    {
     "week": 1,
@@ -650,6 +650,10 @@
    {
     "week": 13,
     "net": -21.24
+   },
+   {
+    "week": 14,
+    "net": 4.99
    }
   ],
   "clv_season": 0.0071,
@@ -662,7 +666,7 @@
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
   "clv_week": 0.0048,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
-  "week14_note": "Week 14 in progress, 3-4, +19.99: Thursday -15.00 (Patriots ML lost, Vikings 10-9), Sunday 3-3 +34.99 (Bengals +2.5 W, Under 45.5 L, Titans ML L, P1 W, P2 W, P3 L). Monday $15 pending: Steelers +6 $10, SGP Steelers ML + Under 37.5 $5."
+  "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048."
  },
  "clv_updated_at": "2026-12-15T00:13Z"
 }
