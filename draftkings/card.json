@@ -274,7 +274,17 @@
      "side": "Arizona Cardinals",
      "point": null,
      "price": 194,
-     "why": "combined_edge +0.006 (Rule B, best on the slate). Pin fair 34.6%, own 35.5%."
+     "why": "combined_edge +0.006 (Rule B, best on the slate). Pin fair 34.6%, own 35.5%.",
+     "close": {
+      "point": null,
+      "price": 183,
+      "pin_fair_prob": 0.3493,
+      "at": "2026-12-20T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0132,
+     "clv": 0.0132,
+     "pin_clv": 0.0092
     },
     {
      "label": "Cowboys ML",
@@ -287,14 +297,24 @@
      "side": "Dallas Cowboys",
      "point": null,
      "price": 180,
-     "why": "combined_edge -0.001 (Rule B). Pin fair 35.7%, own 37.0%."
+     "why": "combined_edge -0.001 (Rule B). Pin fair 35.7%, own 37.0%.",
+     "close": {
+      "point": null,
+      "price": 179,
+      "pin_fair_prob": 0.3501,
+      "at": "2026-12-20T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0013,
+     "clv": 0.0013,
+     "pin_clv": -0.007
     }
    ],
    "why": "Two late-window home/road dogs priced at or better than Pinnacle. Joint 12.4% at Pin fair vs 12.2% DK implied (promo.py +1.7%).",
    "kill_switch": "Cardinals +185 or longer (Slovis starts; Beck backup), Cowboys +170 or longer. Shorter: swap that leg for Raiders ML at +245 or longer. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0072
   },
   {
    "id": "w15-sun-p2",
@@ -632,10 +652,10 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0061,
+  "clv_week": 0.0063,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
   "week15_note": "Week 15 in progress: Thursday -15.00 (49ers 31, Chargers 21: Chargers ML lost -10; SGP Chargers +10 pushed, Under 50.5 lost at 52 points, -5; No Sweat refunded a $5 bonus bet). Sunday and Monday pending."
  },
- "clv_updated_at": "2026-12-20T16:55Z"
+ "clv_updated_at": "2026-12-20T20:20Z"
 }
