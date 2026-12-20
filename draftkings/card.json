@@ -151,14 +151,24 @@
      "side": "Houston Texans",
      "point": -3.5,
      "price": -117,
-     "why": "combined_edge -0.019 (Rule B). Pin -4 fair 50.0% (about 52% at -3.5 with the 4 added back), own 55.5%, 5.5 pts from Pin."
+     "why": "combined_edge -0.019 (Rule B). Pin -4 fair 50.0% (about 52% at -3.5 with the 4 added back), own 55.5%, 5.5 pts from Pin.",
+     "close": {
+      "point": -3.5,
+      "price": -121,
+      "pin_fair_prob": 0.5,
+      "at": "2026-12-20T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0083,
+     "clv": 0.0083,
+     "pin_clv": -0.0392
     }
    ],
    "why": "Lawrence ruled out Friday (concussion, short week), Quinn Ewers starts on the road. DK moved only from -3.5 +100 Tuesday (Lawrence questionable) to -3.5 -117; Pinnacle went to -4. DK is half a point better than Pin. My number Texans -5.",
    "kill_switch": "Play -3.5 at -120 or better, or -4 at -110 or better. -4.5 or worse, or the Texans' starting QB inactive: skip, $10 to S3 (Dolphins +13.5, to $20) and $10 to Raiders ML straight at +245 or longer (else Ravens +2.5 at +100 or better). If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0083
   },
   {
    "id": "w15-sun-2",
@@ -220,14 +230,24 @@
      "side": "Miami Dolphins",
      "point": 13.5,
      "price": -107,
-     "why": "combined_edge -0.006 (Rule B). Pin +13.5 fair 51.0%, own 53.5%, 2.5 pts from Pin."
+     "why": "combined_edge -0.006 (Rule B). Pin +13.5 fair 51.0%, own 53.5%, 2.5 pts from Pin.",
+     "close": {
+      "point": 13.5,
+      "price": -107,
+      "pin_fair_prob": 0.5046,
+      "at": "2026-12-20T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": -0.0123
     }
    ],
    "why": "Double-digit favorites cover under 50 percent (regressed); Packers without TE Kraft; cold Lambeau, gusty wind trims scoring margins. Profit Boost (25%) takes EV from -1.3% to +10.6% at Pin fair (promo.py). My number Packers -12.5. Payout $19.35, $21.68 boosted.",
    "kill_switch": "Play +13.5 at -112 or better. +13 or less: skip, $10 to Raiders ML straight at +245 or longer (Rule B, Pin fair 28.3%); if shorter, Ravens +2.5 at +100 or better. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0
   },
   {
    "id": "w15-sun-p1",
@@ -301,7 +321,17 @@
      "side": "Cincinnati Bengals",
      "point": null,
      "price": -169,
-     "why": "combined_edge -0.017 (Rule B). Pin fair 61.1%, own 63.5%. Panthers lost LBs Lloyd and Jones II, Waller doubtful (UNVERIFIED)."
+     "why": "combined_edge -0.017 (Rule B). Pin fair 61.1%, own 63.5%. Panthers lost LBs Lloyd and Jones II, Waller doubtful (UNVERIFIED).",
+     "close": {
+      "point": null,
+      "price": -175,
+      "pin_fair_prob": 0.6143,
+      "at": "2026-12-20T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0081,
+     "clv": 0.0081,
+     "pin_clv": -0.014
     },
     {
      "label": "Under 45.5 DET-MIN",
@@ -349,7 +379,17 @@
      "side": "New Orleans Saints",
      "point": null,
      "price": 261,
-     "why": "combined_edge -0.003 (Rule B). Pin fair 27.4%, own 28.5%. Bucs without Bucky Irving (UNVERIFIED)."
+     "why": "combined_edge -0.003 (Rule B). Pin fair 27.4%, own 28.5%. Bucs without Bucky Irving (UNVERIFIED).",
+     "close": {
+      "point": null,
+      "price": 248,
+      "pin_fair_prob": 0.2768,
+      "at": "2026-12-20T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0103,
+     "clv": 0.0103,
+     "pin_clv": -0.0002
     },
     {
      "label": "Falcons ML",
@@ -362,14 +402,24 @@
      "side": "Atlanta Falcons",
      "point": null,
      "price": 238,
-     "why": "combined_edge -0.001 (Rule B). Pin fair 29.5%, own 30.5%. DK drifted +200 to +238 on Washington money."
+     "why": "combined_edge -0.001 (Rule B). Pin fair 29.5%, own 30.5%. DK drifted +200 to +238 on Washington money.",
+     "close": {
+      "point": null,
+      "price": 244,
+      "pin_fair_prob": 0.2947,
+      "at": "2026-12-20T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0052,
+     "clv": -0.0052,
+     "pin_clv": -0.0012
     }
    ],
    "why": "Two division road dogs at Pinnacle's price. No Sweat on the longest parlay: EV -1.5% to +62.8% with the 70-cent refund (promo.py).",
    "kill_switch": "Saints +245 or longer, Falcons +225 or longer. If one leg is shorter: drop it and play the surviving dog as a $10 straight ML. If both: $10 Raiders ML straight at +245 or longer. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0026
   }
  ],
  "watch": [
@@ -582,10 +632,10 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0097,
+  "clv_week": 0.0061,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
   "week15_note": "Week 15 in progress: Thursday -15.00 (49ers 31, Chargers 21: Chargers ML lost -10; SGP Chargers +10 pushed, Under 50.5 lost at 52 points, -5; No Sweat refunded a $5 bonus bet). Sunday and Monday pending."
  },
- "clv_updated_at": "2026-12-18T00:12Z"
+ "clv_updated_at": "2026-12-20T16:55Z"
 }
