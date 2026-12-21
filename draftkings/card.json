@@ -1,11 +1,11 @@
 {
  "week": 15,
- "title": "Week 15 Sunday card",
+ "title": "Week 15 Monday card",
  "year": "2026",
- "built_at": "2026-12-20T15:45Z",
- "lines_verified_at": "2026-12-20T15:10:00Z",
+ "built_at": "2026-12-21T21:10Z",
+ "lines_verified_at": "2026-12-21T21:08:00Z",
  "verification": "verified",
- "verification_note": "DraftKings exact numbers via The Odds API at 15:10 UTC Sun 12/20 (370 requests left), Pinnacle no-vig reference. No Sunday side reaches Rule A (Panthers +3 and Giants -3 flag near +0.01 but fail once the 3 is priced); all six tickets are Rule B with own estimates. Inactives (11:30 AM ET) were pending at build. Injuries, splits, weather from search (UNVERIFIED). No DK odds boost found, none added. Saturday games had no card; Sunday's $70 is all on Sunday games.",
+ "verification_note": "DraftKings exact numbers via The Odds API at 21:08 UTC Mon 12/21 (346 requests left), Pinnacle no-vig reference. Nothing tonight reaches Rule A; both tickets are Rule B with own estimates. Inactives (6:45 PM ET) were pending at build. Injuries, weather and splits from search (UNVERIFIED). No DK odds boost found, none added.",
  "budget": {
   "total": 100,
   "thursday": 15,
@@ -166,8 +166,8 @@
    ],
    "why": "Lawrence ruled out Friday (concussion, short week), Quinn Ewers starts on the road. DK moved only from -3.5 +100 Tuesday (Lawrence questionable) to -3.5 -117; Pinnacle went to -4. DK is half a point better than Pin. My number Texans -5.",
    "kill_switch": "Play -3.5 at -120 or better, or -4 at -110 or better. -4.5 or worse, or the Texans' starting QB inactive: skip, $10 to S3 (Dolphins +13.5, to $20) and $10 to Raiders ML straight at +245 or longer (else Ravens +2.5 at +100 or better). If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "loss",
+   "net": -20.0,
    "clv": 0.0083
   },
   {
@@ -210,8 +210,8 @@
    ],
    "why": "Fade the crowd: Lions about 73% of tickets on Gibbs' return (Cleatz, UNVERIFIED) and DK shaded a full point to -3.5 while Pinnacle holds -4.5. Buying Pinnacle's number a point cheaper. My number Vikings -4.",
    "kill_switch": "Play -3.5 at -115 or better, or -4 at -108 or better. -4.5 or worse, or Minnesota's starting QB inactive: skip, $10 to S3 (Dolphins +13.5, to $20). If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "loss",
+   "net": -10.0,
    "clv": -0.0114
   },
   {
@@ -255,8 +255,8 @@
    ],
    "why": "Double-digit favorites cover under 50 percent (regressed); Packers without TE Kraft; cold Lambeau, gusty wind trims scoring margins. Profit Boost (25%) takes EV from -1.3% to +10.6% at Pin fair (promo.py). My number Packers -12.5. Payout $19.35, $21.68 boosted.",
    "kill_switch": "Play +13.5 at -112 or better. +13 or less: skip, $10 to Raiders ML straight at +245 or longer (Rule B, Pin fair 28.3%); if shorter, Ravens +2.5 at +100 or better. If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "loss",
+   "net": -10.0,
    "clv": 0.0
   },
   {
@@ -322,8 +322,8 @@
    ],
    "why": "Two late-window home/road dogs priced at or better than Pinnacle. Joint 12.4% at Pin fair vs 12.2% DK implied (promo.py +1.7%).",
    "kill_switch": "Cardinals +185 or longer (Slovis starts; Beck backup), Cowboys +170 or longer. Shorter: swap that leg for Raiders ML at +245 or longer. If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "loss",
+   "net": -10.0,
    "clv": 0.0072
   },
   {
@@ -389,8 +389,8 @@
    ],
    "why": "Bengals ML is the only clean way to back Cincinnati (DK Bengals -3 is -0.059, never-bet). Under 45.5 at Pinnacle's price. DK auto-price about +215.",
    "kill_switch": "Bengals ML -180 or better; Under at 45.5 or higher at -110 or better. If DET-MIN total drops to 44.5: swap Under leg for Saints-Bucs Over 43.5 at -105 or better. If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "loss",
+   "net": -10.0,
    "clv": -0.0077
   },
   {
@@ -457,19 +457,83 @@
    ],
    "why": "Two division road dogs at Pinnacle's price. No Sweat on the longest parlay: EV -1.5% to +62.8% with the 70-cent refund (promo.py).",
    "kill_switch": "Saints +245 or longer, Falcons +225 or longer. If one leg is shorter: drop it and play the surviving dog as a $10 straight ML. If both: $10 Raiders ML straight at +245 or longer. If already placed: keep.",
-   "result": null,
-   "net": null,
+   "result": "win",
+   "net": 112.02,
    "clv": 0.0026
+  },
+  {
+   "id": "w15-mon-1",
+   "type": "single",
+   "day": "monday",
+   "placed": true,
+   "name": "Under 36.5 -106",
+   "game": "Patriots at Chiefs (MNF)",
+   "kickoff": "Mon 12/21 08:15 PM",
+   "stake": 10,
+   "price": "-106",
+   "payout": 19.43,
+   "estimate": "53.0%",
+   "breakeven": "51.5%",
+   "legs": [
+    {
+     "label": "Under 36.5",
+     "pick": "Under 36.5",
+     "game": "New England Patriots at Kansas City Chiefs",
+     "away": "New England Patriots",
+     "home": "Kansas City Chiefs",
+     "commence_time": "2026-12-22T01:15:00Z",
+     "market": "totals",
+     "side": "Under",
+     "point": 36.5,
+     "price": -106,
+     "why": "combined_edge -0.014 (Rule B). Pin 37 Under fair 52.1% (about 50% at 36.5), own 53.0%."
+    }
+   ],
+   "why": "Sustained wind near 20 mph with gusts of 30 to 40 forecast at Arrowhead, a backup QB with sore ribs, and about 76% of total bets on the Over (one source, UNVERIFIED). The market already took 2 points off (38.5 to 36.5), so this is a thin edge, not a gift. My number 35.5.",
+   "kill_switch": "Play Under 36.5 at -112 or better, or 37+ at -115 or better. 36 or lower: skip, $10 to Patriots +10.5 at -110 or better, else $10 to M2 at +430 or longer. DeVito inactive (Morton starts): keep. If already placed: keep the $10.",
+   "result": null,
+   "net": null
+  },
+  {
+   "id": "w15-mon-2",
+   "type": "single",
+   "day": "monday",
+   "placed": true,
+   "promo": "Profit Boost",
+   "name": "Patriots ML +456",
+   "game": "Patriots at Chiefs (MNF)",
+   "kickoff": "Mon 12/21 08:15 PM",
+   "stake": 5,
+   "price": "+456",
+   "payout": 27.8,
+   "estimate": "19.0%",
+   "breakeven": "18.0%",
+   "legs": [
+    {
+     "label": "Patriots ML",
+     "pick": "New England Patriots ML",
+     "game": "New England Patriots at Kansas City Chiefs",
+     "away": "New England Patriots",
+     "home": "Kansas City Chiefs",
+     "commence_time": "2026-12-22T01:15:00Z",
+     "market": "h2h",
+     "side": "New England Patriots",
+     "point": null,
+     "price": 456,
+     "why": "combined_edge -0.002 (Rule B). Pin fair 17.8%, own 19.0%."
+    }
+   ],
+   "why": "Smallest DK markup in this game, and wind plus a low total raises upset variance. Pinnacle shortened New England (+462 to +445) while DK drifted longer. Payout $27.80, $33.50 with a 25% Profit Boost; boost EV +19.1% at Pin fair (promo.py).",
+   "kill_switch": "Play at +430 or longer. Shorter, or DeVito inactive: skip, $5 to Patriots +10.5 at -110 or better, else add $5 to M1 if the Under is still playable. If already placed: keep the $5.",
+   "result": null,
+   "net": null
   }
  ],
  "watch": [
-  "Inactives 11:30 AM ET: Texans QB (S1), Vikings QB (S2, 8:20 PM), Panthers Waller, Rams Garrett, Ravens K Loop.",
-  "S1 Texans: -3.5 at -120 or better, -4 at -110 or better; -4.5 kills ($10 to S3, $10 Raiders ML +245+ straight).",
-  "S2 Vikings: -3.5 at -115 or better, -4 at -108 or better; -4.5 kills ($10 to S3).",
-  "S3 Dolphins +13.5 at -112 or better; +13 kills ($10 Raiders ML +245+ straight, else Ravens +2.5 at +100 or better).",
-  "P1: Cardinals +185+, Cowboys +170+ (swap leg: Raiders ML +245+). P2: Bengals ML -180 or better, Under 45.5+ at -110 or better (swap: Saints-Bucs Over 43.5 at -105 or better). P3: Saints +245+, Falcons +225+.",
-  "Ravens-Steelers Under at 40 or higher (DK 39.5 -114, Pin 38.5; gusts 17-25 mph): would replace P2's Under leg.",
-  "Monday Patriots at Chiefs: $15 reserved for Monday's card; gusts over 30 mph forecast at Arrowhead (UNVERIFIED)."
+  "Inactives 6:45 PM ET: Tommy DeVito (chest/ribs, questionable, expected to start). Out: M1 stays, M2 moves to Patriots +10.5.",
+  "M1 Under: 36.5 at -112 or better, 37+ at -115 or better; 36 or lower kills ($10 to Patriots +10.5 at -110 or better).",
+  "M2 Patriots ML: +430 or longer; shorter kills ($5 to Patriots +10.5 at -110 or better).",
+  "Arrowhead wind near 20 mph, gusts 30 to 40 forecast (UNVERIFIED)."
  ],
  "board": [
   {
@@ -596,16 +660,16 @@
    "kickoff": "Mon 12/21 08:15 PM",
    "game": "New England Patriots at Kansas City Chiefs",
    "spread": "New England Patriots +10.5 (-109) / Kansas City Chiefs -10.5 (-110)",
-   "total": "37.5 (O -105 / U -114)",
-   "ml": "New England Patriots +446 / Kansas City Chiefs -600",
-   "pinnacle": "Pin Kansas City Chiefs -10.5 (-110) / 37.5, ML fair New England Patriots 16.8%",
-   "my_number": "Chiefs -10.5 / 37",
-   "read": "MNF pending Monday's card, $15 reserved. Wind gusts 30+ mph forecast."
+   "total": "36.5 (O -113 / U -106)",
+   "ml": "New England Patriots +456 / Kansas City Chiefs -620",
+   "pinnacle": "Pin Kansas City Chiefs -10.5 (-104) / 37, ML fair New England Patriots 17.8%",
+   "my_number": "Chiefs -10 / 35.5",
+   "read": "M1 Under 36.5 (-0.014), M2 Patriots ML +456 (-0.002). Pass the spread: 83% of bets already on Patriots +10.5."
   }
  ],
  "season": {
-  "record": "63-74-1",
-  "net": 248.08,
+  "record": "64-79-1",
+  "net": 300.1,
   "weeks": [
    {
     "week": 1,
@@ -675,7 +739,7 @@
   "clv_week": 0.0023,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
-  "week15_note": "Week 15 in progress: Thursday -15.00 (49ers 31, Chargers 21: Chargers ML lost -10; SGP Chargers +10 pushed, Under 50.5 lost at 52 points, -5; No Sweat refunded a $5 bonus bet). Sunday and Monday pending."
+  "week15_note": "Week 15 in progress, 1-7, +37.02 (Thu -15.00, Sun +52.02). Sunday 1-5: Saints 32, Bucs 20 and Falcons 22, Commanders 21 cashed the +1120 parlay (+112.02); the other five tickets lost. Monday pending."
  },
  "clv_updated_at": "2026-12-21T00:12Z"
 }
