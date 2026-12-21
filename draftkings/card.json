@@ -195,14 +195,24 @@
      "side": "Minnesota Vikings",
      "point": -3.5,
      "price": -112,
-     "why": "combined_edge -0.015 (Rule B). Pin -4.5 +106 fair 47.4% (about 51% at -3.5 with margin 4 added), own 53.3%, 5.9 pts from Pin."
+     "why": "combined_edge -0.015 (Rule B). Pin -4.5 +106 fair 47.4% (about 51% at -3.5 with margin 4 added), own 53.3%, 5.9 pts from Pin.",
+     "close": {
+      "point": -3.5,
+      "price": -107,
+      "pin_fair_prob": 0.4954,
+      "at": "2026-12-21T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0114,
+     "clv": -0.0114,
+     "pin_clv": -0.0329
     }
    ],
    "why": "Fade the crowd: Lions about 73% of tickets on Gibbs' return (Cleatz, UNVERIFIED) and DK shaded a full point to -3.5 while Pinnacle holds -4.5. Buying Pinnacle's number a point cheaper. My number Vikings -4.",
    "kill_switch": "Play -3.5 at -115 or better, or -4 at -108 or better. -4.5 or worse, or Minnesota's starting QB inactive: skip, $10 to S3 (Dolphins +13.5, to $20). If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.0114
   },
   {
    "id": "w15-sun-3",
@@ -364,14 +374,24 @@
      "side": "Under",
      "point": 45.5,
      "price": -102,
-     "why": "combined_edge -0.007 (Rule B). Pin 46 Under fair 51.8%, own 53.0%. December division rematch, Vikings defense, total up a point since Thursday."
+     "why": "combined_edge -0.007 (Rule B). Pin 46 Under fair 51.8%, own 53.0%. December division rematch, Vikings defense, total up a point since Thursday.",
+     "close": {
+      "point": 46.5,
+      "price": -109,
+      "pin_fair_prob": 0.526,
+      "at": "2026-12-21T00:12Z"
+     },
+     "point_clv": -1.0,
+     "price_clv": 0.0166,
+     "clv": -0.0234,
+     "pin_clv": 0.021
     }
    ],
    "why": "Bengals ML is the only clean way to back Cincinnati (DK Bengals -3 is -0.059, never-bet). Under 45.5 at Pinnacle's price. DK auto-price about +215.",
    "kill_switch": "Bengals ML -180 or better; Under at 45.5 or higher at -110 or better. If DET-MIN total drops to 44.5: swap Under leg for Saints-Bucs Over 43.5 at -105 or better. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.0077
   },
   {
    "id": "w15-sun-p3",
@@ -644,7 +664,7 @@
     "net": 4.99
    }
   ],
-  "clv_season": 0.0071,
+  "clv_season": 0.0068,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -652,10 +672,10 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0063,
+  "clv_week": 0.0023,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
   "week15_note": "Week 15 in progress: Thursday -15.00 (49ers 31, Chargers 21: Chargers ML lost -10; SGP Chargers +10 pushed, Under 50.5 lost at 52 points, -5; No Sweat refunded a $5 bonus bet). Sunday and Monday pending."
  },
- "clv_updated_at": "2026-12-20T20:20Z"
+ "clv_updated_at": "2026-12-21T00:12Z"
 }
