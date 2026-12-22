@@ -486,13 +486,24 @@
      "side": "Under",
      "point": 36.5,
      "price": -106,
-     "why": "combined_edge -0.014 (Rule B). Pin 37 Under fair 52.1% (about 50% at 36.5), own 53.0%."
+     "why": "combined_edge -0.014 (Rule B). Pin 37 Under fair 52.1% (about 50% at 36.5), own 53.0%.",
+     "close": {
+      "point": 36.5,
+      "price": 103,
+      "pin_fair_prob": 0.5023,
+      "at": "2026-12-22T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.022,
+     "clv": -0.022,
+     "pin_clv": -0.0123
     }
    ],
    "why": "Sustained wind near 20 mph with gusts of 30 to 40 forecast at Arrowhead, a backup QB with sore ribs, and about 76% of total bets on the Over (one source, UNVERIFIED). The market already took 2 points off (38.5 to 36.5), so this is a thin edge, not a gift. My number 35.5.",
    "kill_switch": "Play Under 36.5 at -112 or better, or 37+ at -115 or better. 36 or lower: skip, $10 to Patriots +10.5 at -110 or better, else $10 to M2 at +430 or longer. DeVito inactive (Morton starts): keep. If already placed: keep the $10.",
    "result": null,
-   "net": null
+   "net": null,
+   "clv": -0.022
   },
   {
    "id": "w15-mon-2",
@@ -520,13 +531,24 @@
      "side": "New England Patriots",
      "point": null,
      "price": 456,
-     "why": "combined_edge -0.002 (Rule B). Pin fair 17.8%, own 19.0%."
+     "why": "combined_edge -0.002 (Rule B). Pin fair 17.8%, own 19.0%.",
+     "close": {
+      "point": null,
+      "price": 469,
+      "pin_fair_prob": 0.1768,
+      "at": "2026-12-22T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0041,
+     "clv": -0.0041,
+     "pin_clv": -0.0031
     }
    ],
    "why": "Smallest DK markup in this game, and wind plus a low total raises upset variance. Pinnacle shortened New England (+462 to +445) while DK drifted longer. Payout $27.80, $33.50 with a 25% Profit Boost; boost EV +19.1% at Pin fair (promo.py).",
    "kill_switch": "Play at +430 or longer. Shorter, or DeVito inactive: skip, $5 to Patriots +10.5 at -110 or better, else add $5 to M1 if the Under is still playable. If already placed: keep the $5.",
    "result": null,
-   "net": null
+   "net": null,
+   "clv": -0.0041
   }
  ],
  "watch": [
@@ -728,7 +750,7 @@
     "net": 4.99
    }
   ],
-  "clv_season": 0.0068,
+  "clv_season": 0.0066,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -736,10 +758,10 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0023,
+  "clv_week": -0.0008,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
   "week15_note": "Week 15 in progress, 1-7, +37.02 (Thu -15.00, Sun +52.02). Sunday 1-5: Saints 32, Bucs 20 and Falcons 22, Commanders 21 cashed the +1120 parlay (+112.02); the other five tickets lost. Monday pending."
  },
- "clv_updated_at": "2026-12-21T00:12Z"
+ "clv_updated_at": "2026-12-22T00:12Z"
 }
