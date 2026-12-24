@@ -22,9 +22,9 @@
    "kickoff": "Thu 12/24 08:15 PM",
    "promo": "Profit Boost",
    "name": "Eagles +6.5 -111",
-   "stake": 10,
+   "stake": 0,
    "price": "-111",
-   "payout": 19.01,
+   "payout": 0,
    "estimate": "53.5%",
    "breakeven": "52.6%",
    "legs": [
@@ -42,7 +42,7 @@
      "why": "combined_edge -0.017 (Rule B). Pin fair 50.9% at +6.5, own 53.5%, 2.6 pts from Pin."
     }
    ],
-   "why": "Own 53.5% vs 52.6% breakeven. A 5-9 road favorite off a 10-point game laying 6.5 in heavy rain with a total of 35.5: points are worth more in a low game. Pinnacle came from Texans -7.5 to -6.5 with McKee and no Barkley known, against 58% of tickets on Houston (TheSpread, UNVERIFIED). My number Texans -6. Thin edge. $20.26 with a 25% boost.",
+   "why": "Own 53.5% vs 52.6% breakeven. A 5-9 road favorite off a 10-point game laying 6.5 in heavy rain with a total of 35.5: points are worth more in a low game. Pinnacle came from Texans -7.5 to -6.5 with McKee and no Barkley known, against 58% of tickets on Houston (TheSpread, UNVERIFIED). My number Texans -6. Thin edge. $20.26 with a 25% boost. INACTIVES CHECK 6:49 PM ET: DK moved to +6 -106, kill switch tripped. Cut to $0, $10 moves to Under 35.5 straight. If already placed at +6.5: keep the $10 and skip w16-thu-3.",
    "kill_switch": "Play +6.5 at -115 or better. +6 or lower: skip, $10 to Under 35.5 straight at -108 or better, and T2 becomes $5 Eagles ML straight at +230 or longer. McKee inactive: skip both tickets, all $15 to Under 35.5 at -108 or better. Carter in or out: keep. If already placed: keep the $10.",
    "result": null,
    "net": null,
@@ -57,9 +57,9 @@
    "kickoff": "Thu 12/24 08:15 PM",
    "promo": "No Sweat",
    "name": "SGP Eagles ML + Under 35.5",
-   "stake": 5,
+   "stake": 0,
    "price": "+475 min",
-   "payout": 28.75,
+   "payout": 0,
    "estimate": "18.0%",
    "breakeven": "17.4%",
    "legs": [
@@ -90,11 +90,80 @@
      "why": "combined_edge -0.023 (Rule B). Pin fair 50.7% at 36 (about 49.5% at 35.5), own 53.0%, about 3.5 pts from Pin."
     }
    ],
-   "why": "Dog plus under on purpose: McKee wins this only if Houston stays stuck in the rain. Own 30.5% x 59% Under when the Eagles win = 18.0% vs 17.4% at +475. 80% of total tickets on the Over (SportsBettingDime, UNVERIFIED): crowd fade. SGP price UNVERIFIED, minimum +475.",
+   "why": "Dog plus under on purpose: McKee wins this only if Houston stays stuck in the rain. Own 30.5% x 59% Under when the Eagles win = 18.0% vs 17.4% at +475. 80% of total tickets on the Over (SportsBettingDime, UNVERIFIED): crowd fade. SGP price UNVERIFIED, minimum +475. INACTIVES CHECK 6:49 PM ET: T1 kill switch turns this into $5 Eagles ML straight at +230. Cut to $0, hold No Sweat for Sunday. If already placed: keep the $5 and skip w16-thu-4.",
    "kill_switch": "Minimum +475. Below it, or DK total 34.5 or lower: $5 Eagles ML straight at +230 or longer (hold No Sweat for Sunday); if the ML is shorter than +230, add the $5 to T1. McKee inactive: skip, $5 to Under 35.5 at -108 or better. If already placed: keep the $5.",
    "result": null,
    "net": null,
    "clv": null
+  },
+  {
+   "id": "w16-thu-3",
+   "type": "single",
+   "day": "thursday",
+   "placed": true,
+   "game": "Texans at Eagles",
+   "kickoff": "Thu 12/24 08:15 PM",
+   "name": "Under 35.5 -104",
+   "stake": 10,
+   "price": "-104",
+   "payout": 19.62,
+   "estimate": "53.0%",
+   "breakeven": "51.0%",
+   "legs": [
+    {
+     "label": "Under 35.5",
+     "pick": "Under 35.5",
+     "game": "Houston Texans at Philadelphia Eagles",
+     "away": "Houston Texans",
+     "home": "Philadelphia Eagles",
+     "commence_time": "2026-12-25T01:15:00Z",
+     "market": "totals",
+     "side": "Under",
+     "point": 35.5,
+     "price": -104,
+     "why": "combined_edge -0.017 (Rule B). Pin fair 51.2% at 36, own 53.0%."
+    }
+   ],
+   "why": "Replaces w16-thu-1 (+6 kill switch). Steady rain, 10 to 15 mph wind. Official inactives list not found in search at 6:49 PM ET; McKee reported as the starter by the Eagles' site (UNVERIFIED active).",
+   "kill_switch": "Play Under 35.5 at -108 or better. If Eagles +6.5 was already placed: skip this. McKee inactive: all $15 here.",
+   "result": null,
+   "net": null,
+   "clv": null
+  },
+  {
+   "id": "w16-thu-4",
+   "type": "single",
+   "day": "thursday",
+   "placed": true,
+   "game": "Texans at Eagles",
+   "kickoff": "Thu 12/24 08:15 PM",
+   "name": "Eagles ML +230",
+   "stake": 5,
+   "price": "+230",
+   "payout": 16.5,
+   "estimate": "30.5%",
+   "breakeven": "30.3%",
+   "legs": [
+    {
+     "label": "Eagles ML",
+     "pick": "Philadelphia Eagles ML",
+     "game": "Houston Texans at Philadelphia Eagles",
+     "away": "Houston Texans",
+     "home": "Philadelphia Eagles",
+     "commence_time": "2026-12-25T01:15:00Z",
+     "market": "h2h",
+     "side": "Philadelphia Eagles",
+     "point": null,
+     "price": 230,
+     "why": "combined_edge -0.013 (Rule B). Pin fair 29.0%, own 30.5%."
+    }
+   ],
+   "why": "Replaces w16-thu-2 under the +6 kill switch. Edge is thin and +230 is the floor. Profit Boost moves here if the token allows (UNVERIFIED). Official inactives list not found in search at 6:49 PM ET; McKee reported as the starter by the Eagles' site (UNVERIFIED active).",
+   "kill_switch": "+230 or longer. Shorter: $5 to Under 35.5 at -108 or better. McKee inactive: skip. If the SGP was already placed: skip this.",
+   "result": null,
+   "net": null,
+   "clv": null,
+   "promo": "Profit Boost"
   }
  ],
  "watch": [
