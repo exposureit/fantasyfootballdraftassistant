@@ -3,7 +3,7 @@
  "title": "Week 16 Sunday card",
  "year": "2026",
  "built_at": "2026-12-27T15:13Z",
- "lines_verified_at": "2026-12-27T15:10:00Z",
+ "lines_verified_at": "2026-12-27T16:36:00Z",
  "verification": "verified",
  "verification_note": "DraftKings exact numbers via The Odds API at 15:10 UTC Sun 12/27 (310 requests left), Pinnacle no-vig reference. No side reaches Rule A; all six tickets are Rule B with own estimates. Inactives (11:30 AM ET) were pending at build. Injuries, splits and weather from search (UNVERIFIED). No DK odds boost found, none added. No Friday or Saturday tickets.",
  "budget": {
@@ -223,9 +223,9 @@
    "name": "Falcons +3.5 -115",
    "game": "Buccaneers at Falcons",
    "kickoff": "Sun 12/27 01:00 PM",
-   "stake": 15,
+   "stake": 0,
    "price": "-115",
-   "payout": 28.04,
+   "payout": 0,
    "estimate": "54.8%",
    "breakeven": "53.5%",
    "legs": [
@@ -243,7 +243,7 @@
      "why": "combined_edge -0.002 (Rule B). Pin fair 53.3%, own 54.8%. My number Bucs -3."
     }
    ],
-   "why": "Best honest price on the slate. Same number as Pinnacle, and Pinnacle charges -120 for it. Robinson and London being out already moved this from +3 to +3.5, so we get the hook past the key 3 in a game totaled 40.5. Tampa is missing Bucky Irving.",
+   "why": "Best honest price on the slate. Same number as Pinnacle, and Pinnacle charges -120 for it. Robinson and London being out already moved this from +3 to +3.5, so we get the hook past the key 3 in a game totaled 40.5. Tampa is missing Bucky Irving. INACTIVES CHECK 11:36 AM ET: DK moved to +3 -101, kill switch tripped. Cut to $0: $10 to Over 55.5 Jaguars-Cowboys (w16-sun-4), $5 more on Chiefs +2.5. If already placed at +3.5: keep the $15, skip w16-sun-4 and leave Chiefs at $15.",
    "kill_switch": "+3.5 at -120 or better. +3 or worse than -120: skip, $10 to Over 55.5 Jaguars-Cowboys (-111 or better) and $5 more on Chiefs +2.5. Daniel Jones inactive: same. If already placed: keep.",
    "result": null,
    "net": null,
@@ -257,9 +257,9 @@
    "name": "Chiefs +2.5 -104",
    "game": "49ers at Chiefs",
    "kickoff": "Sun 12/27 04:25 PM",
-   "stake": 15,
+   "stake": 20,
    "price": "-104",
-   "payout": 29.42,
+   "payout": 39.23,
    "estimate": "52.5%",
    "breakeven": "51.0%",
    "legs": [
@@ -277,7 +277,7 @@
      "why": "combined_edge +0.007 (Rule B). Pin fair 53.7% at +3, own 52.5%. My number 49ers -2."
     }
    ],
-   "why": "Crowd fade: 82% of tickets on the road favorite (Cleatz, UNVERIFIED), yet DK went from 49ers -3 to -2.5. 49ers are without Evans, Samuel, Lenoir and RG Puni; Mahomes was a full participant all week. The table's +0.007 is flattering: priced for the key 3 this is about 49% at Pinnacle, so it rests on my estimate.",
+   "why": "Crowd fade: 82% of tickets on the road favorite (Cleatz, UNVERIFIED), yet DK went from 49ers -3 to -2.5. 49ers are without Evans, Samuel, Lenoir and RG Puni; Mahomes was a full participant all week. The table's +0.007 is flattering: priced for the key 3 this is about 49% at Pinnacle, so it rests on my estimate. INACTIVES CHECK 11:36 AM ET: raised from $15 to $20 with $5 from the Falcons kill switch. If Falcons +3.5 was already placed: stay at $15.",
    "kill_switch": "+2.5 at -110 or better, or +3 at -118 or better. +2 or lower, or Mahomes inactive (2:55 PM ET): skip, $10 to Over 55.5 Jaguars-Cowboys (-111 or better) and $5 to Raiders ML (-160 or better). If already placed: keep.",
    "result": null,
    "net": null,
@@ -317,6 +317,40 @@
    "net": null,
    "clv": null,
    "promo": "Profit Boost"
+  },
+  {
+   "id": "w16-sun-4",
+   "type": "single",
+   "day": "sunday",
+   "placed": true,
+   "name": "Over 55.5 -108 Jaguars-Cowboys",
+   "game": "Jaguars at Cowboys",
+   "kickoff": "Sun 12/27 08:20 PM",
+   "stake": 10,
+   "price": "-108",
+   "payout": 19.26,
+   "estimate": "52.6%",
+   "breakeven": "51.9%",
+   "legs": [
+    {
+     "label": "Over 55.5",
+     "pick": "Over 55.5",
+     "game": "Jacksonville Jaguars at Dallas Cowboys",
+     "away": "Jacksonville Jaguars",
+     "home": "Dallas Cowboys",
+     "commence_time": "2026-12-28T01:20:00Z",
+     "market": "totals",
+     "side": "Over",
+     "point": 55.5,
+     "price": -108,
+     "why": "combined_edge -0.008 (Rule B). Pin fair 51.1% at 55.5. Estimate 52.6% is the minimum implied by the card's -111 floor."
+    }
+   ],
+   "why": "Replaces w16-sun-1 (Falcons +3 kill switch), named in that kill switch. If Falcons +3.5 was already placed: skip this.",
+   "kill_switch": "Over 55.5 at -111 or better. 56.5 or higher, or Prescott ruled out: skip, $10 to Raiders -3 at -110 or better if before 4:05 PM ET. If already placed: keep.",
+   "result": null,
+   "net": null,
+   "clv": null
   },
   {
    "id": "w16-sun-p1",
@@ -374,9 +408,9 @@
    "name": "Parlay: Ravens ML + Over 40.5 NE-NYJ",
    "game": "Browns at Ravens / Patriots at Jets",
    "kickoff": "Sun 12/27 01:00 PM",
-   "stake": 10,
+   "stake": 0,
    "price": "+203",
-   "payout": 30.3,
+   "payout": 0,
    "estimate": "34.3%",
    "breakeven": "33.0%",
    "legs": [
@@ -407,7 +441,7 @@
      "why": "combined_edge -0.005 (Rule B). Pin fair 51.1% at 41, own 54.6%. DK is half a point under Pinnacle's 41. Mild, light wind."
     }
    ],
-   "why": "ML avoids laying the key 3. Joint 34.3% on my numbers vs 33.0% breakeven.",
+   "why": "ML avoids laying the key 3. Joint 34.3% on my numbers vs 33.0% breakeven. INACTIVES CHECK 11:36 AM ET: DK total moved to 41.5, which kills the Over 40.5 leg. Cut to $0, $10 moves to Ravens ML + Raiders ML (w16-sun-p4). If already placed at Over 40.5: keep the $10 and skip w16-sun-p4.",
    "kill_switch": "Ravens ML -167 or better, Over 40.5 at -120 or better (41.5 kills it). Brissett not starting: swap for Raiders ML at -160 or better. DeVito inactive: swap the Over for Over 55.5 Jaguars-Cowboys at -111 or better. If already placed: keep.",
    "result": null,
    "net": null,
@@ -459,9 +493,57 @@
    "result": null,
    "net": null,
    "clv": null
+  },
+  {
+   "id": "w16-sun-p4",
+   "type": "parlay",
+   "day": "sunday",
+   "placed": true,
+   "name": "Parlay: Ravens ML + Raiders ML",
+   "game": "Browns at Ravens / Titans at Raiders",
+   "kickoff": "Sun 12/27 01:00 PM",
+   "stake": 10,
+   "price": "+169",
+   "payout": 26.86,
+   "estimate": "38.6%",
+   "breakeven": "37.2%",
+   "legs": [
+    {
+     "label": "Ravens ML",
+     "pick": "Baltimore Ravens ML",
+     "game": "Cleveland Browns at Baltimore Ravens",
+     "away": "Cleveland Browns",
+     "home": "Baltimore Ravens",
+     "commence_time": "2026-12-27T18:00:00Z",
+     "market": "h2h",
+     "side": "Baltimore Ravens",
+     "point": null,
+     "price": -157,
+     "why": "combined_edge -0.015 (Rule B). Pin fair 59.6%, own 62.8%. Brissett reported as the starter."
+    },
+    {
+     "label": "Raiders ML",
+     "pick": "Las Vegas Raiders ML",
+     "game": "Tennessee Titans at Las Vegas Raiders",
+     "away": "Tennessee Titans",
+     "home": "Las Vegas Raiders",
+     "commence_time": "2026-12-27T21:05:00Z",
+     "market": "h2h",
+     "side": "Las Vegas Raiders",
+     "point": null,
+     "price": -156,
+     "why": "combined_edge -0.023 (Rule B). Pin fair 58.7%. Estimate 61.5% is the minimum implied by the card's -160 floor."
+    }
+   ],
+   "why": "Replaces w16-sun-p2 after the total hit 41.5. Over 55.5 is already used in w16-sun-4, so the other listed swap, Raiders ML, takes the leg. If the original parlay was already placed: skip this.",
+   "kill_switch": "Ravens ML -167 or better, Raiders ML -160 or better. Brissett not starting: skip, $10 to Raiders ML straight. If already placed: keep.",
+   "result": null,
+   "net": null,
+   "clv": null
   }
  ],
  "watch": [
+  "11:36 AM ET: Falcons +3.5 and Ravens/Over 40.5 parlay killed on line moves; swaps Over 55.5 and Raiders ML are now used. Official 1 PM inactives lists not found in search.",
   "Inactives 11:30 AM ET, NOT yet checked at build: Daniel Jones (S1), Beck and Howard (P1), Brissett and DeVito (P2), Herbert (P3).",
   "S1 Falcons +3.5 at -120 or better; +3 kills.",
   "S2 Chiefs +2.5 at -110 or better; +2 kills. Mahomes and Creed Humphrey: inactives 2:55 PM ET.",
