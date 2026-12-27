@@ -3,7 +3,7 @@
  "title": "Week 16 Sunday card",
  "year": "2026",
  "built_at": "2026-12-27T15:13Z",
- "lines_verified_at": "2026-12-27T16:36:00Z",
+ "lines_verified_at": "2026-12-27T22:50:00Z",
  "verification": "verified",
  "verification_note": "DraftKings exact numbers via The Odds API at 15:10 UTC Sun 12/27 (310 requests left), Pinnacle no-vig reference. No side reaches Rule A; all six tickets are Rule B with own estimates. Inactives (11:30 AM ET) were pending at build. Injuries, splits and weather from search (UNVERIFIED). No DK odds boost found, none added. No Friday or Saturday tickets.",
  "budget": {
@@ -311,9 +311,9 @@
    "name": "Cowboys +3 -102",
    "game": "Jaguars at Cowboys",
    "kickoff": "Sun 12/27 08:20 PM",
-   "stake": 10,
+   "stake": 20,
    "price": "-102",
-   "payout": 19.8,
+   "payout": 39.61,
    "estimate": "51.8%",
    "breakeven": "50.5%",
    "legs": [
@@ -331,7 +331,7 @@
      "why": "combined_edge +0.013 (Rule B). Pin fair 53.8% at +3.5, own 51.8%. My number Jaguars -2.5."
     }
    ],
-   "why": "Money is moving to Dallas (ML +175 to +150) against 76% of tickets on Jacksonville (Cleatz, UNVERIFIED). Jaguars have the AFC South clinched; Lawrence is back from a concussion. Table says +0.013, but Pinnacle is +3.5, so the honest number is about 49%. Smallest single for that reason; the boost is what makes it good.",
+   "why": "Money is moving to Dallas (ML +175 to +150) against 76% of tickets on Jacksonville (Cleatz, UNVERIFIED). Jaguars have the AFC South clinched; Lawrence is back from a concussion. Table says +0.013, but Pinnacle is +3.5, so the honest number is about 49%. Smallest single for that reason; the boost is what makes it good. INACTIVES CHECK 6:50 PM ET: raised from $10 to $20 with $10 from the Over 55.5 kill switch. DK still +3 -102, combined_edge now +0.023 (Rule A). If Over 55.5 was already placed: stay at $10.",
    "kill_switch": "+3 at -105 or better; +3.5 at -118 or better is an upgrade, take it. +2.5 or lower, or Prescott ruled out before 4:05 PM ET: skip, $10 to Raiders ML (-160 or better). If already placed: keep.",
    "result": null,
    "net": null,
@@ -346,9 +346,9 @@
    "name": "Over 55.5 -108 Jaguars-Cowboys",
    "game": "Jaguars at Cowboys",
    "kickoff": "Sun 12/27 08:20 PM",
-   "stake": 10,
+   "stake": 0,
    "price": "-108",
-   "payout": 19.26,
+   "payout": 0,
    "estimate": "52.6%",
    "breakeven": "51.9%",
    "legs": [
@@ -366,7 +366,7 @@
      "why": "combined_edge -0.008 (Rule B). Pin fair 51.1% at 55.5. Estimate 52.6% is the minimum implied by the card's -111 floor."
     }
    ],
-   "why": "Replaces w16-sun-1 (Falcons +3 kill switch), named in that kill switch. If Falcons +3.5 was already placed: skip this.",
+   "why": "Replaces w16-sun-1 (Falcons +3 kill switch), named in that kill switch. If Falcons +3.5 was already placed: skip this. INACTIVES CHECK 6:50 PM ET: DK total moved to 56.5, kill switch tripped. Cut to $0. The named swap (Raiders -3) needed a 4:05 PM ET bet, so the $10 moves to Cowboys +3 (w16-sun-3). If already placed at Over 55.5: keep the $10 and leave Cowboys at $10.",
    "kill_switch": "Over 55.5 at -111 or better. 56.5 or higher, or Prescott ruled out: skip, $10 to Raiders -3 at -110 or better if before 4:05 PM ET. If already placed: keep.",
    "result": null,
    "net": null,
@@ -643,6 +643,7 @@
   }
  ],
  "watch": [
+  "6:50 PM ET: Over 55.5 Jaguars-Cowboys killed (DK 56.5), $10 to Cowboys +3. Official Jaguars and Cowboys inactives not found in search; Travis Hunter (thumb) was questionable.",
   "11:36 AM ET: Falcons +3.5 and Ravens/Over 40.5 parlay killed on line moves; swaps Over 55.5 and Raiders ML are now used. Official 1 PM inactives lists not found in search.",
   "Inactives 11:30 AM ET, NOT yet checked at build: Daniel Jones (S1), Beck and Howard (P1), Brissett and DeVito (P2), Herbert (P3).",
   "S1 Falcons +3.5 at -120 or better; +3 kills.",
