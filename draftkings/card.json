@@ -284,14 +284,24 @@
      "side": "Kansas City Chiefs",
      "point": 2.5,
      "price": -104,
-     "why": "combined_edge +0.007 (Rule B). Pin fair 53.7% at +3, own 52.5%. My number 49ers -2."
+     "why": "combined_edge +0.007 (Rule B). Pin fair 53.7% at +3, own 52.5%. My number 49ers -2.",
+     "close": {
+      "point": 2.5,
+      "price": -113,
+      "pin_fair_prob": 0.507,
+      "at": "2026-12-27T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0207,
+     "clv": 0.0207,
+     "pin_clv": -0.0028
     }
    ],
    "why": "Crowd fade: 82% of tickets on the road favorite (Cleatz, UNVERIFIED), yet DK went from 49ers -3 to -2.5. 49ers are without Evans, Samuel, Lenoir and RG Puni; Mahomes was a full participant all week. The table's +0.007 is flattering: priced for the key 3 this is about 49% at Pinnacle, so it rests on my estimate. INACTIVES CHECK 11:36 AM ET: raised from $15 to $20 with $5 from the Falcons kill switch. If Falcons +3.5 was already placed: stay at $15.",
    "kill_switch": "+2.5 at -110 or better, or +3 at -118 or better. +2 or lower, or Mahomes inactive (2:55 PM ET): skip, $10 to Over 55.5 Jaguars-Cowboys (-111 or better) and $5 to Raiders ML (-160 or better). If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0207
   },
   {
    "id": "w16-sun-3",
@@ -545,14 +555,24 @@
      "side": "Under",
      "point": 51.5,
      "price": -108,
-     "why": "combined_edge -0.015 (Rule B). Pin fair 50.5%, own 53.0%. Same number as Pinnacle. Titans lose Tate, Raiders lose Mayer. Crosby sitting would hurt this leg."
+     "why": "combined_edge -0.015 (Rule B). Pin fair 50.5%, own 53.0%. Same number as Pinnacle. Titans lose Tate, Raiders lose Mayer. Crosby sitting would hurt this leg.",
+     "close": {
+      "point": 51.5,
+      "price": 101,
+      "pin_fair_prob": 0.4908,
+      "at": "2026-12-27T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0217,
+     "clv": -0.0217,
+     "pin_clv": -0.0284
     }
    ],
    "why": "Two legs at Pinnacle's own numbers. Joint 27.9% on my numbers vs 26.6% breakeven.",
    "kill_switch": "Chargers -4.5 at -110 or better, Under 51.5 at -112 or better. Herbert inactive, or -5 or more: swap that leg for Patriots ML at +112 or longer. Under at 50.5 or lower: swap for Over 55.5 Jaguars-Cowboys at -111 or better. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.0109
   },
   {
    "id": "w16-sun-p4",
@@ -602,14 +622,24 @@
      "side": "Las Vegas Raiders",
      "point": null,
      "price": -156,
-     "why": "combined_edge -0.023 (Rule B). Pin fair 58.7%. Estimate 61.5% is the minimum implied by the card's -160 floor."
+     "why": "combined_edge -0.023 (Rule B). Pin fair 58.7%. Estimate 61.5% is the minimum implied by the card's -160 floor.",
+     "close": {
+      "point": null,
+      "price": -148,
+      "pin_fair_prob": 0.5817,
+      "at": "2026-12-27T20:20Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0126,
+     "clv": -0.0126,
+     "pin_clv": -0.0277
     }
    ],
    "why": "Replaces w16-sun-p2 after the total hit 41.5. Over 55.5 is already used in w16-sun-4, so the other listed swap, Raiders ML, takes the leg. If the original parlay was already placed: skip this.",
    "kill_switch": "Ravens ML -167 or better, Raiders ML -160 or better. Brissett not starting: skip, $10 to Raiders ML straight. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.0056
   }
  ],
  "watch": [
@@ -791,7 +821,7 @@
     "net": 49.82
    }
   ],
-  "clv_season": 0.0062,
+  "clv_season": 0.006,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -799,11 +829,11 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": -0.0028,
+  "clv_week": -0.0015,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
   "week15_note": "Week 15 final 2-8, +49.82 (Thu -15.00, Sun +52.02, Mon +12.80). Monday: Patriots 23, Chiefs 20 (43 points). Patriots ML +456 WON +22.80 (graded unboosted), Under 36.5 -106 LOST -10.00. Week 15 CLV -0.0008.",
   "week16_note": "Week 16 in progress: Thursday +4.62 (Texans 17, Eagles 13; 30 points). Under 35.5 -104 WON +9.62, Eagles ML +230 LOST -5.00. Sunday and Monday pending."
  },
- "clv_updated_at": "2026-12-27T16:55Z"
+ "clv_updated_at": "2026-12-27T20:20Z"
 }
