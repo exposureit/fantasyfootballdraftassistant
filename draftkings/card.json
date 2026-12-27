@@ -240,14 +240,24 @@
      "side": "Atlanta Falcons",
      "point": 3.5,
      "price": -115,
-     "why": "combined_edge -0.002 (Rule B). Pin fair 53.3%, own 54.8%. My number Bucs -3."
+     "why": "combined_edge -0.002 (Rule B). Pin fair 53.3%, own 54.8%. My number Bucs -3.",
+     "close": {
+      "point": 3.0,
+      "price": -101,
+      "pin_fair_prob": 0.5379,
+      "at": "2026-12-27T16:55Z"
+     },
+     "point_clv": 0.5,
+     "price_clv": -0.0324,
+     "clv": -0.0124,
+     "pin_clv": 0.003
     }
    ],
    "why": "Best honest price on the slate. Same number as Pinnacle, and Pinnacle charges -120 for it. Robinson and London being out already moved this from +3 to +3.5, so we get the hook past the key 3 in a game totaled 40.5. Tampa is missing Bucky Irving. INACTIVES CHECK 11:36 AM ET: DK moved to +3 -101, kill switch tripped. Cut to $0: $10 to Over 55.5 Jaguars-Cowboys (w16-sun-4), $5 more on Chiefs +2.5. If already placed at +3.5: keep the $15, skip w16-sun-4 and leave Chiefs at $15.",
    "kill_switch": "+3.5 at -120 or better. +3 or worse than -120: skip, $10 to Over 55.5 Jaguars-Cowboys (-111 or better) and $5 more on Chiefs +2.5. Daniel Jones inactive: same. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.0124
   },
   {
    "id": "w16-sun-2",
@@ -377,7 +387,17 @@
      "side": "Arizona Cardinals",
      "point": null,
      "price": 277,
-     "why": "combined_edge -0.009 (Rule B). Pin fair 25.6%, own 27.6%. Beck starts, Love returns; Saints on backup Rattler. Price drifted from +219 to +277."
+     "why": "combined_edge -0.009 (Rule B). Pin fair 25.6%, own 27.6%. Beck starts, Love returns; Saints on backup Rattler. Price drifted from +219 to +277.",
+     "close": {
+      "point": null,
+      "price": 280,
+      "pin_fair_prob": 0.2482,
+      "at": "2026-12-27T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0021,
+     "clv": -0.0021,
+     "pin_clv": -0.0171
     },
     {
      "label": "Steelers ML",
@@ -390,14 +410,24 @@
      "side": "Pittsburgh Steelers",
      "point": null,
      "price": 134,
-     "why": "combined_edge -0.014 (Rule B). Pin fair 41.3%, own 43.8%. Howard's first start is priced; this side was -1.5 a week ago. Panthers off a 45-point upset, Boswell and Herbig cleared."
+     "why": "combined_edge -0.014 (Rule B). Pin fair 41.3%, own 43.8%. Howard's first start is priced; this side was -1.5 a week ago. Panthers off a 45-point upset, Boswell and Herbig cleared.",
+     "close": {
+      "point": null,
+      "price": 149,
+      "pin_fair_prob": 0.3794,
+      "at": "2026-12-27T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0257,
+     "clv": -0.0257,
+     "pin_clv": -0.048
     }
    ],
    "why": "Two dogs priced close to Pinnacle. Joint 10.6% at Pin fair, 12.1% on my numbers, vs 11.3% breakeven. Loses about 88 times in 100.",
    "kill_switch": "Cardinals +265 or longer, Steelers +130 or longer. If one fails: swap it for Patriots ML at +112 or longer. Beck or Howard inactive: swap that leg. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null,
+   "clv": -0.0139,
    "promo": "No Sweat"
   },
   {
@@ -425,7 +455,17 @@
      "side": "Baltimore Ravens",
      "point": null,
      "price": -160,
-     "why": "combined_edge -0.017 (Rule B). Pin fair 59.9%, own 62.8%. Price went from -145 to -160 with 79% of tickets and 84% of spread money reported on Cleveland. Ravens secondary is thin."
+     "why": "combined_edge -0.017 (Rule B). Pin fair 59.9%, own 62.8%. Price went from -145 to -160 with 79% of tickets and 84% of spread money reported on Cleveland. Ravens secondary is thin.",
+     "close": {
+      "point": null,
+      "price": -158,
+      "pin_fair_prob": 0.5955,
+      "at": "2026-12-27T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.003,
+     "clv": -0.003,
+     "pin_clv": -0.0199
     },
     {
      "label": "Over 40.5",
@@ -438,14 +478,24 @@
      "side": "Over",
      "point": 40.5,
      "price": -116,
-     "why": "combined_edge -0.005 (Rule B). Pin fair 51.1% at 41, own 54.6%. DK is half a point under Pinnacle's 41. Mild, light wind."
+     "why": "combined_edge -0.005 (Rule B). Pin fair 51.1% at 41, own 54.6%. DK is half a point under Pinnacle's 41. Mild, light wind.",
+     "close": {
+      "point": 41.5,
+      "price": -104,
+      "pin_fair_prob": 0.5069,
+      "at": "2026-12-27T16:55Z"
+     },
+     "point_clv": 1.0,
+     "price_clv": -0.0272,
+     "clv": 0.0128,
+     "pin_clv": -0.0301
     }
    ],
    "why": "ML avoids laying the key 3. Joint 34.3% on my numbers vs 33.0% breakeven. INACTIVES CHECK 11:36 AM ET: DK total moved to 41.5, which kills the Over 40.5 leg. Cut to $0, $10 moves to Ravens ML + Raiders ML (w16-sun-p4). If already placed at Over 40.5: keep the $10 and skip w16-sun-p4.",
    "kill_switch": "Ravens ML -167 or better, Over 40.5 at -120 or better (41.5 kills it). Brissett not starting: swap for Raiders ML at -160 or better. DeVito inactive: swap the Over for Over 55.5 Jaguars-Cowboys at -111 or better. If already placed: keep.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.0049
   },
   {
    "id": "w16-sun-p3",
@@ -472,7 +522,17 @@
      "side": "Los Angeles Chargers",
      "point": -4.5,
      "price": -105,
-     "why": "combined_edge -0.015 (Rule B). Pin fair 49.8%, own 52.6%. Miami is 1-13 without Achane or guard Savaiinaea. My number Chargers -5."
+     "why": "combined_edge -0.015 (Rule B). Pin fair 49.8%, own 52.6%. Miami is 1-13 without Achane or guard Savaiinaea. My number Chargers -5.",
+     "close": {
+      "point": -4.5,
+      "price": -105,
+      "pin_fair_prob": 0.4977,
+      "at": "2026-12-27T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": -0.0145
     },
     {
      "label": "Under 51.5",
@@ -519,7 +579,17 @@
      "side": "Baltimore Ravens",
      "point": null,
      "price": -157,
-     "why": "combined_edge -0.015 (Rule B). Pin fair 59.6%, own 62.8%. Brissett reported as the starter."
+     "why": "combined_edge -0.015 (Rule B). Pin fair 59.6%, own 62.8%. Brissett reported as the starter.",
+     "close": {
+      "point": null,
+      "price": -158,
+      "pin_fair_prob": 0.5955,
+      "at": "2026-12-27T16:55Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0015,
+     "clv": 0.0015,
+     "pin_clv": -0.0154
     },
     {
      "label": "Raiders ML",
@@ -721,7 +791,7 @@
     "net": 49.82
    }
   ],
-  "clv_season": 0.0065,
+  "clv_season": 0.0062,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -729,11 +799,11 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": 0.0004,
+  "clv_week": -0.0028,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
   "week15_note": "Week 15 final 2-8, +49.82 (Thu -15.00, Sun +52.02, Mon +12.80). Monday: Patriots 23, Chiefs 20 (43 points). Patriots ML +456 WON +22.80 (graded unboosted), Under 36.5 -106 LOST -10.00. Week 15 CLV -0.0008.",
   "week16_note": "Week 16 in progress: Thursday +4.62 (Texans 17, Eagles 13; 30 points). Under 35.5 -104 WON +9.62, Eagles ML +230 LOST -5.00. Sunday and Monday pending."
  },
- "clv_updated_at": "2026-12-25T00:12Z"
+ "clv_updated_at": "2026-12-27T16:55Z"
 }
