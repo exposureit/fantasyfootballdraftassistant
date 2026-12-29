@@ -701,8 +701,8 @@
    ],
    "why": "A first-place 8-5-1 team getting a full touchdown from an 11-3 Lions side reported without Sewell, Miller, Hutchinson and Campbell. 62 to 85% of spread tickets are on Detroit (UNVERIFIED). Against us: Pinnacle is already at 7.5 and the line has moved 1.5 points toward Detroit, so this rests on my estimate, not on price.",
    "kill_switch": "+7 at -113 or better, or +7.5 at -118 or better (an upgrade, take it). +6.5 or lower: skip, $10 to Under 50.5 at -108 or better; if that is gone too, $10 to Giants +6.5 at -105 or better. McCarthy inactive: skip both tickets, all $15 to Under 50.5 at -108 or better. St. Brown in or out: only the number matters. If already placed: keep the $10.",
-   "result": null,
-   "net": null,
+   "result": "push",
+   "net": 0.0,
    "clv": -0.007
   },
   {
@@ -746,8 +746,8 @@
    ],
    "why": "Smallest DK markup in this game: Pinnacle has the same +263. My Lions -6 is worth about 29% for a Giants win. The boost is what makes it good: EV +14.8% at Pinnacle's fair price with a 25% token, -2.8% without. Loses about 7 times in 10.",
    "kill_switch": "+255 or longer. Shorter: skip, add the $5 to Giants +7 at -113 or better (move the Profit Boost there). McCarthy inactive: skip, see ticket 1. If already placed: keep the $5.",
-   "result": null,
-   "net": null,
+   "result": "loss",
+   "net": -5.0,
    "clv": -0.0088
   }
  ],
@@ -770,8 +770,8 @@
   }
  ],
  "season": {
-  "record": "68-84-1",
-  "net": 313.61,
+  "record": "68-85-2",
+  "net": 308.61,
   "weeks": [
    {
     "week": 1,
@@ -832,6 +832,10 @@
    {
     "week": 15,
     "net": 49.82
+   },
+   {
+    "week": 16,
+    "net": -4.29
    }
   ],
   "clv_season": 0.0061,
@@ -846,7 +850,7 @@
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
   "week15_note": "Week 15 final 2-8, +49.82 (Thu -15.00, Sun +52.02, Mon +12.80). Monday: Patriots 23, Chiefs 20 (43 points). Patriots ML +456 WON +22.80 (graded unboosted), Under 36.5 -106 LOST -10.00. Week 15 CLV -0.0008.",
-  "week16_note": "Week 16 in progress, 3-4, +0.71 (Thu +4.62, Sun -3.91). Sunday 2-3: Chiefs +2.5 WON +19.23, Ravens ML + Raiders ML WON +16.86, Cowboys +3 LOST -20.00, Cardinals ML + Steelers ML LOST -10.00, Chargers -4.5 + Under 51.5 LOST -10.00. Graded at the stakes left after the inactives checks. Monday pending."
+  "week16_note": "Week 16 final 3-5-1, -4.29 (Thu +4.62, Sun -3.91, Mon -5.00). Monday: Lions 17, Giants 10. Giants +7 -109 PUSHED (lost by exactly 7), Giants ML +263 LOST -5.00. Week 16 CLV +0.0016."
  },
  "clv_updated_at": "2026-12-29T00:12Z"
 }
