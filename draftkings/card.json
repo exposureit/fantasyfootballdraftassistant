@@ -1,77 +1,385 @@
 {
-  "week": 1,
-  "title": "Week 1",
-  "year": "2026",
-  "built_at": "2026-09-12T13:45:00Z",
-  "lines_verified_at": "2026-09-12T13:43:00Z",
-  "verification": "verified",
-  "verification_note": "Every line is DraftKings' own number, pulled through The Odds API.",
-  "budget": {"total": 100, "sunday": 90, "monday": 10, "thursday": 0},
-  "tickets": [
-    {"id": "C1", "type": "single", "day": "sunday", "name": "Cardinals +9.5", "game": "Cardinals at Chargers", "kickoff": "Sun 4:25 PM", "stake": 15, "price": "-105", "payout": 14.29, "estimate": 54, "breakeven": 51.2,
-     "why": "Sharp money on Arizona (36% of tickets, 62% of handle). My number LAC -8.5. Week 1 dogs of 6.5+ are 32-13-1 ATS since 2013.",
-     "kill_switch": "At +9 or lower, or if Jeremiyah Love is inactive, cut to $7.50 and move the rest to Under 41.5.", "result": null, "net": null},
-    {"id": "C2", "type": "single", "day": "sunday", "name": "Under 41.5", "game": "Falcons at Steelers", "kickoff": "Sun 1:00 PM", "stake": 20, "price": "-115", "payout": 17.39, "estimate": 56, "breakeven": 53.5,
-     "why": "Spread moved two points to Pittsburgh, total did not move. A third-string QB lowers both team totals. My number 39.5.",
-     "kill_switch": "Pass at 40.5 or lower.", "result": null, "net": null},
-    {"id": "C3", "type": "single", "day": "sunday", "name": "Vikings -1.5", "game": "Packers at Vikings", "kickoff": "Sun 4:25 PM", "stake": 10, "price": "-112", "payout": 8.93, "estimate": 56, "breakeven": 52.8,
-     "why": "Green Bay without Josh Jacobs, Micah Parsons, and two linemen who missed all preseason. Murray at home in a dome. My number MIN -3.",
-     "kill_switch": "Pass at -2.5 or worse.", "result": null, "net": null},
-    {"id": "C4", "type": "single", "day": "sunday", "name": "Dolphins +3", "game": "Dolphins at Raiders", "kickoff": "Sun 4:25 PM", "stake": 10, "price": "-108", "payout": 9.26, "estimate": 55, "breakeven": 51.9,
-     "why": "On the key number. My number LV -2. Brock Bowers out for Las Vegas, Miami has no designations.",
-     "kill_switch": "Pass at +2.5.", "result": null, "net": null},
-    {"id": "C5", "type": "single", "day": "sunday", "name": "Panthers +3", "game": "Bears at Panthers", "kickoff": "Sun 1:00 PM", "stake": 5, "price": "-102", "payout": 4.90, "estimate": 56, "breakeven": 50.5,
-     "why": "93% of tickets on a road favorite in its first road game of a second-year system. My number CHI -1.5. Carolina's line is banged up, hence $5.",
-     "kill_switch": "Pass if the price is worse than -110.", "result": null, "net": null},
-    {"id": "P1", "type": "parlay", "day": "sunday", "name": "Week 1 dog stack", "stake": 10, "price": "+618", "payout": 61.80, "estimate": 18, "breakeven": 13.9,
-     "legs": [
-       {"pick": "Cardinals +9.5 (-105)", "game": "ARI at LAC", "why": "Core play."},
-       {"pick": "Browns +8.5 (-108)", "game": "CLE at JAX", "why": "35% storm chance, Watson's first start since the Achilles, and a 39.5 total where 8.5 points is a lot of room."},
-       {"pick": "Saints +7 (-110)", "game": "NO at DET", "why": "Seven is the number. If DK shows +6.5, swap to Falcons +6."}
-     ],
-     "kill_switch": "Standard cross-game parlay. Do not toggle Same Game Parlay. If the slip is more than 10% below +618, a leg moved.", "result": null, "net": null},
-    {"id": "P2", "type": "parlay", "day": "sunday", "name": "Slow-start unders", "stake": 10, "price": "+607", "payout": 60.70, "estimate": 17, "breakeven": 14.1,
-     "legs": [
-       {"pick": "Under 41.5 (-115)", "game": "ATL at PIT", "why": "Core play."},
-       {"pick": "Under 39.5 (-102)", "game": "CLE at JAX", "why": "Run-first Cleveland into the top run defense, weather in the forecast."},
-       {"pick": "Under 44.5 (-110)", "game": "BUF at HOU", "why": "Houston finished second in EPA allowed and sacked Allen eight times in November."}
-     ],
-     "kill_switch": "Standard cross-game parlay.", "result": null, "net": null},
-    {"id": "P3", "type": "parlay", "day": "sunday", "name": "Value moneylines", "stake": 10, "price": "+850", "payout": 85.00, "estimate": 14, "breakeven": 10.5,
-     "legs": [
-       {"pick": "Vikings ML (-125)", "game": "GB at MIN", "why": "My 58% against a 55.6 breakeven."},
-       {"pick": "Broncos ML (+120)", "game": "DEN at KC", "why": "Healthy 14-3 team against a Chiefs team missing its left tackle and starting safety, Mahomes off an ACL. My 55% against 45.5."},
-       {"pick": "Panthers ML (+140)", "game": "CHI at CAR", "why": "My 45% against 41.7."}
-     ],
-     "kill_switch": "Highest-edge ticket. Put a Profit Boost token here if DK offers one.", "result": null, "net": null},
-    {"id": "P4", "type": "sgp", "day": "monday", "name": "Broncos +2.5 and Under 43.5", "game": "Broncos at Chiefs", "kickoff": "Mon 8:15 PM", "stake": 10, "price": "+200 min", "payout": 20.00, "estimate": 34, "breakeven": 33.3,
-     "legs": [
-       {"pick": "Broncos +2.5 (-105)", "game": "DEN at KC", "why": "Take +3 if it appears."},
-       {"pick": "Under 43.5 (-105)", "game": "DEN at KC", "why": "Dog plus under, positively correlated."}
-     ],
-     "kill_switch": "DK converts this to a Same Game Parlay. Accept at +200 or better. Below that, two $5 straight bets. Re-checked at the Monday 5:00 PM update.", "result": null, "net": null}
+ "week": 17,
+ "title": "Week 17 Thursday card",
+ "year": "2026",
+ "built_at": "2026-12-31T21:06Z",
+ "lines_verified_at": "2026-12-31T21:04:00Z",
+ "verification": "verified",
+ "verification_note": "DraftKings exact numbers via The Odds API at 21:04 UTC Thu 12/31 (271 requests left), Pinnacle no-vig as reference. The SGP price is UNVERIFIED (minimum +250). Nothing tonight reaches Rule A. Official inactives (6:45 PM ET) were pending at build. Injuries, weather and public money from search (UNVERIFIED). No Saturday tickets, so Sunday keeps its full $70.",
+ "budget": {
+  "total": 100,
+  "thursday": 15,
+  "sunday": 70,
+  "monday": 15
+ },
+ "tickets": [
+  {
+   "day": "thursday",
+   "placed": true,
+   "game": "Ravens at Bengals",
+   "kickoff": "Thu 12/31 08:15 PM",
+   "id": "w17-thu-1",
+   "type": "single",
+   "promo": "Profit Boost",
+   "name": "Ravens ML +454",
+   "stake": 10,
+   "price": "+454",
+   "payout": 55.4,
+   "estimate": "20.0%",
+   "breakeven": "18.1%",
+   "legs": [
+    {
+     "label": "Ravens ML",
+     "pick": "Baltimore Ravens ML",
+     "game": "Baltimore Ravens at Cincinnati Bengals",
+     "away": "Baltimore Ravens",
+     "home": "Cincinnati Bengals",
+     "commence_time": "2027-01-01T01:16:00Z",
+     "market": "h2h",
+     "side": "Baltimore Ravens",
+     "point": null,
+     "price": 454,
+     "why": "combined_edge +0.009 (Rule B). Pin fair 18.9%, own 20.0%, 1.1 pts from Pin.",
+     "close": {
+      "point": null,
+      "price": 439,
+      "pin_fair_prob": 0.1882,
+      "at": "2027-01-01T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.005,
+     "clv": 0.005,
+     "pin_clv": 0.0077
+    }
+   ],
+   "why": "Best price in the game: DK pays +454 where Pinnacle pays +413. Pin fair 18.9% vs 18.1% breakeven, own 20% (my number Bengals -10). About 65% of tickets and 72% of money are on Cincinnati (UNVERIFIED). Cincinnati is missing a starting corner, a guard and two ends. Against us: Baltimore is out of it, Brissett starts behind a backup left tackle, and other ways of reading the market put this at 17%, below breakeven. The boost is what makes it clearly good: EV +26% at Pin fair with a 25% token, +5% without. Loses about 4 times in 5.",
+   "kill_switch": "+430 or longer. Shorter, or Brissett inactive: skip both tickets, all $15 to Under 51.5 at -110 or better (if the Under is gone: Ravens +10.5 at -108 or better, not if Brissett is out). Burrow inactive: if not placed yet, only play it if +430 is somehow still there. If already placed: keep the $10.",
+   "result": null,
+   "net": null,
+   "clv": 0.005
+  },
+  {
+   "day": "thursday",
+   "placed": true,
+   "game": "Ravens at Bengals",
+   "kickoff": "Thu 12/31 08:15 PM",
+   "id": "w17-thu-2",
+   "type": "sgp",
+   "promo": "No Sweat",
+   "name": "SGP Ravens +10.5 + Under 51.5",
+   "stake": 5,
+   "price": "+250 min",
+   "payout": 17.5,
+   "estimate": "29.7%",
+   "breakeven": "28.6%",
+   "legs": [
+    {
+     "label": "Ravens +10.5",
+     "pick": "Baltimore Ravens +10.5",
+     "game": "Baltimore Ravens at Cincinnati Bengals",
+     "away": "Baltimore Ravens",
+     "home": "Cincinnati Bengals",
+     "commence_time": "2027-01-01T01:16:00Z",
+     "market": "spreads",
+     "side": "Baltimore Ravens",
+     "point": 10.5,
+     "price": -106,
+     "why": "combined_edge -0.033 (Rule B). Pin fair 52.2% at +11.5 (about 49.5% at +10.5), own 52.0%, about 2.5 pts from Pin.",
+     "close": {
+      "point": 10.5,
+      "price": -102,
+      "pin_fair_prob": 0.5218,
+      "at": "2027-01-01T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0096,
+     "clv": -0.0096,
+     "pin_clv": 0.0072
+    },
+    {
+     "label": "Under 51.5",
+     "pick": "Under 51.5",
+     "game": "Baltimore Ravens at Cincinnati Bengals",
+     "away": "Baltimore Ravens",
+     "home": "Cincinnati Bengals",
+     "commence_time": "2027-01-01T01:16:00Z",
+     "market": "totals",
+     "side": "Under",
+     "point": 51.5,
+     "price": -109,
+     "why": "combined_edge -0.022 (Rule B). Pin fair 50.0%, own 53.0%, 3 pts from Pin.",
+     "close": {
+      "point": 51.5,
+      "price": -109,
+      "pin_fair_prob": 0.5,
+      "at": "2027-01-01T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": -0.0215
+    }
+   ],
+   "why": "Dog plus under: Baltimore stays close by running and shortening the game. Ravens +10.5 own 52%, Under 51.5 own 53%, both together 29.7% vs 28.6% at +250. Cincinnati ran for its points last week (Perine 137 yards, Burrow 117 passing). Against us: both secondaries are thin, the air is calm, and 56% of total money is on the Over (UNVERIFIED). At Pinnacle's fair price this is about -5% before the No Sweat. SGP price UNVERIFIED, minimum +250.",
+   "kill_switch": "Minimum +250 with Ravens +10.5 and Under 51.5 (+235 is fine if DK gives Ravens +11 or better). Below that, or Ravens +10 or lower: $5 to Under 51.5 straight at -110 or better, and hold the No Sweat for Sunday. Total 50.5 or lower: $5 to Ravens +10.5 straight at -108 or better. Brissett inactive: skip, see ticket 1. If already placed: keep the $5.",
+   "result": null,
+   "net": null,
+   "clv": -0.0048
+  }
+ ],
+ "watch": [
+  "Ravens ML: used tonight, but not on Tuesday's terms. Tuesday's kill (Pinnacle fair below 21%) tripped at 18.9%, and the edge fell from +0.021 to +0.009. It is on the card because DK's price also went from +393 to +454.",
+  "Cowboys -3: dead. DK reached -3 at -106, but Pinnacle dropped to -2.5, which was the kill. Do not take it.",
+  "Chiefs -7 at -102 or better, Saturday 8:00 PM ET (DK -7.5 -106 now, Pin also -7.5). Tightened from -108 because Pinnacle no longer sits at 7 with heavy juice. Luke would have to take it in the app; up to $10 from Sunday. Kill: Mahomes out, or Pinnacle back to -7.",
+  "Eagles +17.5 at -108 or better (DK +16.5 -106 now; Pin +17.5 fair 53.7%). Rule A at that price. Up to $10 from Sunday. Kill: McKee out, or Pinnacle drops to +17.",
+  "Vikings -3.5 at -103 or better (DK -115 now; Pin -4.5 fair 48.3%). Rule A at that price. Up to $10 from Sunday. Kill: Pinnacle drops to -4 or lower.",
+  "Monday: Texans-Packers Over 40.5 at -105 or better (DK -117 now; Pin total 41.5). Rule A at that price. Kill: Pinnacle drops to 41.",
+  "News for Sunday: Lamb protocol, Geno Smith knee, Bijan Robinson and London, DeVito chest, the Steelers starter, Colts center Bortolini, and why the Bears moved from -4.5 to -6."
+ ],
+ "board": [
+  {
+   "kickoff": "Thu 12/31 08:16 PM",
+   "game": "Baltimore Ravens at Cincinnati Bengals",
+   "spread": "Baltimore Ravens +10.5 (-106) / Cincinnati Bengals -10.5 (-113)",
+   "total": "51.5 (O -110 / U -109)",
+   "ml": "Baltimore Ravens +454 / Cincinnati Bengals -620",
+   "pinnacle": "Pin Bengals -11.5 (+104) fair 47.8% / 51.5, ML fair Bengals 81.1%",
+   "my_number": "Bengals -10 / 50.5",
+   "read": "TNF, two tickets tonight. Ravens ML +454 (+0.009) is the best price in the game. Out: Hamilton, Humphrey, Stanley, Awuzie; Hill, Risner, Stewart, C Johnson, Bozeman. Since Tuesday: Bengals -9.5 to -10.5, Bengals ML -515 to -620."
+  },
+  {
+   "kickoff": "Sat 01/02 04:31 PM",
+   "game": "Washington Commanders at Jacksonville Jaguars",
+   "spread": "Washington Commanders +6.5 (-109) / Jacksonville Jaguars -6.5 (-110)",
+   "total": "43.5 (O -107 / U -112)",
+   "ml": "Washington Commanders +254 / Jacksonville Jaguars -313",
+   "pinnacle": "Pin Jaguars -7 (+107) fair 46.9% / 43, ML fair Jaguars 72.6%",
+   "my_number": "Jaguars -6.5 / 43.5",
+   "read": "Prelim. Saturday, no ticket. Total is down two points at both books. Lawrence off the injury report, Daniels full on Tuesday's (elbow). Commanders ML +254 is -0.008. Pass. Since Tuesday: total 45.5 to 43.5, Jaguars ML -288 to -313."
+  },
+  {
+   "kickoff": "Sat 01/02 08:01 PM",
+   "game": "Kansas City Chiefs at Los Angeles Chargers",
+   "spread": "Kansas City Chiefs -7.5 (-106) / Los Angeles Chargers +7.5 (-113)",
+   "total": "44.5 (O -102 / U -117)",
+   "ml": "Kansas City Chiefs -413 / Los Angeles Chargers +325",
+   "pinnacle": "Pin Chiefs -7.5 (-101) fair 48.8% / 44, ML fair Chiefs 75.9%",
+   "my_number": "Chiefs -7 / 44",
+   "read": "Prelim. Saturday night, no ticket. Mahomes on track to play, Worthy not practicing, Henley out for LA. Pin moved to 7.5, so DK's half-point gap is gone. Chargers ML +325 (+0.005) is near fair, short of Rule A. Pass. Since Tuesday: total 43.5 to 44.5, Chiefs ML -390 to -413."
+  },
+  {
+   "kickoff": "Sun 01/03 01:01 PM",
+   "game": "New Orleans Saints at Atlanta Falcons",
+   "spread": "New Orleans Saints -2.5 (-104) / Atlanta Falcons +2.5 (-115)",
+   "total": "45.5 (O -106 / U -113)",
+   "ml": "New Orleans Saints -131 / Atlanta Falcons +111",
+   "pinnacle": "Pin Saints -2.5 (+101) fair 48.3% / 45, ML fair Saints 54.4%",
+   "my_number": "Saints -2 / 45",
+   "read": "Prelim. DK came off the 3 to Saints -2.5, matching Pin. No fresh status found for Bijan Robinson (knee) or London (concussion). Falcons +2.5 -115 is -0.018. Pass; Robinson's status decides it. Since Tuesday: Saints -3 to -2.5, total 44.5 to 45.5, Saints ML -159 to -131."
+  },
+  {
+   "kickoff": "Sun 01/03 01:01 PM",
+   "game": "Buffalo Bills at Miami Dolphins",
+   "spread": "Buffalo Bills -16.5 (-105) / Miami Dolphins +16.5 (-114)",
+   "total": "43.5 (O -115 / U -104)",
+   "ml": "Buffalo Bills -1700 / Miami Dolphins +940",
+   "pinnacle": "Pin Bills -17 (+106) fair 47.2% / 44, ML fair Bills 91.4%",
+   "my_number": "Bills -16.5 / 43.5",
+   "read": "Prelim. Bills clinch the top seed with a win or tie and could rest people late. DK 16.5, Pin 17. No spread or total near fair. Pass. Since Tuesday: Bills ML -1620 to -1700."
+  },
+  {
+   "kickoff": "Sun 01/03 01:01 PM",
+   "game": "Seattle Seahawks at Carolina Panthers",
+   "spread": "Seattle Seahawks -3.5 (-111) / Carolina Panthers +3.5 (-108)",
+   "total": "45.5 (O -109 / U -110)",
+   "ml": "Seattle Seahawks -190 / Carolina Panthers +160",
+   "pinnacle": "Pin Seahawks -3.5 (-110) fair 50.9% / 45.5, ML fair Seahawks 64.7%",
+   "my_number": "Seahawks -3.5 / 45.5",
+   "read": "Prelim. Money has come for Seattle: ML -175 to -190. Seahawks ML is -0.008, short of Rule A. Lean Seattle, no bet yet. Since Tuesday: Seahawks ML -175 to -190."
+  },
+  {
+   "kickoff": "Sun 01/03 01:01 PM",
+   "game": "Indianapolis Colts at Cleveland Browns",
+   "spread": "Indianapolis Colts +6.5 (-110) / Cleveland Browns -6.5 (-109)",
+   "total": "41.5 (O -110 / U -109)",
+   "ml": "Indianapolis Colts +247 / Cleveland Browns -304",
+   "pinnacle": "Pin Browns -6 (-116) fair 52.2% / 41, ML fair Browns 71.0%",
+   "my_number": "Browns -6 / 41",
+   "read": "Prelim. Biggest side move of the week, Browns -4.5 to -6.5. Colts lost LT Raimann to IR and C Bortolini did not practice. Campbell out for Cleveland; Delpit, Graham and Hickman expected back. Colts ML +247 (+0.001) is fair, not cheap. Since Tuesday: Browns -4.5 to -6.5, total 40.5 to 41.5, Browns ML -236 to -304."
+  },
+  {
+   "kickoff": "Sun 01/03 01:01 PM",
+   "game": "New York Giants at Dallas Cowboys",
+   "spread": "New York Giants +3 (-113) / Dallas Cowboys -3 (-106)",
+   "total": "53.5 (O -107 / U -112)",
+   "ml": "New York Giants +137 / Dallas Cowboys -162",
+   "pinnacle": "Pin Cowboys -2.5 (-123) fair 53.5% / 53.5, ML fair Cowboys 59.2%",
+   "my_number": "Cowboys -2.5 / 53",
+   "read": "Prelim. Lamb in the protocol and missed practice; Winston starts for New York. Cowboys -3 is on the board, but Pin fell to -2.5, which was the kill. Pass. Since Tuesday: Cowboys -3.5 to -3, Cowboys ML -182 to -162."
+  },
+  {
+   "kickoff": "Sun 01/03 01:01 PM",
+   "game": "Los Angeles Rams at Tampa Bay Buccaneers",
+   "spread": "Los Angeles Rams -3.5 (-117) / Tampa Bay Buccaneers +3.5 (-103)",
+   "total": "40.5 (O -105 / U -115)",
+   "ml": "Los Angeles Rams -195 / Tampa Bay Buccaneers +164",
+   "pinnacle": "Pin Rams -3.5 (-111) fair 51.1% / 40.5, ML fair Rams 64.2%",
+   "my_number": "Rams -3.5 / 40",
+   "read": "Prelim. Barely moved since Tuesday. Garrett and Speights missed Rams practice Wednesday. Pass. Since Tuesday: flat."
+  },
+  {
+   "kickoff": "Sun 01/03 01:01 PM",
+   "game": "Minnesota Vikings at New York Jets",
+   "spread": "Minnesota Vikings -3.5 (-115) / New York Jets +3.5 (-104)",
+   "total": "38.5 (O -106 / U -113)",
+   "ml": "Minnesota Vikings -196 / New York Jets +164",
+   "pinnacle": "Pin Vikings -4.5 (+101) fair 48.3% / 37.5, ML fair Vikings 65.4%",
+   "my_number": "Vikings -4 / 38",
+   "read": "Prelim. Geno Smith (knee) limited Wednesday. DK Vikings -3.5 against Pin -4.5 is a full point, but -115 eats it (-0.012). Rule A at -3.5 -103. Lean Vikings, on the watch list. Since Tuesday: Vikings -4.5 to -3.5, total 37.5 to 38.5, Vikings ML -207 to -196."
+  },
+  {
+   "kickoff": "Sun 01/03 01:01 PM",
+   "game": "Pittsburgh Steelers at Tennessee Titans",
+   "spread": "Pittsburgh Steelers -2.5 (-118) / Tennessee Titans +2.5 (-102)",
+   "total": "38.5 (O -106 / U -113)",
+   "ml": "Pittsburgh Steelers -146 / Tennessee Titans +124",
+   "pinnacle": "Pin Steelers -2.5 (-112) fair 51.4% / 38.5, ML fair Steelers 57.0%",
+   "my_number": "Steelers -2 / 38.5",
+   "read": "Prelim. Steelers -1.5 to -2.5 at DK. Tate (ankle), Flott and Thomas missed practice for Tennessee; no Steelers starter confirmed in this search. Pass. Since Tuesday: Steelers -1.5 to -2.5, total 37.5 to 38.5, Steelers ML -123 to -146."
+  },
+  {
+   "kickoff": "Sun 01/03 04:06 PM",
+   "game": "Las Vegas Raiders at Arizona Cardinals",
+   "spread": "Las Vegas Raiders -5.5 (-105) / Arizona Cardinals +5.5 (-114)",
+   "total": "46.5 (O -115 / U -105)",
+   "ml": "Las Vegas Raiders -250 / Arizona Cardinals +206",
+   "pinnacle": "Pin Raiders -5.5 (-101) fair 48.9% / 46.5, ML fair Raiders 69.1%",
+   "my_number": "Raiders -5 / 46.5",
+   "read": "Prelim. Arizona's ML shortened, +231 to +206, and the value went with it (-0.018). Pass. Since Tuesday: Raiders ML -282 to -250."
+  },
+  {
+   "kickoff": "Sun 01/03 04:26 PM",
+   "game": "Detroit Lions at Chicago Bears",
+   "spread": "Detroit Lions +6 (-111) / Chicago Bears -6 (-108)",
+   "total": "49.5 (O -106 / U -114)",
+   "ml": "Detroit Lions +201 / Chicago Bears -243",
+   "pinnacle": "Pin Bears -5.5 (-111) fair 51.0% / 49.5, ML fair Bears 68.9%",
+   "my_number": "Bears -5 / 49.5",
+   "read": "Prelim. NFC North decider. Bears -4.5 to -6, no news found that explains it: St. Brown and Gibbs were both reported full Wednesday. DK 6 is better than Pin 5.5 for Detroit, but -111 is still -0.016. Lean Lions, wait for a price. Since Tuesday: Bears -4.5 to -6, Bears ML -212 to -243."
+  },
+  {
+   "kickoff": "Sun 01/03 04:26 PM",
+   "game": "Philadelphia Eagles at San Francisco 49ers",
+   "spread": "Philadelphia Eagles +16.5 (-106) / San Francisco 49ers -16.5 (-114)",
+   "total": "41.5 (O -105 / U -114)",
+   "ml": "Philadelphia Eagles +950 / San Francisco 49ers -1720",
+   "pinnacle": "Pin 49ers -17.5 (+110) fair 46.3% / 41, ML fair 49ers 91.1%",
+   "my_number": "49ers -17 / 41",
+   "read": "Prelim. 49ers had 10 players out of the first practice. Eagles +16.5 is a point short of Pin's 17.5 (-0.018). Watch +17.5. Since Tuesday: total 40.5 to 41.5, 49ers ML -1680 to -1720."
+  },
+  {
+   "kickoff": "Sun 01/03 08:21 PM",
+   "game": "Denver Broncos at New England Patriots",
+   "spread": "Denver Broncos -2.5 (-117) / New England Patriots +2.5 (-102)",
+   "total": "38.5 (O -119 / U -101)",
+   "ml": "Denver Broncos -142 / New England Patriots +120",
+   "pinnacle": "Pin Broncos -2.5 (-108) fair 50.5% / 38.5, ML fair Broncos 56.5%",
+   "my_number": "Broncos -2.5 / 38",
+   "read": "Prelim. SNF. Both books came off the 3 to Broncos -2.5. No fresh DeVito (chest) status found. Under 38.5 -101 is -0.008. Pass for now. Since Tuesday: Broncos -3 to -2.5, Broncos ML -153 to -142."
+  },
+  {
+   "kickoff": "Mon 01/04 08:16 PM",
+   "game": "Houston Texans at Green Bay Packers",
+   "spread": "Houston Texans +3.5 (-112) / Green Bay Packers -3.5 (-107)",
+   "total": "40.5 (O -117 / U -103)",
+   "ml": "Houston Texans +146 / Green Bay Packers -173",
+   "pinnacle": "Pin Packers -3.5 (-104) fair 49.5% / 41.5, ML fair Packers 63.1%",
+   "my_number": "Packers -3.5 / 41",
+   "read": "Prelim. MNF. DK total 40.5 is a point below Pin 41.5, but Over -117 is -0.010; Rule A at -105. Packers ML -173 is -0.002. Monday card. Since Tuesday: total 41.5 to 40.5."
+  }
+ ],
+ "season": {
+  "record": "68-85-2",
+  "net": 308.61,
+  "weeks": [
+   {
+    "week": 1,
+    "net": -33.32
+   },
+   {
+    "week": 2,
+    "net": 6.22
+   },
+   {
+    "week": 3,
+    "net": 52.84
+   },
+   {
+    "week": 4,
+    "net": -5.41
+   },
+   {
+    "week": 5,
+    "net": 58.19
+   },
+   {
+    "week": 6,
+    "net": 70.4
+   },
+   {
+    "week": 7,
+    "net": 43.32
+   },
+   {
+    "week": 8,
+    "net": 76.7
+   },
+   {
+    "week": 9,
+    "net": -35.86
+   },
+   {
+    "week": 10,
+    "net": -32.53
+   },
+   {
+    "week": 11,
+    "net": 71.27
+   },
+   {
+    "week": 12,
+    "net": 7.51
+   },
+   {
+    "week": 13,
+    "net": -21.24
+   },
+   {
+    "week": 14,
+    "net": 4.99
+   },
+   {
+    "week": 15,
+    "net": 49.82
+   },
+   {
+    "week": 16,
+    "net": -4.29
+   }
   ],
-  "watch": [
-    "Jeremiyah Love (ARI). Inactive means the Cardinals stake drops to $7.50.",
-    "Chris Jones (KC). Out on Monday means add $5 to Broncos ML.",
-    "Kamara (NO) and Nabers (NYG). No change to any ticket.",
-    "Line checks: Steelers total 41.5+, Cardinals +9.5, Vikings -1.5, Dolphins +3, Panthers +3, Saints +7, Browns +8.5, Broncos +2.5."
-  ],
-  "board": [
-    {"kickoff": "Sun 1:00", "game": "Falcons at Steelers", "spread": "PIT -6 (-110)", "total": "41.5", "ml": "PIT -270", "read": "Under 41.5, $20"},
-    {"kickoff": "Sun 1:00", "game": "Ravens at Colts", "spread": "BAL -3.5 (-105)", "total": "47.5", "ml": "BAL -175", "read": "Pass"},
-    {"kickoff": "Sun 1:00", "game": "Bills at Texans", "spread": "BUF -1.5 (-108)", "total": "44.5", "ml": "HOU -102", "read": "Under in P2"},
-    {"kickoff": "Sun 1:00", "game": "Bears at Panthers", "spread": "CAR +3 (-102)", "total": "47.5", "ml": "CAR +140", "read": "Panthers +3, $5"},
-    {"kickoff": "Sun 1:00", "game": "Buccaneers at Bengals", "spread": "CIN -3.5 (-112)", "total": "50.5", "ml": "CIN -205", "read": "Pass"},
-    {"kickoff": "Sun 1:00", "game": "Browns at Jaguars", "spread": "CLE +8.5 (-108)", "total": "39.5", "ml": "JAX -455", "read": "P1 and P2 legs"},
-    {"kickoff": "Sun 1:00", "game": "Saints at Lions", "spread": "NO +7 (-110)", "total": "49.5", "ml": "DET -340", "read": "P1 leg"},
-    {"kickoff": "Sun 1:00", "game": "Jets at Titans", "spread": "TEN -1.5 (-110)", "total": "38.5", "ml": "TEN -122", "read": "Pass"},
-    {"kickoff": "Sun 4:25", "game": "Cardinals at Chargers", "spread": "ARI +9.5 (-105)", "total": "47.5", "ml": "LAC -500", "read": "Cardinals +9.5, $15"},
-    {"kickoff": "Sun 4:25", "game": "Packers at Vikings", "spread": "MIN -1.5 (-112)", "total": "46.5", "ml": "MIN -125", "read": "Vikings -1.5, $10"},
-    {"kickoff": "Sun 4:25", "game": "Dolphins at Raiders", "spread": "MIA +3 (-108)", "total": "40.5", "ml": "MIA +142", "read": "Dolphins +3, $10"},
-    {"kickoff": "Sun 4:25", "game": "Commanders at Eagles", "spread": "PHI -6 (-108)", "total": "44.5", "ml": "PHI -250", "read": "Pass at -6"},
-    {"kickoff": "Sun 8:20", "game": "Cowboys at Giants", "spread": "DAL -3 (-105)", "total": "48.5", "ml": "DAL -162", "read": "Pass"},
-    {"kickoff": "Mon 8:15", "game": "Broncos at Chiefs", "spread": "DEN +2.5 (-105)", "total": "43.5", "ml": "DEN +120", "read": "P4 and P3 leg"}
-  ],
-  "season": {"record": "0-0", "net": 0, "weeks": []}
+  "clv_season": 0.006,
+  "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
+  "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
+  "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
+  "week9_note": "Week 9 final -35.86 (Thu -15.00, Sun -32.91, Mon +12.05). Monday: Bills 23, Vikings 6. Bills -3.5 -105 WON +9.52, Bills ML -198 WON +2.53. Bears 27, Bucs 24 confirmed (51 points), Overs parlay won. Week 9 CLV +0.0088.",
+  "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
+  "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
+  "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
+  "clv_week": 0.0001,
+  "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
+  "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
+  "week15_note": "Week 15 final 2-8, +49.82 (Thu -15.00, Sun +52.02, Mon +12.80). Monday: Patriots 23, Chiefs 20 (43 points). Patriots ML +456 WON +22.80 (graded unboosted), Under 36.5 -106 LOST -10.00. Week 15 CLV -0.0008.",
+  "week16_note": "Week 16 final 3-5-1, -4.29 (Thu +4.62, Sun -3.91, Mon -5.00). Monday: Lions 17, Giants 10. Giants +7 -109 PUSHED (lost by exactly 7), Giants ML +263 LOST -5.00. Week 16 CLV +0.0016."
+ },
+ "clv_updated_at": "2027-01-01T00:12Z"
 }
