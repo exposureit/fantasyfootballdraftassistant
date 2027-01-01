@@ -39,14 +39,24 @@
      "side": "Baltimore Ravens",
      "point": null,
      "price": 454,
-     "why": "combined_edge +0.009 (Rule B). Pin fair 18.9%, own 20.0%, 1.1 pts from Pin."
+     "why": "combined_edge +0.009 (Rule B). Pin fair 18.9%, own 20.0%, 1.1 pts from Pin.",
+     "close": {
+      "point": null,
+      "price": 439,
+      "pin_fair_prob": 0.1882,
+      "at": "2027-01-01T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.005,
+     "clv": 0.005,
+     "pin_clv": 0.0077
     }
    ],
    "why": "Best price in the game: DK pays +454 where Pinnacle pays +413. Pin fair 18.9% vs 18.1% breakeven, own 20% (my number Bengals -10). About 65% of tickets and 72% of money are on Cincinnati (UNVERIFIED). Cincinnati is missing a starting corner, a guard and two ends. Against us: Baltimore is out of it, Brissett starts behind a backup left tackle, and other ways of reading the market put this at 17%, below breakeven. The boost is what makes it clearly good: EV +26% at Pin fair with a 25% token, +5% without. Loses about 4 times in 5.",
    "kill_switch": "+430 or longer. Shorter, or Brissett inactive: skip both tickets, all $15 to Under 51.5 at -110 or better (if the Under is gone: Ravens +10.5 at -108 or better, not if Brissett is out). Burrow inactive: if not placed yet, only play it if +430 is somehow still there. If already placed: keep the $10.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": 0.005
   },
   {
    "day": "thursday",
@@ -74,7 +84,17 @@
      "side": "Baltimore Ravens",
      "point": 10.5,
      "price": -106,
-     "why": "combined_edge -0.033 (Rule B). Pin fair 52.2% at +11.5 (about 49.5% at +10.5), own 52.0%, about 2.5 pts from Pin."
+     "why": "combined_edge -0.033 (Rule B). Pin fair 52.2% at +11.5 (about 49.5% at +10.5), own 52.0%, about 2.5 pts from Pin.",
+     "close": {
+      "point": 10.5,
+      "price": -102,
+      "pin_fair_prob": 0.5218,
+      "at": "2027-01-01T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": -0.0096,
+     "clv": -0.0096,
+     "pin_clv": 0.0072
     },
     {
      "label": "Under 51.5",
@@ -87,14 +107,24 @@
      "side": "Under",
      "point": 51.5,
      "price": -109,
-     "why": "combined_edge -0.022 (Rule B). Pin fair 50.0%, own 53.0%, 3 pts from Pin."
+     "why": "combined_edge -0.022 (Rule B). Pin fair 50.0%, own 53.0%, 3 pts from Pin.",
+     "close": {
+      "point": 51.5,
+      "price": -109,
+      "pin_fair_prob": 0.5,
+      "at": "2027-01-01T00:12Z"
+     },
+     "point_clv": 0.0,
+     "price_clv": 0.0,
+     "clv": 0.0,
+     "pin_clv": -0.0215
     }
    ],
    "why": "Dog plus under: Baltimore stays close by running and shortening the game. Ravens +10.5 own 52%, Under 51.5 own 53%, both together 29.7% vs 28.6% at +250. Cincinnati ran for its points last week (Perine 137 yards, Burrow 117 passing). Against us: both secondaries are thin, the air is calm, and 56% of total money is on the Over (UNVERIFIED). At Pinnacle's fair price this is about -5% before the No Sweat. SGP price UNVERIFIED, minimum +250.",
    "kill_switch": "Minimum +250 with Ravens +10.5 and Under 51.5 (+235 is fine if DK gives Ravens +11 or better). Below that, or Ravens +10 or lower: $5 to Under 51.5 straight at -110 or better, and hold the No Sweat for Sunday. Total 50.5 or lower: $5 to Ravens +10.5 straight at -108 or better. Brissett inactive: skip, see ticket 1. If already placed: keep the $5.",
    "result": null,
    "net": null,
-   "clv": null
+   "clv": -0.0048
   }
  ],
  "watch": [
@@ -337,7 +367,7 @@
     "net": -4.29
    }
   ],
-  "clv_season": 0.0061,
+  "clv_season": 0.006,
   "week6_note": "Week 6 final +70.40 (Thu +22.89, Sun +32.95, Mon +14.56). Commanders +7 and Under 51.5 both won (49ers 23, Commanders 17).",
   "week7_note": "Week 7 final +43.32 (Thu +4.80, Sun +38.64, Mon -0.12). Monday: Cowboys 38, Eagles 21. Cowboys ML -205 WON +4.88, Eagles +4.5/Under 43.5 SGP LOST -5.00 (Eagles lost by 17). Lions -3 pushed (20-17).",
   "week8_note": "Week 8 final +76.70 (Thu +12.78, Sun +60.45, Mon +3.47). Monday: Bears 34, Seahawks 17. Bears +3.5 -118 WON +8.47. SGP Bears ML + Under 46.5 LOST -5.00 (51 points, over). Season 38-39-1.",
@@ -345,11 +375,11 @@
   "week10_note": "Week 10 final -32.53 (Thu +13.95, Sun -41.11, Mon -5.37). Monday: Chargers 23, Ravens 20 (43 points). Under 39.5 -112 LOST -10.00, Chargers +4.5 -108 WON +4.63. Week 10 4-6, CLV +0.0036.",
   "week11_note": "Week 11 final +71.27, 7-2 (Thu +13.34, Sun +43.50, Mon +14.43). Monday: Commanders 22, Bengals 20 (42 points). Under 54.5 -106 WON +9.43, Commanders +6 +100 WON +5.00 (unboosted). Cardinals +15.5 killed at $0.",
   "week12_note": "Week 12 final 5-5, +7.51 (Thu +27.74, Sun -14.62, Mon -5.61). Monday: Panthers 38, Buccaneers 20 (58 points). Under 43.5 -105 LOST -10.00, Panthers +3.5 -114 WON +4.39.",
-  "clv_week": null,
+  "clv_week": 0.0001,
   "week13_note": "Week 13 final 3-7, -21.24 (Thu -15.00, Sun -10.59, Mon +4.35). Monday: Seahawks 36, Cowboys 10 (46 points). Under 51.5 -107 WON +9.35, Cowboys ML +231 LOST -5.00. Week 13 CLV +0.0078.",
   "week14_note": "Week 14 final 3-5, +4.99 (Thu -15.00, Sun +34.99, Mon -15.00). Monday: Jaguars 27, Steelers 9 (36 points). M1 Steelers +6 cut to $0 (DK +5.5 at inactives), M2 SGP Steelers ML + Under 37.5 $15 LOST -15.00. Week 14 CLV +0.0048.",
   "week15_note": "Week 15 final 2-8, +49.82 (Thu -15.00, Sun +52.02, Mon +12.80). Monday: Patriots 23, Chiefs 20 (43 points). Patriots ML +456 WON +22.80 (graded unboosted), Under 36.5 -106 LOST -10.00. Week 15 CLV -0.0008.",
   "week16_note": "Week 16 final 3-5-1, -4.29 (Thu +4.62, Sun -3.91, Mon -5.00). Monday: Lions 17, Giants 10. Giants +7 -109 PUSHED (lost by exactly 7), Giants ML +263 LOST -5.00. Week 16 CLV +0.0016."
  },
- "clv_updated_at": "2026-12-29T00:12Z"
+ "clv_updated_at": "2027-01-01T00:12Z"
 }
